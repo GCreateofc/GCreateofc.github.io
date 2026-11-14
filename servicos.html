@@ -12,6 +12,7 @@
     <meta property="og:image" content="https://gcreateofic.github.io/Logo.jpg">
     <meta property="og:url" content="https://gcreateofic.github.io/servicos.html">
     <meta property="og:type" content="website">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
 
@@ -43,513 +44,291 @@
 
     <main>
 
-    <section id="servicos">
+    <section id="servicos" class="servicos">
+        <div class="servicos-intro">
+            <span class="secao-etiqueta">O QUE FAZEMOS</span>
 
-        <h2>Serviços</h2>
+            <h2>Nossas soluções digitais</h2>
 
-        <div class="cards">
+            <p>
+                Desenvolvemos sites pensados para destacar sua marca,
+                fortalecer sua presença digital e conectar você aos seus clientes.
+            </p>
+        </div>
 
-            <!-- LANDING PAGE -->
-            <div class="card">
+        <div class="servicos-grid">
+            <div class="card-servico">
+                <div class="servico-icone">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <span class="servico-numero">01</span>
+
                 <h3>Landing Page</h3>
 
                 <p>
-                    Página única e objetiva para divulgar seu negócio
-                    e atrair clientes.
+                    Páginas estratégicas para apresentar produtos,
+                    divulgar serviços e transformar visitantes em clientes.
                 </p>
 
-                <div class="preco">
-                    <span class="preco-gcreate">
-                        GC Create: a partir de R$ 150,00
-                    </span>
-
-                    <span class="preco-mercado">
-                        Mercado: R$ 500,00 - R$ 1.500,00
-                    </span>
-                </div>
-
-                <a href="#portfolio" class="btn-exemplo">
-                    Ver exemplos
+                <a href="#questionario" class="servico-link">
+                    Descobrir se é ideal para mim
+                    <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </div>
 
-            <!-- SITE INSTITUCIONAL -->
-            <div class="card">
+            <div class="card-servico">
+                <div class="servico-icone">
+                    <i class="fa-solid fa-building"></i>
+                </div>
+
+                <span class="servico-numero">02</span>
+
                 <h3>Site Institucional</h3>
 
                 <p>
-                    Site completo para apresentar sua empresa
-                    com profissionalismo.
+                    Apresente sua empresa, com profissionalismo,
+                    transmita credibilidade e facilite o contato com seus clientes.
                 </p>
 
-                <div class="preco">
-                    <span class="preco-gcreate">
-                        GC Create: a partir de R$ 250,00
-                    </span>
-
-                    <span class="preco-mercado">
-                        Mercado: R$ 800,00 - R$ 3.000,00
-                    </span>
-                </div>
-
-                <a href="#portfolio" class="btn-exemplo">
-                    Ver exemplos
+                <a href="#questionario" class="servico-link">
+                    Descobrir se é ideal para mim
+                    <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </div>
 
-            <!-- PORTFÓLIO -->
-            <div class="card">
+            <div class="card-servico">
+                <div class="servico-icone">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <span class="servico-numero">03</span>
+
                 <h3>Site para Portfólio</h3>
 
                 <p>
-                    Mostre seus trabalhos de forma elegante
-                    e profissional.
+                    Destaque seus trabalhos, projetos e experiências
+                    em um espaço digital organizado e profissional.
                 </p>
 
-                <div class="preco">
-                    <span class="preco-gcreate">
-                        GC Create: a partir de R$ 200,00
-                    </span>
-
-                    <span class="preco-mercado">
-                        Mercado: R$ 600,00 - R$ 2.000,00
-                    </span>
-                </div>
-
-                <a href="#portfolio" class="btn-exemplo">
-                    Ver exemplos
+                <a href="#questionario" class="servico-link">
+                    Descobrir se é ideal para mim
+                    <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </div>
-
         </div>
-
     </section>
 
+    <section id="questionario" class="questionario-section">
 
-    <!-- PORTFÓLIO -->
-    <section id="portfolio" class="portfolio-projetos">
-
-        <div class="portfolio-titulo">
-
-            <span>PROJETOS</span>
-
-            <h2>Conheça alguns dos nossos projetos</h2>
+        <div class="questionario-intro">
+            
+            <span class="secao-etiqueta">ENCONTRE A SOLUÇÃO IDEAL</span>
+            
+            <h2>Qual site combina com seu projeto?</h2>
 
             <p>
-                Sites criados para diferentes tipos de negócios.
+                Responda quatro perguntas rápidas e descubra qual solução
+                pode atender melhor às suas necessidades do seu negócio.
             </p>
-
         </div>
 
+        <div class="questionario-container">
 
-        <!-- FILTROS -->
-        <div class="filtros">
+            <div class="questionario-progresso">
+                
+                <div class="progresso-info">
 
-            <button class="filtro-btn ativo" data-filtro="todos">
-                Todos
-            </button>
+                    <span id="progresso-texto">Pergunta 1 de 4</span>
+                    <span id="progresso-porcentagem">25%</span>
+                </div>
 
-            <button class="filtro-btn" data-filtro="landing">
-                🚀 Landing Page
-            </button>
-
-            <button class="filtro-btn" data-filtro="institucional">
-                🏢 Institucional
-            </button>
-
-            <button class="filtro-btn" data-filtro="portfolio">
-                🎨 Portfólio
-            </button>
-
+                <div class="progresso-trilha">
+                    <div id="progresso-barra"></div>
+            </div>
         </div>
 
-
-        <!-- PROJETOS -->
-        <div class="projetos-grid">
-
-            <!-- BARBER HOUSE -->
-            <article class="projeto-card" data-categoria="landing">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/barber house/imagens/logo.png"
-                         alt="Barber House">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>Landing Page</span>
-
-                    <h3>Barber House</h3>
-
-                    <p>
-                        Site moderno para uma barbearia, com serviços,
-                        galeria e agendamento pelo WhatsApp.
-                    </p>
-
-                    <a href="Demos/barber house/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- SAC SERVICE -->
-            <article class="projeto-card" data-categoria="institucional">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/sacservice/imagens/logo.png"
-                         alt="SAC Service">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>Institucional</span>
-
-                    <h3>SAC Service</h3>
-
-                    <p>
-                        Site institucional para empresa especializada
-                        em soluções e serviços de segurança.
-                    </p>
-
-                    <a href="Demos/sacservice/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- GLOWSKIN -->
-            <article class="projeto-card" data-categoria="landing">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/glowskin/imagens/logo.jpg"
-                         alt="GlowSkin">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>🚀 Landing Page</span>
-
-                    <h3>GlowSkin</h3>
-
-                    <p>
-                        Landing page moderna desenvolvida para
-                        apresentação de uma marca de skincare.
-                    </p>
-
-                    <a href="Demos/glowskin/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- IMPACT SOUND -->
-            <article class="projeto-card" data-categoria="landing">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/Impact Sound/Imagens/logo.png"
-                         alt="Impact Sound">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>🚀 Landing Page</span>
-
-                    <h3>Impact Sound</h3>
-
-                    <p>
-                        Landing page criada para apresentação
-                        de uma marca e seus serviços.
-                    </p>
-
-                    <a href="Demos/Impact Sound/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="projeto-card" data-categoria="institucional">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/terraforce/imagens/logo.png"
-                         alt="TerraForce">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>🚜 Institucional</span>
-
-                    <h3>TerraForce</h3>
-
-                    <p>
-                        Site institucional moderno desenvolvido para
-                        apresentar os serviços e fortalecer a presença
-                        digital da TerraForce.
-                    </p>
-
-                    <a href="Demos/terraforce/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="projeto-card" data-categoria="institucional">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/PrimeNutrition/imagens/logo.png"
-                         alt="Prime Nutrition">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>⚕️Institucional</span>
-
-                    <h3>Prime Nutrition</h3>
-
-                    <p>
-                        Site institucional moderno desenvolvido para 
-                        apresentar a Prime Nutrition e sua proposta, 
-                        fortalecendo sua presença e identidade no ambiente digital.
-                    </p>
-
-                    <a href="Demos/PrimeNutrition/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="projeto-card" data-categoria="landing">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/belle-buffet/imagens/logo.png"
-                         alt="Belle Buffet">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>🥂 Landing Page</span>
-
-                    <h3>Belle Buffet</h3>
-
-                    <p>
-                        Site institucional moderno desenvolvido para apresentar a Belle Buffet 
-                        e sua proposta de alta gastronomia, fortalecendo sua presença e 
-                        identidade digital no mercado de eventos.
-                    </p>
-
-                    <a href="Demos/belle-buffet/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="projeto-card" data-categoria="institucional">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/Solare Energia/imagens/logo.png"
-                         alt="Solare Energia">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>☀️ Institucional</span>
-
-                    <h3>Solare Energia</h3>
-
-                    <p>
-                        Desenvolvimento de site institucional one page para empresa
-                        do segmento de energia solar, com apresentação de soluções, 
-                        projetos, benefícios, depoimentos, FAQ e 
-                        direcionamento para orçamento via WhatsApp.
-                    </p>
-
-                    <a href="Demos/Solare Energia/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="projeto-card" data-categoria="institucional">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/sorriso-leve/imagens/logo.png"
-                         alt="Sorriso Leve">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>🦷 Institucional</span>
-
-                    <h3>Sorriso Leve</h3>
-
-                    <p>
-                       Desenvolvimento de site institucional para a clínica odontológica Sorriso Leve, 
-                       com apresentação da clínica, tratamentos odontológicos, diferenciais no atendimento,
-                       experiência dos pacientes, estrutura e informações institucionais. 
-                       O projeto conta com identidade visual personalizada, navegação entre páginas, 
-                       layout responsivo para computadores, tablets e celulares, menu mobile interativo e 
-                       botão de retorno ao topo, além de direcionamento para contato e agendamento de consultas.
-                    </p>
-
-                    <a href="Demos/sorriso-leve/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="projeto-card" data-categoria="institucional">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/brasa77/imagens/logo.png"
-                         alt="Brasa 77">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>Institucional</span>
-
-                    <h3>Brasa 77</h3>
-
-                    <p>
-                        Site institucional para hamburgueria artesanal com cardápio digital interativo, 
-                        filtros de produtos, carrinho de pedidos e integração com WhatsApp. 
-                        Desenvolvido em HTML, CSS e JavaScript, com design responsivo e foco na experiência do usuário.
-                    </p>
-
-                    <a href="Demos/brasa77/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="projeto-card" data-categoria="institucional">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/Patas&Cia/imagens/logo.png"
-                         alt="Patas & Cia Pet Shop">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>Institucional</span>
-
-                    <h3>Patas & Cia Pet Shop</h3>
-
-                    <p>
-                        Site institucional para pet shop especializado em produtos, serviços e 
-                        cuidados para animais de estimação.
-
-                    </p>
-
-                    <a href="Demos/Patas&Cia/index.html"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="projeto-card" data-categoria="portfolio">
-
-                <div class="projeto-imagem">
-                    <img src="Demos/designer/imagens/logo.png"
-                         alt="Arthur Valen">
-                </div>
-
-                <div class="projeto-info">
-
-                    <span>🧔🏻 Portfólio</span>
-
-                    <h3>Arthur Valen</h3>
-
-                    <p>
-                        Site portfólio moderno desenvolvido para apresentar
-                        trabalhos, projetos e fortalecer a presença profissional
-                        do designer Arthur Valen.
-                    </p>
-
-                    <a href="Demos/designer/imagens/logo.png"
-                       target="_blank"
-                       class="btn-projeto">
-
-                        Ver projeto →
-
-                    </a>
-
-                </div>
-
-            </article>
-
+        <form id="form-questionario">
+
+            <fieldset class="pergunta ativa" data-pergunta="0">
+                <legend>1. Qual é o principal objetivo do seu site?</legend>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="objetivo" value="empresa" required>
+                    <span class="opcao-icone"><i class="fa-solid fa-building"></i></span>
+
+                    <span>
+                        <strong>Apresentar minha empresa ou negócio</strong>
+                        <small>Mostrar quem somos e o que oferecemos.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="objetivo" value="produto">
+                    <span class="opcao-icone"><i class="fa-solid fa-bullhorn"></i></span>
+
+                    <span>
+                        <strong>Divulgar um produto ou serviço específico</strong>
+                        <small>Destacar uma oferta e atrair interessados.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="objetivo" value="trabalhos">
+                    <span class="opcao-icone"><i class="fa-solid fa-images"></i></span>
+
+                    <span>
+                        <strong>Exibir meus trabalhos e projetos</strong>
+                        <small>Apresentar minhas experiências e resultados.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="objetivo" value="indefinido">
+                    <span class="opcao-icone"><i class="fa-solid fa-circle-question"></i></span>
+
+                    <span>
+                        <strong>Ainda não tenho certeza</strong>
+                        <small>Preciso entender qual opção faz mais sentido.</small>
+                    </span>
+                </label>
+            </fieldset>
+
+            <fieldset class="pergunta" data-pergunta="1">
+                <legend>2. Qual opção representa melhor você?</legend>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="perfil" value="empresa">
+                    <span class="opcao-icone"><i class="fa-solid fa-store"></i></span>
+
+                    <span>
+                        <strong>Tenho uma empresa ou negócio</strong>
+                        <small>Uma empresa, loja ou prestadora de serviços.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="perfil" value="profissional">
+                    <span class="opcao-icone"><i class="fa-solid fa-user-tie"></i></span>
+
+                    <span>
+                        <strong>Sou profissional autônomo ou freelancer</strong>
+                        <small>Quero divulgar minha atuação profissional.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="perfil" value="produto">
+                    <span class="opcao-icone"><i class="fa-solid fa-tag"></i></span>
+
+                    <span>
+                        <strong>Quero divulgar um produto ou campanha</strong>
+                        <small>Tenho uma oferta ou divulgação específica.</small>
+                    </span>
+                </label>
+            </fieldset>
+
+            <fieldset class="pergunta" data-pergunta="2">
+                <legend>3. Que tipo de contéudo você pretende apresentar?</legend>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="conteudo" value="empresa" required>
+                    <span class="opcao-icone"><i class="fa-solid fa-file-lines"></i></span>
+
+                    <span>
+                        <strong>Informações sobre minha empresa e serviços</strong>
+                        <small>Apresentação, serviços, história e contato.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="conteudo" value="produto">
+                    <span class="opcao-icone"><i class="fa-solid fa-bullseye"></i></span>
+
+                    <span>
+                        <strong>Um produto, serviço ou oferta específica</strong>
+                        <small>Informações objetivas para gerar interesse.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="conteudo" value="trabalhos">
+                    <span class="opcao-icone"><i class="fa-solid fa-folder-open"></i></span>
+
+                    <span>
+                        <strong>Fotos, projetos e trabalhos realizados</strong>
+                        <small>Uma seleção dos meus melhores trabalhos.</small>
+                    </span>
+                </label>
+            </fieldset>
+
+            <fieldset class="pergunta" data-pergunta="3">
+                <legend>4. O que é mais importante para você?</legend>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="prioridade" value="contatos" required>
+                    <span class="opcao-icone"><i class="fa-solid fa-comments"></i></span>
+
+                    <span>
+                        <strong>Receber contatos e pedidos de orçamento</strong>
+                        <small>Facilitar o contato de possíveis clientes.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="prioridade" value="credibilidade">
+                    <span class="opcao-icone"><i class="fa-solid fa-shield-halved"></i></span>
+
+                    <span>
+                        <strong>Transmitir credibilidade e profissionalismo</strong>
+                        <small>Fortalecer a imagem da minha marca.</small>
+                    </span>
+                </label>
+
+                <label class="opcao-questionario">
+                    <input type="radio" name="prioridade" value="exposicao">
+                    <span class="opcao-icone"><i class="fa-solid fa-image"></i></span>
+
+                    <span>
+                        <strong>Exibir meus trabalhos e experiências</strong>
+                        <small>Valorizar meu trabalho visualmente.</small>
+                    </span>
+                </label>
+            </fieldset>
+
+            <div class="questionario-acoes">
+                <button type="button" id="btn-voltar" class="btn-questionario btn-voltar" disabled>
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Voltar
+                </button>
+
+                <button type="button" id="btn-avancar" class="btn-questionario btn-avancar">
+                    Próxima pergunta
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </form>
+
+        <div id="resultado-questionario" class="resultado-questionario" aria-live="polite" hidden>
+            <div class="resultado-icone">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+            <span class="secao-etiqueta">SUA RECOMENDAÇÃO</span>
+            <h3 id="resultado-titulo"></h3>
+            <p id="resultado-descricao"></p>
+
+            <a href="https://wa.me/5511947705159" id="resultado-whatsapp" class="btn">
+                <i class="fa-brands fa-whatsapp"></i>
+                Conversar sobre meu projeto
+            </a>
+
+            <button type="button" id="btn-refazer" class="btn-refazer">
+                <i class="fa-solid fa-rotate-left"></i>
+                Refazer questionário
+            </button>
         </div>
-
     </section>
-
 </main>
 
     <footer>

@@ -1,213 +1,556 @@
-// Loading
+
+/* ========================================
+   LOADING
+======================================== */
 
 window.addEventListener('load', () => {
     const loading = document.getElementById('loading');
-    setTimeout(() => {
-        loading.classList.add('escondido');
-    }, 600);
+
+    if (loading) {
+        setTimeout(() => {
+            loading.classList.add('escondido');
+        }, 600);
+    }
 });
 
 
+/* ========================================
+   ANIMAÇÕES DE ELEMENTOS
+======================================== */
 
+const elementos = document.querySelectorAll(
+    '.card, #hero h2, #hero p, #hero .btn, #sobre p, #contato p'
+);
 
-const elementos = document.querySelectorAll('.card, #hero h2, #hero p, #hero .btn, #sobre p, #contato p');
+if ('IntersectionObserver' in window) {
+    const observador = new IntersectionObserver((entradas) => {
+        entradas.forEach((entrada) => {
+            if (entrada.isIntersecting) {
+                entrada.target.classList.add('visivel');
+                observador.unobserve(entrada.target);
+            }
+        });
+    }, { threshold: 0.1 });
 
-const observador = new IntersectionObserver((entradas) => {
-    entradas.forEach((entrada) => {
-        if (entrada.isIntersecting) {
-            entrada.target.classList.add('visivel');
-        }
+    elementos.forEach((elemento) => {
+        observador.observe(elemento);
     });
-}, {threshold: 0.1});
+}
 
-elementos.forEach((elemento) => {
-    observador.observe(elemento);
-});
 
-// Modal
+/* ========================================
+   MODAL DE ORÇAMENTO
+======================================== */
+
 const modal = document.getElementById('modal');
+
 const abrirModal = document.getElementById('abrir-modal');
+const abrirModalCta = document.getElementById('abrir-modal-cta');
+
 const fecharModal = document.getElementById('modal-fechar');
+
 const botoesServico = document.querySelectorAll('.modal-btn');
 
-if (abrirModal) {
-    abrirModal.addEventListener('click', () => {
-        modal.classList.add('ativo');
-    });
+const botoesAbrirModal = [abrirModal, abrirModalCta].filter(Boolean);
 
+// Abrir modal
+botoesAbrirModal.forEach((botao) => {
+    botao.addEventListener('click', (e) => {
+        e.preventDefault();
+
+        if (modal) {
+            modal.classList.add('ativo');
+        }
+    });
+});
+
+// Fechar pelo botão
+if (fecharModal && modal) {
     fecharModal.addEventListener('click', () => {
         modal.classList.remove('ativo');
     });
+}
 
+// Fechar clicando fora
+if (modal) {
     modal.addEventListener('click', (e) => {
         if (e.target === modal) {
             modal.classList.remove('ativo');
         }
     });
-
-    botoesServico.forEach((botao) => {
-        botao.addEventListener('click', () => {
-            const servico = botao.dataset.servico;
-            const mensagem = encodeURIComponent(`Olá, Tenho interesse em um ${servico}.`);
-            window.location.href = 'https://www.instagram.com/GCCreateOficial';
-            modal.classList.remove('ativo');
-        });
-    });
 }
 
+// Redirecionamento dos serviços para o WhatsApp
+botoesServico.forEach((botao) => {
+    botao.addEventListener('click', () => {
+        const servico = botao.dataset.servico;
+
+        const mensagem = encodeURIComponent(
+            `Olá! Tenho interesse em um ${servico}. Gostaria de solicitar um orçamento.`
+        );
+
+        const urlWhatsapp = `https://wa.me/?text=${mensagem}`;
+
+        window.open(urlWhatsapp, '_blank');
+
+        if (modal) {
+            modal.classList.remove('ativo');
+        }
+    });
+});
+
+
+/* ========================================
+   MENU DE NAVEGAÇÃO
+======================================== */
+
 const links = document.querySelectorAll('nav ul li a');
+
 const paginaAtual = window.location.pathname.split('/').pop();
 
 links.forEach((link) => {
     const href = link.getAttribute('href');
-    if (href === paginaAtual || (paginaAtual === '' && href === 'index.html')) {
+
+    if (
+        href === paginaAtual ||
+        (paginaAtual === '' && href === 'index.html')
+    ) {
         link.classList.add('ativo');
     }
 });
 
 
-// FAQ
+/* ========================================
+   FAQ
+======================================== */
+
 const perguntas = document.querySelectorAll('.faq-pergunta');
 
 perguntas.forEach((pergunta) => {
     pergunta.addEventListener('click', () => {
         const item = pergunta.parentElement;
+
         item.classList.toggle('aberto');
     });
 });
 
-// Avatar - Falas
+
+/* ========================================
+   AVATAR - FALAS
+======================================== */
 
 const pagina = window.location.pathname;
 
 let mensagens = [];
 
-if (pagina.includes("sobre")) {
+if (pagina.includes('sobre')) {
     mensagens = [
-        "Conheça a história da GC Create.",
-        "Transformamos ideias em experiências digitais.",
-        "Nosso foco é criar sites modernos e profissionais."
+        'Conheça a história da GC Create.',
+        'Transformamos ideias em experiências digitais.',
+        'Nosso foco é criar sites modernos e profissionais.'
     ];
-}
-else if (pagina.includes("servicos")) {
+} else if (pagina.includes('servicos')) {
     mensagens = [
-        "Conheça nossos serviços.",
-        "Criamos sites institucionais, portfólios e landing pages.",
-        "Soluções sob medida para o seu negócio."
+        'Conheça nossos serviços.',
+        'Criamos sites institucionais, portfólios e landing pages.',
+        'Soluções sob medida para o seu negócio.'
     ];
-}
-else if (pagina.includes("portfolio")) {
+} else if (pagina.includes('portfolio')) {
     mensagens = [
-        "Confira alguns dos nossos projetos.",
-        "Cada site é desenvolvido com atenção aos detalhes.",
-        "Seu projeto pode ser o próximo destaque aqui."
+        'Confira alguns dos nossos projetos.',
+        'Cada site é desenvolvido com atenção aos detalhes.',
+        'Seu projeto pode ser o próximo destaque aqui.'
     ];
-}
-else if (pagina.includes("contato")) {
+} else if (pagina.includes('contato')) {
     mensagens = [
-        "Vamos conversar sobre seu projeto?",
-        "Solicite um orçamento sem compromisso.",
-        "Estamos prontos para transformar sua ideia em realidade."
+        'Vamos conversar sobre seu projeto?',
+        'Solicite um orçamento sem compromisso.',
+        'Estamos prontos para transformar sua ideia em realidade.'
     ];
-}
-else {
-    // Início
+} else {
     mensagens = [
-        "Olá! Eu sou o GC da GC Create 👋",
-        "Criamos sites modernos e profissionais.",
-        "Seu projeto merece uma presença digital forte.",
-        "Solicite um orçamento sem compromisso 🚀"
+        'Olá! Eu sou o GC da GC Create 👋',
+        'Criamos sites modernos e profissionais.',
+        'Seu projeto merece uma presença digital forte.',
+        'Solicite um orçamento sem compromisso 🚀'
     ];
 }
 
-const speech = document.getElementById("speech");
+const speech = document.getElementById('speech');
 
 let mensagemAtual = 0;
 let letraAtual = 0;
 
 function escreverTexto() {
+    if (!speech || mensagens.length === 0) return;
 
-    speech.textContent = "";
+    speech.textContent = '';
 
     const texto = mensagens[mensagemAtual];
 
-    let intervalo = setInterval(() => {
-
+    const intervalo = setInterval(() => {
         speech.textContent += texto.charAt(letraAtual);
 
         letraAtual++;
 
         if (letraAtual >= texto.length) {
-
             clearInterval(intervalo);
 
             setTimeout(() => {
-
                 letraAtual = 0;
                 mensagemAtual = (mensagemAtual + 1) % mensagens.length;
 
                 escreverTexto();
-
             }, 3000);
-
         }
-
     }, 50);
 }
 
 escreverTexto();
 
-// Formulário
+
+/* ========================================
+   FORMULÁRIO DE ORÇAMENTO
+======================================== */
+
 const formOrcamento = document.getElementById('form-orcamento');
 
 if (formOrcamento) {
     formOrcamento.addEventListener('submit', (e) => {
         e.preventDefault();
 
-        const nome = document.getElementById('nome').value;
-        const servico = document.getElementById('tipo-servico').value;
-        const descricao = document.getElementById('descricao').value;
+        const nome = document.getElementById('nome')?.value.trim();
+        const servico = document.getElementById('tipo-servico')?.value;
+        const descricao = document.getElementById('descricao')?.value.trim();
 
-        let texto = `Olá! Meu nome é ${nome}. \nGostaria de um orçamento para: ${servico}. `;
+        let texto = `Olá! Meu nome é ${nome}.\nGostaria de um orçamento para: ${servico}.`;
 
-        if(descricao) {
-            texto += `\nDescrição do Projeto: ${descricao}` ;
+        if (descricao) {
+            texto += `\nDescrição do Projeto: ${descricao}`;
         }
 
-        const telefone = '5511947705159';
-
-        const urlWhatsapp = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
+        const urlWhatsapp = `https://wa.me/?text=${encodeURIComponent(texto)}`;
 
         window.open(urlWhatsapp, '_blank');
 
-        modal.classList.remove("ativo");
-        }); 
-    }
+        if (modal) {
+            modal.classList.remove('ativo');
+        }
+    });
+}
 
-    const botoesFiltro = document.querySelectorAll(".filtro-btn");
-    const projetos = document.querySelectorAll(".projeto-card");
 
-    botoesFiltro.forEach(botao => {
-        botao.addEventListener("click", () => {
-            const categoriaSelecionada = botao.dataset.filtro;
+/* ========================================
+   FILTROS DO PORTFÓLIO
+======================================== */
 
-            botoesFiltro.forEach(btn => {
-                btn.classList.remove("ativo");
-            });
+const botoesFiltro = document.querySelectorAll('.filtro-btn');
+const projetos = document.querySelectorAll('.projeto-card');
 
-            botao.classList.add("ativo");
+botoesFiltro.forEach((botao) => {
+    botao.addEventListener('click', () => {
+        const categoriaSelecionada = botao.dataset.filtro;
 
-            projetos.forEach(projeto => {
-                const categoriaProjeto = projeto.dataset.categoria;
+        botoesFiltro.forEach((btn) => {
+            btn.classList.remove('ativo');
+        });
 
-                if (
-                    categoriaSelecionada === "todos" ||
-                    categoriaProjeto === categoriaSelecionada
-                ) {
-                    projeto.style.display = "block";
-                } else {
-                    projeto.style.display = "none";
-                }
-            });
+        botao.classList.add('ativo');
+
+        projetos.forEach((projeto) => {
+            const categoriaProjeto = projeto.dataset.categoria;
+
+            if (
+                categoriaSelecionada === 'todos' ||
+                categoriaProjeto === categoriaSelecionada
+            ) {
+                projeto.style.display = 'block';
+            } else {
+                projeto.style.display = 'none';
+            }
         });
     });
+});
+
+
+/* ========================================
+   ANIMAÇÃO DO PROCESSO
+======================================== */
+
+const processoContainer = document.querySelector('.processo-container');
+
+if (processoContainer && 'IntersectionObserver' in window) {
+    const observadorProcesso = new IntersectionObserver((entradas) => {
+        entradas.forEach((entrada) => {
+            if (entrada.isIntersecting) {
+                processoContainer.classList.add('ativo');
+
+                observadorProcesso.unobserve(processoContainer);
+            }
+        });
+    }, {
+        threshold: 0.25
+    });
+
+    observadorProcesso.observe(processoContainer);
+}
+
+// Ano automático no rodapé
+const anoAtual = document.getElementById('ano-atual');
+
+if (anoAtual) {
+    anoAtual.textContent = new Date().getFullYear();
+}
+
+
+/* ========================================
+   QUESTIONÁRIO DE RECOMENDAÇÃO DE SERVIÇOS
+======================================== */
+
+const etapasQuestionario = document.querySelectorAll("#form-questionario .pergunta");
+
+const formQuestionario = document.getElementById("form-questionario");
+
+const btnAvancar = document.getElementById("btn-avancar");
+const btnVoltar = document.getElementById("btn-voltar");
+const btnRefazer = document.getElementById("btn-refazer");
+
+const progressoTexto = document.getElementById("progresso-texto");
+const progressoPorcentagem = document.getElementById("progresso-porcentagem");
+const progressoBarra = document.getElementById("progresso-barra");
+
+const resultadoContainer = document.getElementById("resultado-questionario");
+const resultadoTitulo = document.getElementById("resultado-titulo");
+const resultadoDescricao = document.getElementById("resultado-descricao");
+const resultadoWhatsapp = document.getElementById("resultado-whatsapp");
+
+const progressoContainer = document.querySelector(".questionario-progresso");
+const acoesQuestionario = document.querySelector(".questionario-acoes");
+
+if (
+    formQuestionario &&
+    etapasQuestionario.length &&
+    btnAvancar &&
+    btnVoltar &&
+    btnRefazer &&
+    resultadoContainer
+) {
+
+    let perguntaAtual = 0;
+
+    const totalPerguntas = etapasQuestionario.length;
+
+    const nomesGrupos = [
+        "objetivo",
+        "perfil",
+        "conteudo",
+        "prioridade"
+    ];
+
+    function atualizarQuestionario() {
+
+        etapasQuestionario.forEach((etapa, index) => {
+
+            etapa.classList.toggle("ativa", index === perguntaAtual);
+
+        });
+
+        const porcentagem = ((perguntaAtual + 1) / totalPerguntas) * 100;
+
+        progressoTexto.textContent =
+            `Pergunta ${perguntaAtual + 1} de ${totalPerguntas}`;
+
+        progressoPorcentagem.textContent = `${porcentagem}%`;
+
+        progressoBarra.style.width = `${porcentagem}%`;
+
+        btnVoltar.disabled = perguntaAtual === 0;
+
+        btnAvancar.innerHTML = perguntaAtual === totalPerguntas - 1
+            ? 'Ver recomendação <i class="fa-solid fa-check"></i>'
+            : 'Próxima pergunta <i class="fa-solid fa-arrow-right"></i>';
+    }
+
+    function obterRespostas() {
+
+        const respostas = {};
+
+        for (const nome of nomesGrupos) {
+
+            const selecionada = formQuestionario.querySelector(
+                `input[name="${nome}"]:checked`
+            );
+
+            if (!selecionada) {
+                return null;
+            }
+
+            respostas[nome] = selecionada.value;
+        }
+
+        return respostas;
+    }
+
+    function recomendarServico(respostas) {
+
+        const pontos = {
+            landing: 0,
+            institucional: 0,
+            portfolio: 0
+        };
+
+        // Objetivo
+        if (respostas.objetivo === "empresa") pontos.institucional += 2;
+        if (respostas.objetivo === "produto") pontos.landing += 3;
+        if (respostas.objetivo === "trabalhos") pontos.portfolio += 3;
+
+        // Perfil
+        if (respostas.perfil === "empresa") pontos.institucional += 2;
+        if (respostas.perfil === "profissional") pontos.portfolio += 2;
+        if (respostas.perfil === "produto") pontos.landing += 2;
+
+        // Conteúdo
+        if (respostas.conteudo === "empresa") pontos.institucional += 3;
+        if (respostas.conteudo === "produto") pontos.landing += 3;
+        if (respostas.conteudo === "trabalhos") pontos.portfolio += 3;
+
+        // Prioridade
+        if (respostas.prioridade === "contatos") pontos.landing += 2;
+        if (respostas.prioridade === "credibilidade") pontos.institucional += 2;
+        if (respostas.prioridade === "exposicao") pontos.portfolio += 2;
+
+        const maiorPontuacao = Math.max(
+            pontos.landing,
+            pontos.institucional,
+            pontos.portfolio
+        );
+
+        // Critério de desempate
+        let servico;
+
+        if (pontos.landing === maiorPontuacao) {
+            servico = "landing";
+        } else if (pontos.institucional === maiorPontuacao) {
+            servico = "institucional";
+        } else {
+            servico = "portfolio";
+        }
+
+        const recomendacoes = {
+
+            landing: {
+                titulo: "Landing Page",
+                descricao: "Pelas suas respostas, uma Landing Page pode ser a melhor escolha para seu projeto. Ela permite destacar um produto ou serviço específico, apresentar seus benefícios e incentivar visitantes a entrar em contato ou solicitar um orçamento."
+            },
+
+            institucional: {
+                titulo: "Site Institucional",
+                descricao: "Pelas suas respostas, recomendamos um Site Institucional. Ele permite apresentar sua empresa, seus serviços, informações importantes e canais de contato, fortalecendo sua credibilidade no ambiente digital."
+            },
+
+            portfolio: {
+                titulo: "Site para Portfólio",
+                descricao: "Pelas suas respostas, um Site para Portfólio pode atender melhor às suas necessidades. Ele permite organizar e apresentar seus trabalhos, projetos e experiências de maneira profissional."
+            }
+
+        };
+
+        return recomendacoes[servico];
+    }
+
+    function mostrarResultado() {
+
+        const respostas = obterRespostas();
+
+        if (!respostas) {
+            alert("Selecione uma opção antes de continuar.");
+            return;
+        }
+
+        const recomendacao = recomendarServico(respostas);
+
+        resultadoTitulo.textContent = recomendacao.titulo;
+        resultadoDescricao.textContent = recomendacao.descricao;
+
+        const mensagem = `Olá! Respondi ao questionário da GC Create e recebi a recomendação de ${recomendacao.titulo}. Gostaria de saber mais sobre esse serviço.`;
+
+        resultadoWhatsapp.href =
+            `https://wa.me/5511947705159?text=${encodeURIComponent(mensagem)}`;
+
+        formQuestionario.hidden = true;
+        progressoContainer.hidden = true;
+
+        resultadoContainer.hidden = false;
+    }
+
+    btnAvancar.addEventListener("click", () => {
+
+        const grupoAtual = nomesGrupos[perguntaAtual];
+
+        const selecionada = formQuestionario.querySelector(
+            `input[name="${grupoAtual}"]:checked`
+        );
+
+        if (!selecionada) {
+            alert("Selecione uma opção para continuar.");
+            return;
+        }
+
+        if (perguntaAtual < totalPerguntas - 1) {
+
+            perguntaAtual++;
+
+            atualizarQuestionario();
+
+        } else {
+
+            mostrarResultado();
+
+        }
+
+    });
+
+    btnVoltar.addEventListener("click", () => {
+
+        if (perguntaAtual > 0) {
+
+            perguntaAtual--;
+
+            atualizarQuestionario();
+
+        }
+
+    });
+
+    btnRefazer.addEventListener("click", () => {
+
+        perguntaAtual = 0;
+
+        formQuestionario.reset();
+
+        resultadoContainer.hidden = true;
+        formQuestionario.hidden = false;
+        progressoContainer.hidden = false;
+
+        atualizarQuestionario();
+
+    });
+
+    atualizarQuestionario();
+
+}
+
+
+// FAQ - abrir e fechar respostas
+
+document.querySelectorAll(".faq-pergunta").forEach((botao) => {
+    botao.addEventListener("click", () => {
+        const respostaId = botao.getAttribute("aria-controls");
+        const resposta = document.getElementById(respostaId);
+
+        const estaAberto = botao.getAttribute("aria-expanded") === "true";
+
+        botao.setAttribute("aria-expanded", String(!estaAberto));
+        resposta.hidden = estaAberto;
+    });
+});

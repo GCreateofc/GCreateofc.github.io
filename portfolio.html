@@ -12,6 +12,7 @@
     <meta property="og:image" content="https://gcreateofic.github.io/Logo.jpg">
     <meta property="og:url" content="https://gcreateofic.github.io/portfolio.html">
     <meta property="og:type" content="website">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
 
@@ -42,16 +43,379 @@
     </header>
 
     <main>
-        <section id="portifolio">
-            <h2>Portfólio</h2>
 
-            <div class="cards">
-                <div class="card">
-                    <h3>🚀 Seu negócio aqui!</h3>
-                    <p>Seja o primeiro cliente da GC Create e tenha seu site com condições especiais.</p>
-                    <a href="contato.html" class="btn">Quero ser o primeiro!</a>
-                </div>
+        <section class="portfolio-hero">
+
+            <span class="secao-etiqueta">NOSSO PORTFÓLIO</span>
+
+            <h1>Projetos que dão vida às <span>ideias.</span></h1>
+
+            <p>
+                Explore nossos projetos demonstrativos e descubra
+                como diferentes negócios podem ganhar destaque
+                por meio de uma presença digital profissional.
+            </p>
+        </section>
+
+        <section id="portfolio" class="portfolio-projetos">
+
+            <div class="portfolio-titulo">
+
+                <span>PROJETOS DEMONSTRATIVOS</span>
+
+                <h2>Conheça nossos trabalhos</h2>
+
+                <p>
+                    Soluções digitais desenvolvidas para diferentes
+                    segmentos e necessidades.
+                </p>
             </div>
+
+            <div class="filtros">
+
+                <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+                <button class="filtro-btn" data-filtro="landing">Landing Page</button>
+                <button class="filtro-btn" data-filtro="institucional">Institucional</button>
+                <button class="filtro-btn" data-filtro="portfolio">Portfolio</button>
+            </div>
+
+            <div class="projetos-grid">
+
+                <article class="projeto-card" data-categoria="landing">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/barber house/imagens/logo.png" alt="Barber House">
+                    </div>
+
+                    <div class="projeto-info">
+
+                        <span>Landing Page</span>
+
+                        <h3>Barber House</h3>
+
+                        <p>
+                            Site moderno para uma barbearia, com apresentação
+                            dos serviços, galeria e agendamento pelo WhatsApp.
+                        </p>
+
+                        <a href="Demos/barber house/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="institucional">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/sacservice/imagens/logo.png" alt="SAC Service">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Institucional</span>
+
+                        <h3>SAC Service</h3>
+
+                        <p>
+                            Site institucional para uma empresa especializada
+                            em soluções e serviços de segurança.
+                        </p>
+
+                        <a href="Demos/sacservice/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="landing">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/glowskin/imagens/logo.jpg" alt="Glow Skin">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Landing Page</span>
+
+                        <h3>GlowSkin</h3>
+
+                        <p>
+                            Landing page moderna desenvolvida para
+                            apresentação de uma marca de skincare.
+                        </p>
+
+                        <a href="Demos/glowskin/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="landing">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/Impact Sound/Imagens/logo.png" alt="Impact Sound">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Landing Page</span>
+
+                        <h3>Impact Sound</h3>
+
+                        <p>
+                            Landing page para apresentação de uma marca de
+                            equipamentos de áudio.
+                        </p>
+
+                        <a href="Demos/Impact Sound/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="institucional">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/terraforce/imagens/logo.png" alt="Terra Force">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Institucional</span>
+
+                        <h3>Terra Force</h3>
+
+                        <p>
+                            Site institucional desenvolvido para apresentar
+                            os serviços e fortalecer a presença digital
+                            da TerraForce.
+                        </p>
+
+                        <a href="Demos/terraforce/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="institucional">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/PrimeNutrition/imagens/logo.png" alt="Prime Nutrition">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Institucional</span>
+
+                        <h3>Prime Nutrition</h3>
+
+                        <p>
+                            Site institucional desenvolvido para apresentar 
+                            a marca Prime Nutrition, sua proposta e identidade.
+                        </p>
+
+                        <a href="Demos/PrimeNutrition/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="landing">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/belle-buffet/imagens/logo.png" alt="Belle Buffet">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Landing Page</span>
+
+                        <h3>Belle Buffet</h3>
+
+                        <p>
+                           Site desenvolvido para apresentar a Belle Buffet,
+                           sua proposta de alta gastronomia e atuação
+                           no mercado de eventos.
+                        </p>
+
+                        <a href="Demos/belle-buffet/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="institucional">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/Solare Energia/imagens/logo.png" alt="Solare Energia">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Institucional</span>
+
+                        <h3>Solare Energia</h3>
+
+                        <p>
+                            Site institucional one page para o segmento
+                            de energia solar, com apresentação de soluções,
+                            projetos, benefícios, depoimentos, FAQ e orçamento.
+                        </p>
+
+                        <a href="Demos/Solare Energia/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="institucional">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/sorriso-leve/imagens/logo.png" alt="Sorriso Leve">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Institucional</span>
+
+                        <h3>Sorriso Leve</h3>
+
+                        <p>
+                            Site para clínica odontológica, com apresentação
+                            da clínica, tratamentos, diferenciais, estrutura
+                            e direcionamento para agendamento de consultas.
+                        </p>
+
+                        <a href="Demos/sorriso-leve/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="institucional">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/brasa77/imagens/logo.png" alt="Brasa 77">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Institucional</span>
+
+                        <h3>Brasa 77</h3>
+
+                        <p>
+                            Site para hamburgueria artesanal com cardápio
+                            digital interativo, filtros de produtos,
+                            carrinho de pedidos e integração com WhatsApp.
+                        </p>
+
+                        <a href="Demos/brasa77/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="institucional">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/Patas&Cia/imagens/logo.png" alt="Patas & Cia">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Institucional</span>
+
+                        <h3>Patas & Cia</h3>
+
+                        <p>
+                            Site institucional para pet shop, com apresentação
+                            de produtos, serviços e cuidados para animais
+                            de estimação.
+                        </p>
+
+                        <a href="Demos/Patas&Cia/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-categoria="portfolio">
+
+                    <div class="projeto-imagem">
+                        <img src="Demos/designer/imagens/logo.png" alt="Arthur Valen">
+                    </div>
+                    
+                    <div class="projeto-info">
+
+                        <span>Portfólio</span>
+
+                        <h3>Arthur Valen</h3>
+
+                        <p>
+                           Site portfólio desenvolvido para apresentar
+                           trabalhos, projetos e fortalecer a presença
+                           profissional do designer.
+                        </p>
+
+                        <a href="Demos/designer/index.html"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-projeto">
+                           Visualizar projeto →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="portfolio-cta">
+
+            <span class="secao-etiqueta">VAMOS CONSTRUIR SEU PROJETO?</span>
+
+            <h2>Seu negócio também pode ter um site profissional.</h2>
+
+            <p>
+                Apresente sua ideia e descubra como a GC Create
+                pode ajudar a fortalecer sua presença digital.
+            </p>
+
+            <a href="contato.html" class="btn">
+                Solicitar orçamento
+            </a>
         </section>
     </main>
 
