@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIME DETAIL | Cuidado Automotivo de Alto Nível</title>
+    <meta name="description" content="PRIME DETAIL — Estética automotiva e acessórios para quem valoriza cada detalhe. São Paulo - SP.">
+    <meta name="theme-color" content="#0A0A0A">
+    <link rel="icon" type="image/png" size="32x32" href="favicon_io/favicon-32x32.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+
+        <a href="#inicio" class="brand" aria-label="PRIME DETAIL - Início">
+            <img src="imagens/logo.jpeg" alt="PRIME DETAIL Logo">
+        </a>
+
+        <nav class="nav-links" aria-label="Navegação Principal">
+
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#acessorios">Acessórios</a>
+            <a href="#resultados">Resultados</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <a href="#contato" class="nav-cta">
+            SOLICITAR ORÇAMENTO
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuOpen"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu">
+
+            <i data-lucide="menu"></i>
+        </button>
+    </header>
+
+    <nav
+        class="mobile-menu"
+        id="mobileMenu"
+        aria-label="Menu mobile"
+        aria-hidden="true"
+        inert>
+
+        <button
+            class="menu-close"
+            id="menuClose"
+            aria-label="Fechar menu">
+
+            <i data-lucide="x"></i>
+        </button>
+
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#acessorios">Acessórios</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <div class="hero-text">
+
+                    <div class="eyebrow">
+                        Estética automotiva premium
+                    </div>
+
+                    <h1>
+                        SEU CARRO.
+                        <span>NOSSA</span>
+                        OBRA-PRIMA.
+                    </h1>
+
+                    <p class="hero-description">
+                        Estética automotiva e acessórios para quem
+                        valoriza cada detalhe. Tecnologia, cuidado
+                        e sofisticação para transformar a experiência
+                        com seu veículo.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a 
+                            href="#contato"
+                            class="button button-primary">
+
+                            SOLICITAR ORÇAMENTO
+
+                            <i
+                                data-lucide="arrow-up-right"
+                                aria-hidden="true">
+                            </i>
+                        </a>
+
+                        <a 
+                            href="#servicos"
+                            class="button button-outline">
+
+                            CONHECER SERVIÇOS
+
+                            <i
+                                data-lucide="arrow-down"
+                                aria-hidden="true">
+                            </i>
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span></span>
+                        São Paulo - SP
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+
+                    <img
+                        class="hero-image"
+                        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85"
+                        alt="Carro esportivo em destaque"
+                        fetchpriority="high"
+                        >
+
+                        <div class="image-label">
+                            <span>PRIME DETAIL</span>
+                            - EXCELÊNCIA EM CADA DETALHE
+                        </div>
+
+                        <div class="hero-index">
+                            EST. AUTOMOTIVE EXPERIENCE
+                        </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="servicos">
+
+            <div class="services-container">
+
+                <div class="section-header">
+
+                    <div class="eyebrow">
+                        Excelência em cada detalhe
+                    </div>
+
+                    <div class="services-heading">
+
+                        <div>
+                            <h2>
+                                NOSSOS
+                                <span>SERVIÇOS.</span>
+                            </h2>
+
+                            <p>
+                                Cuidado especializado, tecnologia e precisão
+                                para elevar o padrão do seu veículo.
+                            </p>
+                        </div>
+
+                        <div class="carousel-controls">
+
+                            <button
+                                class="carousel-arrow"
+                                id="servicesPrev"
+                                aria-label="Serviço anterior">
+
+                                <i data-lucide="arrow-left"></i>
+                            </button>
+
+                            <button
+                                class="carousel-arrow"
+                                id="servicesNext"
+                                aria-label="Próximo serviço">
+
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="services-carousel"
+                    id="servicesCarousel"
+                    aria-label="Carrossel de serviços">
+
+                    <article class="service-card">
+
+                        <div class="service-image">
+
+                            <img src="imagens/vitrificacao.jpg" alt="Aplicação de proteção na pintura automotiva" loading="lazy">
+
+                            <span class="service-number">01</span>
+                        </div>
+
+                        <div class="service-info">
+
+                            <span class="service-category">
+                                PROTEÇÃO E BRILHO
+                            </span>
+
+                            <h3>VITRIFICAÇÃO DE PINTURA</h3>
+
+                            <p>
+                                Proteção avançada para a pintura, com brilho
+                                intenso, maior facilidade de limpeza e
+                                acabamento sofisticado.
+                            </p>
+
+                            <a href="#contato" class="service-link">
+                                SOLICITAR ORÇAMENTO
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-image">
+
+                            <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=900&q=85" alt="Polimento técnico de veículo" loading="lazy">
+
+                            <span class="service-number">02</span>
+                        </div>
+
+                        <div class="service-info">
+
+                            <span class="service-category">
+                                RESTAURAÇÃO ESTÉTICA
+                            </span>
+
+                            <h3>POLIMENTO TÉCNICO</h3>
+
+                            <p>
+                                Tratamento especializado para recuperar o
+                                brilho, melhorar a aparência e valorizar
+                                os detalhes da pintura.
+                            </p>
+
+                            <a href="#contato" class="service-link">
+                                SOLICITAR ORÇAMENTO
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-image">
+
+                            <img src="imagens/higienizacao.jpg" alt="Interior de veículo em processo de detalhamento" loading="lazy">
+
+                            <span class="service-number">03</span>
+                        </div>
+
+                        <div class="service-info">
+
+                            <span class="service-category">
+                                CUIDADO INTERNO
+                            </span>
+
+                            <h3>HIGIENIZAÇÃO INTERNA</h3>
+
+                            <p>
+                                Limpeza detalhada dos revestimentos e 
+                                superfícies internas para renovar o
+                                ambiente e o conforto do veículo.
+                            </p>
+
+                            <a href="#contato" class="service-link">
+                                SOLICITAR ORÇAMENTO
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-image">
+
+                            <img src="imagens/acabamento-premium.jpg" alt="Veículo com acabamento automotivo premium" loading="lazy">
+
+                            <span class="service-number">04</span>
+                        </div>
+
+                        <div class="service-info">
+
+                            <span class="service-category">
+                                PROTEÇÃO AVANÇADA
+                            </span>
+
+                            <h3>PPF - PROTEÇÃO DE PINTURA</h3>
+
+                            <p>
+                                Película de proteção desenvolvida para 
+                                ajudar a preservar a pintura contra
+                                pequenos impactos e riscos do cotidiano.
+                            </p>
+
+                            <a href="#contato" class="service-link">
+                                SOLICITAR ORÇAMENTO
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="services-footer">
+                    <span>01 - 04</span>
+                    <span>DESLIZE PARA EXPLORAR</span>
+                </div>
+            </div>
+        </section>
+
+                <section class="accessories" id="acessorios">
+
+            <div class="accessories-container">
+
+                <div class="accessories-header">
+
+                    <div class="eyebrow">
+                        Tecnologia, estilo e personalidade
+                    </div>
+
+                    <div class="accessories-heading">
+
+                        <div>
+                            <h2>
+                                VITRINE
+                                <span>PREMIUM.</span>
+                            </h2>
+
+                            <p>
+                                Acessórios selecionados para valorizar
+                                cada detalhe do seu veículo.
+                            </p>
+                        </div>
+
+                        <div class="accesories-count">
+                            <strong>12</strong>
+                            <span>PRODUTOS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-filters" aria-label="Filtrar produtos">
+
+                    <button
+                        class="filter-button active"
+                        type="button"
+                        data-filter="todos"
+                        aria-pressed="true">
+
+                        TODOS
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-filter="iluminacao"
+                        aria-pressed="false">
+
+                        ILUMINAÇÃO
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-filter="multimidia"
+                        aria-pressed="false">
+
+                        MULTIMÍDIA
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-filter="interior"
+                        aria-pressed="false">
+
+                        INTERIOR
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-filter="protecao"
+                        aria-pressed="false">
+
+                        PROTEÇÃO
+                    </button>
+                </div>
+
+                <div class="products-grid" id="productsGrid">
+
+                    <article
+                        class="product-card"
+                        data-category="iluminacao"
+                        data-name="Kit LED Premium"
+                        data-price="R$ 249,90"
+                        data-description="Kit de iluminação LED de alta intensidade, com visual moderno e excelente presença na estrada. Consulte compatibilidade com seu veículo.">
+
+                        <div class="product-image">
+                            <img src="imagens/kit-led-premium.jpg" alt="Kit de lâmpadas LED automotivas premium" loading="lazy">
+
+                            <span class="product-category">
+                                ILUMINAÇÃO
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-001</span>
+
+                            <h3>Kit LED Premium</h3>
+
+                            <p class="product-description">
+                                Iluminação moderna e alta intensidade.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 249,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes do Kit LED Premium">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="product-card"
+                        data-category="iluminacao"
+                        data-name="Farol auxiliar"
+                        data-price="R$ 189,90"
+                        data-description="Farol auxiliar para complementar a iluminação do veículo. Consulte modelos disponíveis e compatibilidade de instalação.">
+
+                        <div class="product-image">
+                            <img src="imagens/farol-auxiliar.jpg" alt="Farol auxiliar automotivo" loading="lazy">
+
+                            <span class="product-category">
+                                ILUMINAÇÃO
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-002</span>
+
+                            <h3>Farol auxiliar</h3>
+
+                            <p class="product-description">
+                                Mais presença e iluminação para seu carro.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 189,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes do Farol auxiliar">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                     <article
+                        class="product-card"
+                        data-category="iluminacao"
+                        data-name="Lâmpadas LED internas"
+                        data-price="R$ 89,90"
+                        data-description="Lâmpadas LED para iluminação interna do veículo. Consulte modelos disponíveis e compatibilidade de instalação.">
+
+                        <div class="product-image">
+                            <img src="imagens/led-interno.jpg" alt="Lâmpadas LED para iluminação interna automotiva" loading="lazy">
+
+                            <span class="product-category">
+                                ILUMINAÇÃO
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-003</span>
+
+                            <h3>Lâmpadas LED Internas</h3>
+
+                            <p class="product-description">
+                                Interior com iluminação moderna.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 89,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes das Lâmpadas LED internas">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                     <article
+                        class="product-card"
+                        data-category="multimidia"
+                        data-name="Central multimídia"
+                        data-price="R$ 799,90"
+                        data-description="Central multimídia com tela digital para modernizar o painel e ampliar as opções de entretenimento e conectividade. Consulte compatibilidade.">
+
+                        <div class="product-image">
+                            <img src="imagens/central-multimidia.jpg" alt="Central multimídia com tela instalada no painel de um carro." loading="lazy">
+
+                            <span class="product-category">
+                                MULTIMÍDIA
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-004</span>
+
+                            <h3>Central multimídia</h3>
+
+                            <p class="product-description">
+                                Tecnologia e conectividade no painel.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 799,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes da Central multimídia">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="product-card"
+                        data-category="multimidia"
+                        data-name="Câmera de ré"
+                        data-price="R$ 159,90"
+                        data-description="Câmera de ré para auxiliar nas manobras e facilitar a visualização da área traseira do veículo.">
+
+                        <div class="product-image">
+                            <img src="imagens/camera-re.jpg" alt="Câmera de ré automotiva" loading="lazy">
+
+                            <span class="product-category">
+                                MULTIMÍDIA
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-005</span>
+
+                            <h3>Câmera de ré</h3>
+
+                            <p class="product-description">
+                                Mais praticidade nas manobras.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 159,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes da Câmera de ré">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="product-card"
+                        data-category="multimidia"
+                        data-name="Sensor de Estacionamento"
+                        data-price="R$ 219,90"
+                        data-description="Sistema de sensores para auxiliar na identificação de obstáculos durante as manobras de estacionamento.">
+
+                        <div class="product-image">
+                            <img src="imagens/sensor-estacionamento.jpg" alt="Kit de sensores de estacionamento automotivo" loading="lazy">
+
+                            <span class="product-category">
+                                MULTIMÍDIA
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-006</span>
+
+                            <h3>Sensor de Estacionamento</h3>
+
+                            <p class="product-description">
+                                Auxílio inteligente nas manobras.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 219,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes do Sensor de Estacionamento">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="product-card"
+                        data-category="interior"
+                        data-name="Tapetes Personalizados"
+                        data-price="R$ 179,90"
+                        data-description="Tapetes automotivos personalizados para valorizar o interior e contribuir para a proteção do assoalho do veículo.">
+
+                        <div class="product-image">
+                            <img src="imagens/tapetes-personalizados.jpg" alt="Tapetes personalizados para o interior do veículo." loading="lazy">
+
+                            <span class="product-category">
+                                INTERIOR
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-007</span>
+
+                            <h3>Tapetes Personalizados</h3>
+
+                            <p class="product-description">
+                                Proteção e acabamento para o interior.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 179,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes dos Tapetes Personalizados">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="product-card"
+                        data-category="interior"
+                        data-name="Iluminação Ambiente"
+                        data-price="R$ 229,90"
+                        data-description="Sistema de iluminação ambiente para criar uma atmosfera personalizada e sofisticada no interior do veículo.">
+
+                        <div class="product-image">
+                            <img src="imagens/iluminacao-ambiente.jpg" alt="Iluminação ambiente LED decorativa no interior de um carro." loading="lazy">
+
+                            <span class="product-category">
+                                INTERIOR
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-008</span>
+
+                            <h3>Iluminação Ambiente</h3>
+
+                            <p class="product-description">
+                                Personalidade e sofisticação interna.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 229,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes da Iluminação Ambiente">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="product-card"
+                        data-category="interior"
+                        data-name="Organizador Automotivo"
+                        data-price="R$ 69,90"
+                        data-description="Organizador para manter objetos e acessórios do dia a dia mais bem acomodados dentro do veículo.">
+
+                        <div class="product-image">
+                            <img src="imagens/organizador-automotivo.jpg" alt="Organizador de objetos para interior automotivo." loading="lazy">
+
+                            <span class="product-category">
+                                INTERIOR
+                            </span>
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-009</span>
+
+                            <h3>Organizador Automotivo</h3>
+
+                            <p class="product-description">
+                                Organização e praticidade no dia a dia.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 69,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes do Organizador Automotivo">
+
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-category="protecao"
+                        data-name="Selante Automotivo"
+                        data-price="R$ 119,90"
+                        data-description="Selante para auxiliar na proteção da superfície da pintura e proporcionar acabamento brilhante.">
+
+                        <div class="product-image">
+
+                            <img
+                                src="imagens/selante-automotivo.jpg"
+                                alt="Frasco de selante para proteção de pintura automotiva"
+                                loading="lazy">
+
+                            <span class="product-category">
+                                PROTEÇÃO
+                            </span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-010</span>
+
+                            <h3>Selante Automotivo</h3>
+
+                            <p class="product-description">
+                                Proteção e brilho para a pintura.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 119,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes do Selante Automotivo">
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="product-card"
+                        data-category="protecao"
+                        data-name="Kit de Cuidados"
+                        data-price="R$ 199,90"
+                        data-description="Kit demonstrativo com itens para limpeza e conservação automotiva. Consulte a composição e os produtos disponíveis.">
+
+                        <div class="product-image">
+
+                            <img
+                                src="imagens/kit-cuidados.jpg"
+                                alt="Kit de produtos para limpeza e cuidados automotivos"
+                                loading="lazy">
+
+                            <span class="product-category">
+                                PROTEÇÃO
+                            </span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-011</span>
+
+                            <h3>Kit de Cuidados</h3>
+
+                            <p class="product-description">
+                                Tudo para cuidar do seu veículo.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 199,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes do Kit de Cuidados">
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article
+                        class="product-card"
+                        data-category="protecao"
+                        data-name="Cera de Proteção Premium"
+                        data-price="R$ 149,90"
+                        data-description="Cera automotiva para proporcionar brilho e uma camada de proteção à pintura, valorizando o acabamento do veículo.">
+
+                        <div class="product-image">
+
+                            <img
+                                src="imagens/cera-premium.jpg"
+                                alt="Pote de cera premium para proteção da pintura automotiva"
+                                loading="lazy">
+
+                            <span class="product-category">
+                                PROTEÇÃO
+                            </span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-reference">PD-012</span>
+
+                            <h3>Cera de Proteção Premium</h3>
+
+                            <p class="product-description">
+                                Brilho intenso e cuidado com a pintura.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="product-price">
+                                    R$ 149,90
+                                </strong>
+
+                                <button
+                                    class="product-details"
+                                    type="button"
+                                    aria-label="Ver detalhes da Cera de Proteção Premium">
+                                    <i data-lucide="arrow-up-right"></i>
+                                </button>
+
+                            </div>
+
+                            <a href="#contato" class="product-quote">
+                                SOLICITAR ORÇAMENTO
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <!-- AVISO DEMONSTRATIVO -->
+
+                <div class="products-disclaimer">
+                    <i data-lucide="info"></i>
+                    <span>
+                        Produtos, imagens e preços ilustrativos para
+                        apresentação demonstrativa do projeto.
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact-section" id="contato">
+
+            <div class="contact-container">
+
+                <div class="contact-content">
+
+                    <span class="section-tag">
+                        <span class="tag-line"></span>
+                        ENTRE EM CONTATO
+                    </span>
+
+                    <h2>
+                        SEU CARRO MERECE
+                        <span>ESSE CUIDADO.</span>
+                    </h2>
+
+                    <p>
+                        Pronto para transformar a aparência do veículo?
+                        Entre em contato com a nossa equipe e solicite
+                        um orçamento personalizado.
+                    </p>
+
+                    <div class="contact-actions">
+
+                        <a 
+                            href="https://wa.me/5511999999999" 
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="button button-primary">
+                            <img
+                                src="https://cdn.simpleicons.org/whatsapp/FFFFFF"
+                                alt=""
+                                width="18"
+                                height="18">
+                            SOLICITAR ORÇAMENTO
+                        </a>
+
+                        <a 
+                            href="https://www.instagram.com/primedetail.demo"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="contact-instagram">
+                            <img
+                                src="https://cdn.simpleicons.org/instagram/FFFFFF"
+                                alt=""
+                                width="18"
+                                height="18">
+                            @primedetail.demo
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+
+                    <div class="contact-info-item">
+
+                        <div class="contact-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+
+                        <div>
+                            <span>LOCALIZAÇÃO</span>
+                            <p>São Paulo - SP</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+
+                        <div class="contact-icon">
+                            <i data-lucide="clock"></i>
+                        </div>
+
+                        <div>
+                            <span>ATENDIMENTO</span>
+                            <p>Entre em contato para consultar disponibilidade.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+
+                        <div class="contact-icon">
+                            <img
+                                src="https://cdn.simpleicons.org/whatsapp/FFFFFF"
+                                alt=""
+                                width="18"
+                                height="18">
+                        </div>
+
+                        <div>
+                            <span>ORÇAMENTOS</span>
+                            <p>Atendimento personalizado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL DE DETALHES DO PRODUTO -->
+
+        <div class="product-modal" id="productModal" aria-hidden="true" inert>
+
+            <div class="product-modal-overlay" data-modal-close></div>
+
+            <div
+                class="product-modal-content"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="modalProductName">
+
+                <button
+                    class="product-modal-close"
+                    type="button"
+                    data-modal-close
+                    aria-label="Fechar detalhes">
+                    <i data-lucide="x"></i>
+                </button>
+
+                <span class="modal-category" id="modalProductCategory">
+                    CATEGORIA
+                </span>
+
+                <h3 id="modalProductName">
+                    Nome do produto
+                </h3>
+
+                <p id="modalProductDescription">
+                    Descrição do produto.
+                </p>
+
+                <strong id="modalProductPrice">
+                    R$ 0,00
+                </strong>
+
+                <a href="#contato" class="button button-primary">
+                    SOLICITAR ORÇAMENTO
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#inicio" class="footer-logo">
+                    <img src="imagens/logo.jpeg" alt="PRIME DETAIL">
+                </a>
+
+                <p>
+                    Cuidado automotivo de alto nível.
+                    Excelência, tecnologia e sofisticação
+                    em cada detalhe.
+                </p>
+
+                <span class="footer-location">
+                    <i data-lucide="map-pin"></i>
+                    São Paulo - SP
+                </span>
+            </div>
+
+            <div class="footer-social">
+
+                <h3>ACOMPANHE</h3>
+                
+                <div class="footer-social-links">
+
+                <a 
+                    href="https://www.instagram.com/primedetail.demo" 
+                    target="_blank" 
+                    rel="noopener noreferrer">
+                    <img
+                        src="https://cdn.simpleicons.org/instagram/FFFFFF"
+                        alt=""
+                        width="18"
+                        height="18">
+                </a>
+
+                <a 
+                    href="https://wa.me/5511999999999" 
+                    target="_blank" 
+                    rel="noopener noreferrer">
+                    <img
+                        src="https://cdn.simpleicons.org/whatsapp/FFFFFF"
+                        alt=""
+                        width="18"
+                        height="18">
+                </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 PRIME DETAIL. Todos os direitos reservados.
+            </p>
+
+            <span>
+                Desenvolvido por <strong><a href="https://www.gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></strong>
+            </span>
+
+            <a href="#inicio" class="footer-back-top">
+                VOLTAR AO TOPO
+                <i data-lucide="arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
