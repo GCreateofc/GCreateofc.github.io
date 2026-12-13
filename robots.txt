@@ -1,0 +1,5 @@
+User-agent: *
+# As demos são sites de negócios fictícios, usados só como amostra no portfólio.
+Disallow: /Demos/
+
+Sitemap: https://gccreate.com.br/sitemap.xml

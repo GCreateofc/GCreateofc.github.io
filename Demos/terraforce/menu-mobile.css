@@ -1,0 +1,134 @@
+/* =========================================================
+   MENU MOBILE (HAMBÚRGUER)
+   O botão é criado pelo menu-mobile.js. Sem JavaScript, o menu
+   original continua visível.
+   ========================================================= */
+
+:root {
+    --menu-fundo: #1c1c1c;
+    --menu-texto: #f2f2f2;
+    --menu-borda: rgba(255, 255, 255, 0.1);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    header.tem-menu,
+    .menu-pai {
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+
+    /* Logo no tamanho natural, para o botão caber ao lado */
+    .menu-pai .logo {
+        width: auto !important;
+        flex-shrink: 0;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch !important;
+        justify-content: center !important;
+        gap: 5px !important;
+        flex-shrink: 0;
+
+        width: 44px !important;
+        height: 44px !important;
+        margin-left: auto;
+        padding: 0 11px !important;
+
+        background: transparent;
+        border: 1px solid var(--menu-borda);
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 100%;
+        margin: 0 !important;
+        height: 2px;
+        background: var(--menu-texto);
+        border-radius: 2px;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    header.menu-aberto .menu-toggle span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    header.menu-aberto .menu-toggle span:nth-child(2) {
+        opacity: 0;
+    }
+
+    header.menu-aberto .menu-toggle span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    header.tem-menu nav {
+        display: none !important;
+    }
+
+    header.tem-menu.menu-aberto nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        z-index: 1000;
+
+        display: flex !important;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        width: 100%;
+        margin: 0;
+        padding: 8px 20px 18px;
+
+        background: var(--menu-fundo);
+        border-bottom: 1px solid var(--menu-borda);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    header.tem-menu.menu-aberto nav ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        align-items: stretch !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0;
+        list-style: none;
+    }
+
+    header.tem-menu.menu-aberto nav li {
+        width: 100%;
+    }
+
+    header.tem-menu.menu-aberto nav a {
+        display: block;
+        padding: 14px 4px;
+
+        border-bottom: 1px solid var(--menu-borda);
+
+        color: var(--menu-texto);
+        font-size: 16px !important;
+        text-align: left;
+    }
+
+    header.tem-menu.menu-aberto nav a::after {
+        display: none;
+    }
+
+    /* Botão de destaque do menu (ex.: Contato, Comprar) */
+    header.tem-menu.menu-aberto nav a[class*="btn"] {
+        margin-top: 14px;
+        border-bottom: none;
+        text-align: center;
+    }
+}

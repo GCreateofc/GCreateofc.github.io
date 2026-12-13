@@ -594,7 +594,8 @@ footer {
         visibility 0.3s ease;
 }
 
-/* Some quando o rodapé aparece, para não cobrir os textos dele */
+/* Some ao rolar a página e quando o rodapé aparece, para não cobrir conteúdo */
+.avatar-box.fora-do-topo,
 .avatar-box.sobre-rodape {
     opacity: 0;
     visibility: hidden;
@@ -650,7 +651,7 @@ footer {
 }
 
 /* Em telas menores o avatar cobria textos e botões */
-@media (max-width: 1100px) {
+@media (max-width: 1400px) {
     .avatar-box {
         display: none;
     }
@@ -2187,6 +2188,9 @@ footer {
 
 .btn-orcamento {
     display: inline-flex;
+
+    border: none;
+    font-size: 1rem;
     align-items: center;
     justify-content: center;
     gap: 12px;
@@ -3477,25 +3481,27 @@ footer {
    ========================================================= */
 
 #sobre {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(40px, 6vw, 80px);
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sobre-texto {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 20px;
-
-    max-width: 700px;
-    margin: 0 auto;
-    padding-left: 30px;
-
-    border-left: 4px solid var(--azul);
-
-    text-align: left;
 }
 
 #sobre h1 {
-    margin-bottom: 48px;
+    margin-bottom: 12px;
 
     color: var(--branco);
-    font-size: 36px;
+    font-size: clamp(32px, 4.5vw, 44px);
     font-weight: 750;
     letter-spacing: -0.8px;
 }
@@ -3506,6 +3512,77 @@ footer {
     color: var(--cinza);
     font-size: 18px;
     line-height: 1.8;
+}
+
+#sobre .btn {
+    margin-top: 12px;
+}
+
+/* Card com os diferenciais, à direita do texto */
+.sobre-fatos {
+    padding: clamp(28px, 3vw, 40px);
+
+    border: 1px solid rgba(38, 139, 255, 0.25);
+    border-radius: 16px;
+
+    background:
+        radial-gradient(circle at top right, rgba(38, 139, 255, 0.12), transparent 60%),
+        var(--superficie);
+}
+
+.sobre-fatos h2 {
+    margin-bottom: 24px;
+    font-size: 22px;
+    letter-spacing: -0.3px;
+}
+
+.sobre-fatos ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    list-style: none;
+}
+
+.sobre-fatos li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.sobre-fatos li i {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 10px;
+
+    background: rgba(38, 139, 255, 0.12);
+    color: var(--azul);
+    font-size: 18px;
+}
+
+.sobre-fatos strong {
+    display: block;
+    margin-bottom: 2px;
+
+    color: var(--branco);
+    font-size: 16px;
+}
+
+.sobre-fatos span {
+    color: var(--cinza);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    #sobre {
+        grid-template-columns: 1fr;
+    }
 }
 
 

@@ -3,15 +3,20 @@
    LOADING
 ======================================== */
 
-window.addEventListener('load', () => {
+// Esconde assim que o HTML estiver pronto, sem esperar imagens.
+function esconderLoading() {
     const loading = document.getElementById('loading');
 
     if (loading) {
-        setTimeout(() => {
-            loading.classList.add('escondido');
-        }, 600);
+        loading.classList.add('escondido');
     }
-});
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', esconderLoading);
+} else {
+    esconderLoading();
+}
 
 
 /* ========================================
@@ -244,6 +249,47 @@ function escreverTexto() {
 }
 
 escreverTexto();
+
+// O avatar só aparece no topo da página. Ao rolar, ele some para
+// não ficar por cima dos cards e textos; volta quando o visitante sobe.
+const avatarTopo = document.querySelector('.avatar-box');
+
+if (avatarTopo) {
+    let cobreConteudo = false;
+
+    // Confere se, com a página no topo, o avatar ou o balão ficariam
+    // por cima de algum card, texto ou imagem. Se sim, ele não aparece.
+    const conferirEspaco = () => {
+        const partes = [avatarTopo, ...avatarTopo.querySelectorAll('*')]
+            .map((el) => el.getBoundingClientRect())
+            .filter((r) => r.width > 0);
+
+        const alvos = document.querySelectorAll(
+            'main h1, main h2, main h3, main p, main img, main a, main button, main li, main [class*="card-"], main [class^="card"], .sobre-fatos'
+        );
+
+        cobreConteudo = [...alvos].some((el) => {
+            const r = el.getBoundingClientRect();
+            const topo = r.top + window.scrollY;
+            const base = r.bottom + window.scrollY;
+
+            return r.width > 0 && partes.some((p) =>
+                p.left < r.right && p.right > r.left && p.top < base && p.bottom > topo
+            );
+        });
+
+        conferirRolagem();
+    };
+
+    const conferirRolagem = () => {
+        avatarTopo.classList.toggle('fora-do-topo', cobreConteudo || window.scrollY > 120);
+    };
+
+    window.addEventListener('scroll', conferirRolagem, { passive: true });
+    window.addEventListener('resize', conferirEspaco);
+    window.addEventListener('load', conferirEspaco);
+    conferirEspaco();
+}
 
 // Esconde o avatar quando o rodapé entra na tela
 const avatarBox = document.querySelector('.avatar-box');
