@@ -1131,6 +1131,16 @@ footer {
 }
 
 
+/* Projetos em destaque (home) — reaproveita os cards do portfólio */
+
+.destaques-acao {
+    display: flex;
+    justify-content: center;
+
+    margin-top: var(--espaco-6);
+}
+
+
 /* =========================================================
    4. DIFERENCIAIS
    ========================================================= */
@@ -1585,6 +1595,9 @@ footer {
     position: relative;
 
     max-width: 850px;
+
+    /* Divide o título em linhas de tamanho parecido (evita uma palavra sozinha) */
+    text-wrap: balance;
     margin: 0 auto 22px;
 
     color: var(--branco);
