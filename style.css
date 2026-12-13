@@ -12,6 +12,8 @@
     --preto: #080b12;
     --azul: #268bff;
     --azul-escuro: #155eef;
+    --azul-botao: #1870e6;   /* fundo de botões com texto branco (contraste 4,7) */
+    --azul-texto: #3d97ff;   /* texto azul sobre cards escuros (contraste 5,0) */
     --branco: #ffffff;
     --cinza: #aab4c4;
     --cinza-escuro: #111722;
@@ -108,6 +110,21 @@ textarea {
 
 section {
     padding: var(--espaco-secao) 6%;
+}
+
+/* Texto lido por leitores de tela, mas invisível na tela */
+.visualmente-oculto {
+    position: absolute !important;
+
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
 }
 
 section h2 {
@@ -1697,8 +1714,8 @@ footer {
 }
 
 .filtro-btn.ativo {
-    background: var(--azul);
-    border-color: var(--azul);
+    background: var(--azul-botao);
+    border-color: var(--azul-botao);
     color: var(--branco);
 
     box-shadow: 0 8px 25px rgba(38, 139, 255, 0.2);
@@ -1829,7 +1846,7 @@ footer {
     border-radius: 7px;
 
     background: rgba(38, 139, 255, 0.1);
-    color: var(--azul);
+    color: var(--azul-texto);
 
     font-size: 13px;
     font-weight: 600;
@@ -1841,8 +1858,8 @@ footer {
 }
 
 .btn-projeto:hover {
-    background: var(--azul);
-    border-color: var(--azul);
+    background: var(--azul-botao);
+    border-color: var(--azul-botao);
     color: var(--branco);
 }
 
@@ -1937,10 +1954,10 @@ footer {
 
     padding: 15px 32px;
 
-    border: 1px solid var(--azul);
+    border: 1px solid var(--azul-botao);
     border-radius: 8px;
 
-    background: var(--azul);
+    background: var(--azul-botao);
     color: var(--branco);
 
     font-weight: 700;
@@ -2401,7 +2418,7 @@ footer {
 
     border-radius: 7px;
 
-    background: var(--azul);
+    background: var(--azul-botao);
     color: var(--branco);
 
     font-size: 14px;
@@ -3346,7 +3363,7 @@ footer {
 
     border-radius: 8px;
 
-    background: var(--azul);
+    background: var(--azul-botao);
     color: var(--branco);
 
     font-weight: 700;
@@ -3686,7 +3703,7 @@ footer {
 }
 
 .btn-exemplo:hover {
-    background: var(--azul);
+    background: var(--azul-botao);
     color: var(--branco);
 }
 
