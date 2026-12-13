@@ -416,7 +416,7 @@ img {
     display: block;
     margin-top: 2px;
     color: #7d8882;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 
@@ -577,7 +577,7 @@ img {
     display: block;
     margin-top: 3px;
     color: var(--cinza);
-    font-size: 11px;
+    font-size: 12px;
 }
 
 
@@ -856,7 +856,7 @@ img {
 }
 
 .sobre-badge span {
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.4;
 }
 
@@ -1074,7 +1074,7 @@ img {
     margin-bottom: 15px;
 
     color: #f5c18d;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 1.3px;
 }
@@ -1191,7 +1191,7 @@ img {
 
 .footer-bottom p {
     color: rgba(255, 255, 255, 0.48);
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .footer-bottom strong {
@@ -1451,11 +1451,11 @@ img {
     }
 
     .hero-card-flutuante strong {
-        font-size: 11px;
+        font-size: 12px;
     }
 
     .hero-card-flutuante span {
-        font-size: 9px;
+        font-size: 12px;
     }
 
     .hero-paw-destaque {
@@ -1559,7 +1559,7 @@ img {
     }
 
     .hero-tag {
-        font-size: 11px;
+        font-size: 12px;
     }
 
     .hero-imagem {
@@ -1582,11 +1582,11 @@ img {
     }
 
     .hero-diferencial strong {
-        font-size: 10px;
+        font-size: 12px;
     }
 
     .hero-diferencial span {
-        font-size: 8px;
+        font-size: 12px;
     }
 
     .sobre-preview-imagem > img {

@@ -250,7 +250,7 @@ ul {
     align-items: center;
     gap: 8px;
     color: var(--gold);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.8px;
     text-transform: uppercase;
@@ -376,7 +376,7 @@ ul {
 
 .hero-stat span {
     color: var(--text-muted);
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .hero-card {
@@ -412,7 +412,7 @@ ul {
     display: block;
     margin-bottom: 8px;
     color: var(--gold);
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.4px;
 }
@@ -547,7 +547,7 @@ ul {
 .about-badge span {
     display: block;
     color: var(--text-muted);
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .about-content .section-tag {
@@ -705,7 +705,7 @@ ul {
     margin-bottom: 7px;
     color: var(--text-muted);
     font-family: 'Montserrat', sans-serif;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 1px;
 }
@@ -736,7 +736,7 @@ ul {
     align-items: center;
     gap: 8px;
     color: var(--gold);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
     transition: var(--transition);
 }
@@ -948,7 +948,7 @@ ul {
     display: inline-block;
     margin-bottom: 7px;
     color: var(--gold);
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.5px;
 }
@@ -1038,7 +1038,7 @@ ul {
     gap: 3px;
     margin-bottom: 18px;
     color: var(--gold);
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .testimonial-card > p {
@@ -1085,7 +1085,7 @@ ul {
 .testimonial-author span {
     display: block;
     color: var(--text-muted);
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .cta-section {
@@ -1303,7 +1303,7 @@ ul {
 .contact-item span {
     display: block;
     color: var(--text-muted);
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .contact-item strong {
@@ -1357,7 +1357,7 @@ ul {
     display: block;
     margin-bottom: 8px;
     color: var(--gold);
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.5px;
 }
@@ -1411,7 +1411,7 @@ footer {
 
 .footer-brand p {
     color: var(--text-muted);
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.7;
 }
 
@@ -1461,7 +1461,7 @@ footer {
 
 .footer-bottom p {
     color: #687991;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .footer-bottom strong {
@@ -1882,7 +1882,7 @@ footer {
     }
 
     .hero-stat span {
-        font-size: 9px;
+        font-size: 12px;
     }
 
     .about-image img {
@@ -1954,7 +1954,7 @@ footer {
     }
 
     .number-item span {
-        font-size: 9px;
+        font-size: 12px;
     }
 
     .contact-cta {
@@ -2008,7 +2008,7 @@ footer {
     }
 
     .hero-stat span {
-        font-size: 8px;
+        font-size: 12px;
     }
 
     .section {

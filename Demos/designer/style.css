@@ -230,8 +230,9 @@ nav a:hover::after {
 .hero-imagem::before {
     content: "";
     position: absolute;
-    width: 430px;
-    height: 430px;
+    /* Nunca mais largo que a tela, para não criar rolagem lateral no celular */
+    width: min(430px, 100%);
+    aspect-ratio: 1;
     background: #7c3aed;
     border-radius: 50%;
     filter: blur(150px);

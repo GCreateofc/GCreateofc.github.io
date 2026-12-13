@@ -195,7 +195,7 @@
 
 .servicos-hero-card span {
     color: var(--cinza);
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .servicos-hero-pata {
@@ -381,7 +381,7 @@
     background: var(--laranja);
     color: var(--branco);
     border-radius: 30px;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 900;
     text-transform: uppercase;
     letter-spacing: 0.5px;
@@ -444,7 +444,7 @@
 
 .servico-conteudo li i {
     color: var(--laranja);
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .servico-link {
@@ -458,7 +458,7 @@
 }
 
 .servico-link i {
-    font-size: 11px;
+    font-size: 12px;
     transition: var(--transicao);
 }
 
@@ -640,7 +640,7 @@
 .diferencial-mini p {
     margin: 0;
     color: var(--cinza);
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.55;
 }
 
@@ -1007,7 +1007,7 @@
     }
 
     .servicos-hero-card span {
-        font-size: 9px;
+        font-size: 12px;
     }
 
 

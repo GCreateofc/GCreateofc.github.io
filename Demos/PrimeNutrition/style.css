@@ -229,7 +229,7 @@ button {
 
     color: var(--verde);
 
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
 
     letter-spacing: 2.2px;
@@ -425,7 +425,7 @@ button {
 
     color: var(--verde);
 
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 800;
 
     letter-spacing: 2px;
@@ -953,7 +953,7 @@ footer {
 .footer-bottom p {
     color: #686f6a;
 
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .footer-bottom i {
@@ -1090,13 +1090,13 @@ footer {
     }
 
     .menu a {
-        font-size: 11px;
+        font-size: 12px;
     }
 
     .btn-header {
         padding: 9px 13px;
 
-        font-size: 11px;
+        font-size: 12px;
     }
 
     /* HERO */
@@ -1185,7 +1185,7 @@ footer {
     .btn-header {
         padding: 8px 11px;
 
-        font-size: 10px;
+        font-size: 12px;
     }
 
     .menu ul {
