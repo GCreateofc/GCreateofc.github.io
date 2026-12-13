@@ -4,261 +4,149 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contato | SAC Service</title>
-     <meta name="description" content="Entre em contato com a SAC Service e solicite informações sobre nossas soluções profissionais em segurança.">
-     <!-- Google Fonts -->
+    <meta name="description" content="Peça uma visita técnica ou um orçamento de segurança à SAC Service. Resposta em até 24 horas.">
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="contato.css">
-    <link rel="icon" type="image/png" href="imagens/favicon.png">
-    <link rel="stylesheet" href="menu-mobile.css">
-    <script src="menu-mobile.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <header class="header">
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="index.html" class="marca" aria-label="SAC Service, página inicial">
+                <img src="imagens/escudo.png" alt="" width="121" height="120">
+                <span>SAC SERVICE<small>SEGURANÇA</small></span>
+            </a>
 
-        <a href="index.html" class="logo">
-            <img src="imagens/logo.webp" alt="SAC Service">
-        </a>
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="diferenciais.html">Diferenciais</a>
+                <a href="contato.html" class="ativo" aria-current="page">Contato</a>
+                <a href="contato.html" class="btn btn-vermelho">Solicitar orçamento</a>
+            </nav>
 
-        <nav class="menu">
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="diferenciais.html">Diferenciais</a></li>
-                <li><a href="servicos.html">Serviços</a></li>
-                <li><a href="contato.html" class="ativo">Contato</a></li>
-            </ul>
-        </nav>
-
-        <a href="https://wa.me/5511999999999" target="_blank" class="btn-header">
-            <i class="fa-brands fa-whatsapp"></i>
-            Falar no WhatsApp
-        </a>
+            <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
     </header>
 
     <main>
 
-        <section class="contato-hero">
-
-            <div class="contato-hero-conteudo">
-
-                <span class="section-tag">
-                    <i class="fa-solid fa-headset"></i>
-                    Entre em contato
-                </span>
-
-                <h1>
-                    Estamos prontos para
-                    <span>atender você.</span>
-                </h1>
-
-                <p>
-                    Precisa de uma solução profissional em segurança?
-                    Entre em contato com a SAC Service e converse
-                    com nossa equipe.
-                </p>
+        <section class="pagina-hero">
+            <div class="container">
+                <nav class="trilha" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span>Contato</span></nav>
+                <span class="etiqueta">Contato</span>
+                <h1>Estamos prontos <span>para atender você.</span></h1>
+                <p>Peça uma visita técnica ou um orçamento. Nossa equipe responde em até 24 horas.</p>
             </div>
         </section>
 
-        <section class="contato-canais">
-
-            <div class="contato-titulo">
-
-                <span class="section-tag">
-                    <i class="fa-solid fa-comments"></i>
-                    Fale conosco
-                </span>
-
-                <h2>
-                    Escolha a melhor forma de
-                    <span>entrar em contato.</span>
-                </h2>
-            </div>
-
-            <div class="contato-grid">
-
-                <a href="https://wa.me/5511999999999" target="_blank" class="contato-card whatsapp">
-
-                    <div class="contato-card-icone">
-                        <i class="fa-brands fa-whatsapp"></i>
-                    </div>
-
-                    <div class="contato-card-conteudo">
-
-                        <span>Atendimento rápido</span>
-
-                        <h3>WhatsApp</h3>
-
-                        <p>
-                            Converse diretamente com nossa equipe
-                            e tire sus dúvidas.
-                        </p>
-
-                        <strong>
-                            Falar pelo WhatsApp
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </strong>
-                    </div>
-                </a>
-
-                <a href="tel: +5511999999999" class="contato-card telefone">
-
-                    <div class="contato-card-icone">
-                        <i class="fa-solid fa-phone"></i>
-                    </div>
-
-                    <div class="contato-card-conteudo">
-
-                        <span>Atendimento telefônico</span>
-
-                        <h3>Telefone</h3>
-
-                        <p>
-                            Entre em contato diretamente
-                            com a nossa equipe.
-                        </p>
-
-                        <strong>
-                            Ligar agora
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </strong>
-                    </div>
-                </a>
-
-                <a href="mailto:contato@sacservice.com.br" class="contato-card email">
-
-                    <div class="contato-card-icone">
-                        <i class="fa-solid fa-envelope"></i>
-                    </div>
-
-                    <div class="contato-card-conteudo">
-
-                        <span>Atendimento por e-mail</span>
-
-                        <h3>E-mail</h3>
-
-                        <p>
-                            Envie sua solicitação e nossa equipe
-                            retornará o contato
-                        </p>
-
-                        <strong>
-                            Enviar e-mail
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </strong>
-                    </div>
-                </a>
-
-                <div class="contato-card horario">
-
-                    <div class="contato-card-icone">
-                        <i class="fa-solid fa-clock"></i>
-                    </div>
-
-                    <div class="contato-card-conteudo">
-
-                        <span>Disponibilidade</span>
-
-                        <h3>Horário de Atendimento</h3>
-
-                        <p>
-                            Nossa equipe está disponível para
-                            atender suas necessidades.
-                        </p>
-                        
-                        <strong>
-                            Segunda a sábado
-                        </strong>
+        <section class="secao">
+            <div class="container dividido" style="align-items:start">
+                <div>
+                    <span class="etiqueta">Fale conosco</span>
+                    <h2>Escolha o melhor <span>canal.</span></h2>
+                    <div class="canais">
+                        <a class="canal" href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer"><span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7Z"/><path d="M9 10c.5 2 2 3.5 4 4l1.2-1.2 2 1-1 2c-3.5 0-7-3.5-7-7l2-1 1 2Z"/></svg></span><strong>WhatsApp</strong><span>Resposta mais rápida</span></a>
+                        <a class="canal" href="tel:+5511999999999"><span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><strong>Telefone</strong><span>(11) 99999-9999</span></a>
+                        <a class="canal" href="mailto:contato@sacservice.com.br"><span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><strong>E-mail</strong><span>contato@sacservice.com.br</span></a>
+                        <div class="canal"><span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><strong>Central</strong><span>24 horas, todos os dias</span></div>
                     </div>
                 </div>
+
+                <form class="formulario" id="form-orcamento">
+                    <h2>Pedido de orçamento</h2>
+                    <p>Preencha os dados e continue a conversa pelo WhatsApp.</p>
+                    <div class="campos">
+                        <div class="campo">
+                            <label for="nome">Nome</label>
+                            <input id="nome" name="nome" type="text" placeholder="Seu nome" required autocomplete="name">
+                        </div>
+                        <div class="campo">
+                            <label for="empresa">Empresa ou condomínio</label>
+                            <input id="empresa" name="empresa" type="text" placeholder="Opcional" autocomplete="organization">
+                        </div>
+                        <div class="campo">
+                            <label for="telefone">Telefone</label>
+                            <input id="telefone" name="telefone" type="tel" placeholder="(11) 90000-0000" required autocomplete="tel">
+                        </div>
+                        <div class="campo">
+                            <label for="servico">Serviço</label>
+                            <select id="servico" name="servico">
+                                <option>Segurança patrimonial</option>
+                                <option>Controle de acesso</option>
+                                <option>Segurança para eventos</option>
+                                <option>Monitoramento 24h</option>
+                                <option>Rondas e vigilância</option>
+                                <option>Condomínios</option>
+                                <option>Ainda não sei</option>
+                            </select>
+                        </div>
+                        <div class="campo campo-cheio">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" placeholder="Conte como é o local e o que você precisa."></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-vermelho">Enviar pelo WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+                </form>
             </div>
         </section>
 
-        <section class="contato-cta">
-
-            <div class="contato-cta-conteudo">
-
-                <div class="contato-cta-icone">
-
-                    <i class="fa-solid fa-shield-halved"></i>
-
-                </div>
-
-                <span class="section-tag">
-                    Segurança profissional
-                </span>
-
-                <h2>
-                    Precisa de uma solução
-                    <span>para sua empresa?</span>
-                </h2>
-
-                <p>
-                    Fale com a SAC Service e descubra como podemos
-                    ajudar a proteger pessoas, empresas, eventos
-                    e patrimônios.
-                </p>
-
-                <a
-                    href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
-
-                    <i class="fa-brands fa-whatsapp"></i>
-
-                    Solicitar atendimento
-
-                </a>
-            </div>
-        </section>
     </main>
 
-    <footer>
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div class="rodape-marca">
+                <img src="imagens/logo.png" alt="SAC Service: segurança, vigilância e proteção" width="203" height="200" loading="lazy">
+                <p>Segurança patrimonial, controle de acesso, eventos e monitoramento em São Paulo.</p>
+            </div>
 
-        <div class="footer-conteudo">
-            
-            <div class="footer-logo">
+            <div>
+                <h3>Empresa</h3>
+                <ul>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="diferenciais.html">Diferenciais</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
 
-                <img src="imagens/logo.webp" alt="SAC Service">
+            <div>
+                <h3>Serviços</h3>
+                <ul>
+                    <li><a href="servicos.html">Segurança patrimonial</a></li>
+                    <li><a href="servicos.html">Controle de acesso</a></li>
+                    <li><a href="servicos.html">Eventos</a></li>
+                    <li><a href="servicos.html">Monitoramento</a></li>
+                </ul>
+            </div>
 
-                <p>
-                    Soluções profissionais para proteger
-                    o que mais importa.
-                </p>
+            <div>
+                <h3>Atendimento</h3>
+                <ul>
+                    <li>(11) 99999-9999</li>
+                    <li>contato@sacservice.com.br</li>
+                    <li>Central 24 horas, todos os dias</li>
+                </ul>
             </div>
         </div>
 
-        <div class="footer-social">
-
-            <h3>Siga-nos</h3>
-
-            <div class="social-links">
-
-                <a href="#" aria-label="Instagram">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
-
-                <a href="#" aria-label="Facebook">
-                    <i class="fa-brands fa-facebook-f"></i>
-                </a>
-
-                <a href="#" aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin-in"></i>
-                </a>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-
-            <p>
-                <i class="fa-regular fa-copyright"></i>
-                2026 SAC Service. Todos os diretos reservados.
-            </p>
+        <div class="container rodape-base">
+            <p>&copy; 2026 SAC Service. Site demonstrativo.</p>
+            <p>Desenvolvido por <a href="https://gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></p>
         </div>
     </footer>
-    
+
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20seguran%C3%A7a." class="whats-flutuante" target="_blank" rel="noopener noreferrer" aria-label="Falar com a SAC Service pelo WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+    </a>
+
 </body>
 </html>

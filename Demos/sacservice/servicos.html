@@ -1,548 +1,199 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>SAC Service | Serviços de Segurança</title>
-
-    <meta name="description"
-        content="Conheça os serviços de segurança da SAC Service para empresas, condomínios, eventos e patrimônios.">
+    <title>Serviços | SAC Service</title>
+    <meta name="description" content="Segurança patrimonial, controle de acesso, eventos, monitoramento 24h, rondas e segurança para condomínios.">
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap"
-        rel="stylesheet">
-
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <link rel="stylesheet" href="servicos.css">
-    <link rel="icon" type="image/png" href="imagens/favicon.png">
-    <link rel="stylesheet" href="menu-mobile.css">
-    <script src="menu-mobile.js" defer></script>
-
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
 
-    <!-- =====================================================
-         HEADER
-    ====================================================== -->
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="index.html" class="marca" aria-label="SAC Service, página inicial">
+                <img src="imagens/escudo.png" alt="" width="121" height="120">
+                <span>SAC SERVICE<small>SEGURANÇA</small></span>
+            </a>
 
-    <header class="header">
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="servicos.html" class="ativo" aria-current="page">Serviços</a>
+                <a href="diferenciais.html">Diferenciais</a>
+                <a href="contato.html">Contato</a>
+                <a href="contato.html" class="btn btn-vermelho">Solicitar orçamento</a>
+            </nav>
 
-        <a href="index.html" class="logo">
-            <img src="imagens/logo.webp" alt="SAC Service">
-        </a>
-
-        <nav class="menu">
-            <ul>
-                <li>
-                    <a href="index.html">Início</a>
-                </li>
-
-                <li>
-                    <a href="sobre.html">Sobre</a>
-                </li>
-
-                <li>
-                    <a href="servicos.html" class="ativo">Serviços</a>
-                </li>
-
-                <li>
-                    <a href="diferenciais.html">Diferenciais</a>
-                </li>
-
-                <li>
-                    <a href="contato.html">Contato</a>
-                </li>
-            </ul>
-        </nav>
-
-        <a href="contato.html" class="btn-header">
-            <i class="fa-solid fa-file-shield"></i>
-            Solicitar Orçamento
-        </a>
-
+            <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
     </header>
-
-
-    <!-- =====================================================
-         CONTEÚDO
-    ====================================================== -->
 
     <main>
 
-        <!-- =================================================
-             HERO
-        ================================================== -->
-
-        <section class="servicos-hero">
-
-            <div class="servicos-hero-overlay"></div>
-
-            <div class="servicos-hero-conteudo">
-
-                <span class="section-tag">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    Nossos Serviços
-                </span>
-
-                <h1>
-                    Soluções de segurança
-                    <span>para cada necessidade.</span>
-                </h1>
-
-                <p>
-                    Trabalhamos com soluções profissionais e personalizadas
-                    para proporcionar mais proteção, organização e tranquilidade.
-                </p>
-
+        <section class="pagina-hero">
+            <div class="container">
+                <nav class="trilha" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span>Serviços</span></nav>
+                <span class="etiqueta">Nossos serviços</span>
+                <h1>Soluções de segurança <span>para cada necessidade.</span></h1>
+                <p>Do posto de vigilância ao monitoramento 24 horas, montamos a solução certa para o seu espaço.</p>
             </div>
-
         </section>
 
-
-        <!-- =================================================
-             LISTA DE SERVIÇOS
-        ================================================== -->
-
-        <section class="servicos-lista">
-
-            <div class="servicos-titulo">
-
-                <span class="section-tag">
-                    <i class="fa-solid fa-shield"></i>
-                    O que oferecemos
-                </span>
-
-                <h2>
-                    Segurança pensada
-                    <span>para você.</span>
-                </h2>
-
-                <p>
-                    Conheça algumas das soluções oferecidas pela SAC Service.
-                </p>
-
+        <section class="secao">
+            <div class="container">
+                <div class="cards-3">
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">01</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-4h6v4M9 8h.01M15 8h.01M9 12h.01M15 12h.01"/></svg></span>
+                        <h3>Segurança patrimonial</h3>
+                        <p>Vigilantes treinados para proteger empresas, indústrias, comércios e patrimônios.</p>
+                        <ul><li>Postos 12h ou 24h</li><li>Rondas internas</li><li>Relatórios de ocorrência</li></ul>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">02</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="2.5"/><path d="M8.5 16a3.5 3.5 0 0 1 7 0"/></svg></span>
+                        <h3>Controle de acesso</h3>
+                        <p>Portaria e recepção com controle de visitantes, prestadores e veículos.</p>
+                        <ul><li>Cadastro de visitantes</li><li>Controle de veículos</li><li>Integração com catracas</li></ul>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">03</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 6-14 8 8z"/><path d="M14 4l1 2m4-1-2 1m3 4h-2"/></svg></span>
+                        <h3>Segurança para eventos</h3>
+                        <p>Equipe para shows, festas, feiras e eventos corporativos, do credenciamento à saída do público.</p>
+                        <ul><li>Controle de público</li><li>Credenciamento</li><li>Apoio à produção</li></ul>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">04</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h12l3 3v4l-3 3H3z"/><path d="M18 10l3-2v8l-3-2"/></svg></span>
+                        <h3>Monitoramento 24h</h3>
+                        <p>Central de monitoramento que acompanha suas câmeras e alarmes o tempo todo.</p>
+                        <ul><li>Câmeras e alarmes</li><li>Resposta a disparos</li><li>Acesso pelo celular</li></ul>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">05</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                        <h3>Rondas e vigilância</h3>
+                        <p>Rondas motorizadas e a pé, de dia e à noite, para inibir riscos antes que aconteçam.</p>
+                        <ul><li>Rondas programadas</li><li>Inspeção de áreas</li><li>Registro com horário</li></ul>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">06</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="7" height="14"/><rect x="14" y="3" width="7" height="18"/><path d="M6 11h1m-1 4h1m10-8h1m-1 4h1m-1 4h1"/></svg></span>
+                        <h3>Condomínios</h3>
+                        <p>Segurança completa para condomínios residenciais e comerciais, com equipe fixa.</p>
+                        <ul><li>Portaria e ronda</li><li>Áreas comuns</li><li>Apoio aos moradores</li></ul>
+                    </article>
+                </div>
             </div>
-
-
-            <div class="servicos-completos">
-
-
-                <!-- SERVIÇO 01 -->
-
-                <article class="servico-completo">
-
-                    <span class="servico-numero">
-                        01
-                    </span>
-
-                    <div class="servico-icone-grande">
-                        <i class="fa-solid fa-building-shield"></i>
-                    </div>
-
-                    <div class="servico-texto">
-
-                        <span>Proteção patrimonial</span>
-
-                        <h3>
-                            Segurança Patrimonial
-                        </h3>
-
-                        <p>
-                            Soluções voltadas para a proteção de empresas,
-                            condomínios, estabelecimentos comerciais e patrimônios.
-                        </p>
-
-                        <ul>
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Proteção de patrimônio
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Prevenção de riscos
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Presença profissional
-                            </li>
-                        </ul>
-
-                    </div>
-
-                </article>
-
-
-                <!-- SERVIÇO 02 -->
-
-                <article class="servico-completo">
-
-                    <span class="servico-numero">
-                        02
-                    </span>
-
-                    <div class="servico-icone-grande">
-                        <i class="fa-solid fa-id-card"></i>
-                    </div>
-
-                    <div class="servico-texto">
-
-                        <span>Organização e controle</span>
-
-                        <h3>
-                            Controle de Acesso
-                        </h3>
-
-                        <p>
-                            Controle e organização da entrada e saída de pessoas,
-                            ajudando a tornar o ambiente mais seguro e organizado.
-                        </p>
-
-                        <ul>
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Controle de visitantes
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Controle de entrada e saída
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Organização do fluxo de pessoas
-                            </li>
-                        </ul>
-
-                    </div>
-
-                </article>
-
-
-                <!-- SERVIÇO 03 -->
-
-                <article class="servico-completo">
-
-                    <span class="servico-numero">
-                        03
-                    </span>
-
-                    <div class="servico-icone-grande">
-                        <i class="fa-solid fa-people-group"></i>
-                    </div>
-
-                    <div class="servico-texto">
-
-                        <span>Proteção de eventos</span>
-
-                        <h3>
-                            Segurança para Eventos
-                        </h3>
-
-                        <p>
-                            Profissionais preparados para auxiliar na segurança,
-                            organização e controle do público durante eventos.
-                        </p>
-
-                        <ul>
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Eventos corporativos
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Festas e eventos particulares
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Controle e organização do público
-                            </li>
-                        </ul>
-
-                    </div>
-
-                </article>
-
-
-                <!-- SERVIÇO 04 -->
-
-                <article class="servico-completo">
-
-                    <span class="servico-numero">
-                        04
-                    </span>
-
-                    <div class="servico-icone-grande">
-                        <i class="fa-solid fa-video"></i>
-                    </div>
-
-                    <div class="servico-texto">
-
-                        <span>Acompanhamento</span>
-
-                        <h3>
-                            Monitoramento
-                        </h3>
-
-                        <p>
-                            Soluções para acompanhamento de ambientes e apoio
-                            na identificação e prevenção de situações de risco.
-                        </p>
-
-                        <ul>
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Acompanhamento de ambientes
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Apoio à prevenção
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Identificação de ocorrências
-                            </li>
-                        </ul>
-
-                    </div>
-
-                </article>
-
-
-                <!-- SERVIÇO 05 -->
-
-                <article class="servico-completo">
-
-                    <span class="servico-numero">
-                        05
-                    </span>
-
-                    <div class="servico-icone-grande">
-                        <i class="fa-solid fa-person-walking"></i>
-                    </div>
-
-                    <div class="servico-texto">
-
-                        <span>Prevenção</span>
-
-                        <h3>
-                            Rondas e Vigilância
-                        </h3>
-
-                        <p>
-                            Ações preventivas e acompanhamento de áreas para
-                            reforçar a segurança do ambiente.
-                        </p>
-
-                        <ul>
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Rondas preventivas
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Inspeção de áreas
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Presença ostensiva
-                            </li>
-                        </ul>
-
-                    </div>
-
-                </article>
-
-
-                <!-- SERVIÇO 06 -->
-
-                <article class="servico-completo">
-
-                    <span class="servico-numero">
-                        06
-                    </span>
-
-                    <div class="servico-icone-grande">
-                        <i class="fa-solid fa-house-shield"></i>
-                    </div>
-
-                    <div class="servico-texto">
-
-                        <span>Segurança residencial</span>
-
-                        <h3>
-                            Segurança para Condomínios
-                        </h3>
-
-                        <p>
-                            Soluções pensadas para contribuir com a proteção
-                            dos moradores, visitantes e áreas do condomínio.
-                        </p>
-
-                        <ul>
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Controle de acesso
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Proteção das áreas comuns
-                            </li>
-
-                            <li>
-                                <i class="fa-solid fa-check"></i>
-                                Apoio à segurança dos moradores
-                            </li>
-                        </ul>
-
-                    </div>
-
-                </article>
-
-            </div>
-
         </section>
 
-
-        <!-- =================================================
-             CTA
-        ================================================== -->
-
-        <section class="servicos-cta">
-
-            <div class="servicos-cta-conteudo">
-
-                <div class="servicos-cta-icone">
-                    <i class="fa-solid fa-shield-heart"></i>
+        <section class="secao secao-alt">
+            <div class="container dividido">
+                <div class="dividido-foto">
+                    <img src="imagens/monitoramento.webp" alt="Operador acompanhando dezenas de câmeras em uma central de monitoramento" width="1600" height="900" loading="lazy">
+                    <span class="tela-ao-vivo"><span class="ponto-ao-vivo"></span>Ao vivo</span>
                 </div>
-
-                <span class="section-tag">
-                    <i class="fa-solid fa-circle-check"></i>
-                    Precisa de uma solução personalizada?
-                </span>
-
-                <h2>
-                    Vamos encontrar a melhor
-                    <span>solução para você.</span>
-                </h2>
-
-                <p>
-                    Entre em contato com a SAC Service e conte
-                    o que você precisa proteger.
-                </p>
-
-                <div class="servicos-cta-botoes">
-
-                    <a href="contato.html" class="btn-principal">
-                        Solicitar Orçamento
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                    <a
-                        href="https://wa.me/5511999999999"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn-whatsapp">
-
-                        <i class="fa-brands fa-whatsapp"></i>
-                        Falar no WhatsApp
-
-                    </a>
-
+                <div>
+                    <span class="etiqueta">Monitoramento 24h</span>
+                    <h2>Olhos atentos <span>o tempo todo.</span></h2>
+                    <p class="texto-apoio">Nossa central acompanha câmeras e alarmes dia e noite. Se algo acontecer, a equipe age na hora e você é avisado.</p>
+                    <ul class="lista-check">
+                        <li>Operadores treinados em turnos de 24 horas</li>
+                        <li>Acionamento de supervisor e autoridades</li>
+                        <li>Imagens e alertas no seu celular</li>
+                    </ul>
+                    <a href="servicos.html" class="link-seta">Conhecer o monitoramento <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
                 </div>
-
             </div>
+        </section>
 
+        <section class="secao">
+            <div class="container">
+                <div class="secao-topo">
+                    <div>
+                        <span class="etiqueta">Como trabalhamos</span>
+                        <h2>Do diagnóstico <span>à operação.</span></h2>
+                    </div>
+                </div>
+                <ol class="etapas">
+                    <li class="etapa"><h3>Diagnóstico</h3><p>Visitamos o local e identificamos os pontos de risco.</p></li>
+                    <li class="etapa"><h3>Proposta</h3><p>Você recebe um plano com postos, horários e valores claros.</p></li>
+                    <li class="etapa"><h3>Implantação</h3><p>Equipe treinada para o seu espaço começa no dia combinado.</p></li>
+                    <li class="etapa"><h3>Acompanhamento</h3><p>Supervisão constante e relatórios para você acompanhar.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="chamada">
+            <div class="container">
+                <div class="chamada-caixa">
+                    <div>
+                        <h2>Precisa de uma solução personalizada?</h2>
+                        <p>Conte como é o seu espaço e montamos uma proposta sob medida.</p>
+                    </div>
+                    <a href="contato.html" class="btn">Solicitar orçamento <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+                </div>
+            </div>
         </section>
 
     </main>
 
-
-    <!-- =====================================================
-         FOOTER
-    ====================================================== -->
-
-    <footer>
-
-        <div class="footer-conteudo">
-
-
-            <!-- LOGO -->
-
-            <div class="footer-logo">
-
-                <img
-                    src="imagens/logo.webp"
-                    alt="SAC Service">
-
-                <p>
-                    Soluções profissionais para proteger
-                    o que mais importa.
-                </p>
-
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div class="rodape-marca">
+                <img src="imagens/logo.png" alt="SAC Service: segurança, vigilância e proteção" width="203" height="200" loading="lazy">
+                <p>Segurança patrimonial, controle de acesso, eventos e monitoramento em São Paulo.</p>
             </div>
 
-
-            <!-- REDES SOCIAIS -->
-
-            <div class="footer-social">
-
-                <h3>
-                    Siga-nos
-                </h3>
-
-                <div class="social-links">
-
-                    <a href="#" aria-label="Instagram">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-
-                    <a href="#" aria-label="Facebook">
-                        <i class="fa-brands fa-facebook-f"></i>
-                    </a>
-
-                    <a href="#" aria-label="LinkedIn">
-                        <i class="fa-brands fa-linkedin-in"></i>
-                    </a>
-
-                </div>
-
+            <div>
+                <h3>Empresa</h3>
+                <ul>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="diferenciais.html">Diferenciais</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
             </div>
 
-
-            <!-- COPYRIGHT -->
-
-            <div class="footer-bottom">
-
-                <p>
-                    <i class="fa-regular fa-copyright"></i>
-                    2026 SAC Service. Todos os direitos reservados.
-                </p>
-
+            <div>
+                <h3>Serviços</h3>
+                <ul>
+                    <li><a href="servicos.html">Segurança patrimonial</a></li>
+                    <li><a href="servicos.html">Controle de acesso</a></li>
+                    <li><a href="servicos.html">Eventos</a></li>
+                    <li><a href="servicos.html">Monitoramento</a></li>
+                </ul>
             </div>
 
+            <div>
+                <h3>Atendimento</h3>
+                <ul>
+                    <li>(11) 99999-9999</li>
+                    <li>contato@sacservice.com.br</li>
+                    <li>Central 24 horas, todos os dias</li>
+                </ul>
+            </div>
         </div>
 
+        <div class="container rodape-base">
+            <p>&copy; 2026 SAC Service. Site demonstrativo.</p>
+            <p>Desenvolvido por <a href="https://gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></p>
+        </div>
     </footer>
 
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20seguran%C3%A7a." class="whats-flutuante" target="_blank" rel="noopener noreferrer" aria-label="Falar com a SAC Service pelo WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+    </a>
 
 </body>
 </html>

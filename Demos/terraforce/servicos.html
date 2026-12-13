@@ -3,79 +3,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TerraForce | Serviços</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Serviços | TerraForce</title>
+    <meta name="description" content="Terraplanagem, corte e aterro, drenagem, abertura de vias, compactação e limpeza de terreno.">
     <link rel="icon" type="image/png" href="imagens/favicon.png">
-    <meta name="description" content="Conheça os serviços da TerraForce: terraplanagem, nivelamento de terreno e movimentação de terra.">
-    <link rel="stylesheet" href="menu-mobile.css">
-    <script src="menu-mobile.js" defer></script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <header>
-        <div class="logo">
-            <img src="imagens/logo.webp" class="logo-img" alt="TerraForce">
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="index.html" class="marca" aria-label="TerraForce, página inicial">
+                <img src="imagens/logo.png" alt="TerraForce Terraplanagem" width="232" height="200">
+            </a>
+
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="servicos.html" class="ativo" aria-current="page">Serviços</a>
+                <a href="projetos.html">Projetos</a>
+                <a href="contato.html">Contato</a>
+                <a href="contato.html" class="btn btn-ambar">Solicitar orçamento</a>
+            </nav>
+
+            <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="servicos.html">Serviços</a>
-            <a href="projetos.html">Projetos</a>
-            <a href="contato.html" class="btn-nav">Contato</a>
-        </nav>
     </header>
 
-    <section id="pagina-hero">
-        <h1>Nossos Serviços</h1>
-        <p>Soluções completas para sua obra do início ao fim</p>
-    </section>
+    <main>
 
-    <section id="servicos">
-        <div class="servicos-grid">
-            <div class="servico-card">
-            <span>⛰️</span>
-            <h3>Terraplanagem</h3>
-            <p>Preparação e nivelamento do terreno para construção civil e industrial. Trabalhamos com equipamentos de grande porte para garantir precisão e agilidade.</p>
-        </div>
-        <div class="servico-card">
-            <span>🚧</span>
-            <h3>Corte e Aterro</h3>
-            <p>Corte de morros e aterramento de áreas para obras de grande porte, com controle rigoroso de qualidade e segurança.</p>
-        </div>
-        <div class="servico-card">
-            <span>💧</span>
-            <h3>Drenagem</h3>
-            <p>Sistemas de drenagem para controle de água e proteção do terreno, evitando erosão e alagamentos.</p>
-        </div>
-        <div class="servico-card">
-                <span>🛣️</span>
-                <h3>Abertura de Vias</h3>
-                <p>Abertura e preparação de estradas, acessos e vias internas para condomínios, fazendas e indústrias.</p>
+        <section class="pagina-hero">
+            <div class="container">
+                <nav class="trilha" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span>Serviços</span></nav>
+                <span class="etiqueta">Nossos serviços</span>
+                <h1>Soluções do início <span>ao fim da obra</span></h1>
+                <p>Do primeiro corte à compactação final, cuidamos de todas as etapas de movimentação de terra.</p>
             </div>
-            <div class="servico-card">
-                <span>⚙️</span>
-                <h3>Compactação</h3>
-                <p>Compactação de solo para fundações e obras de engenharia, garantindo estabilidade e durabilidade.</p>
-            </div>
-            <div class="servico-card">
-                <span>🏗️</span>
-                <h3>Limpeza de Terreno</h3>
-                <p>Remoção de vegetação, entulhos e preparação inicial do terreno para início das obras.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="cta">
-        <h2>Precisa de orçamento?</h2>
-        <p>Entre em contato e nossa equipe responderá em até 24 horas.</p>
-        <a href="contato.html" class="btn-hero">Solicitar Orçamento</a>
-    </section>
+        <section class="secao secao-areia">
+            <div class="container">
+                <div class="servicos-grid">
+                    <article class="servico">
+                        <span class="servico-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="m3 20 6-9 4 5 3-3 5 7"/><circle cx="16" cy="6" r="2"/></svg></span>
+                        <h3>Terraplanagem</h3>
+                        <p>Preparação e nivelamento do terreno para obras residenciais, comerciais e industriais, com precisão de cota.</p>
+                        <ul><li>Levantamento topográfico</li><li>Nivelamento a laser</li><li>Obras de qualquer porte</li></ul>
+                    </article>
+                    <article class="servico">
+                        <span class="servico-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18"/><path d="M5 19v-5h5l3-4h6v9"/><path d="M13 10V6"/></svg></span>
+                        <h3>Corte e aterro</h3>
+                        <p>Corte de taludes e aterro compactado em camadas, com controle de qualidade em cada etapa.</p>
+                        <ul><li>Taludes estáveis</li><li>Aterro em camadas</li><li>Bota-fora licenciado</li></ul>
+                    </article>
+                    <article class="servico">
+                        <span class="servico-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/><path d="M9 14a3 3 0 0 0 3 3"/></svg></span>
+                        <h3>Drenagem</h3>
+                        <p>Sistemas de drenagem superficial e profunda que protegem o terreno de erosão e alagamento.</p>
+                        <ul><li>Valas e canaletas</li><li>Bueiros e tubulações</li><li>Contenção de erosão</li></ul>
+                    </article>
+                    <article class="servico">
+                        <span class="servico-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21 10 3"/><path d="m17 21-3-18"/><path d="M12 6v2m0 4v2m0 4v2"/></svg></span>
+                        <h3>Abertura de vias</h3>
+                        <p>Abertura e preparação de estradas, acessos e ruas internas de condomínios, fazendas e indústrias.</p>
+                        <ul><li>Base e sub-base</li><li>Cascalhamento</li><li>Drenagem lateral</li></ul>
+                    </article>
+                    <article class="servico">
+                        <span class="servico-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="12" width="18" height="6" rx="3"/><path d="M8 12V8h8v4"/><path d="M12 8V4"/></svg></span>
+                        <h3>Compactação</h3>
+                        <p>Compactação de solo para fundações e pavimentos, com ensaios que garantem a resistência do terreno.</p>
+                        <ul><li>Rolo pé de carneiro</li><li>Ensaio de compactação</li><li>Laudo técnico</li></ul>
+                    </article>
+                    <article class="servico">
+                        <span class="servico-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M6 20c0-5 2-9 6-9s6 4 6 9"/><path d="M12 11V4m-3 3 3-3 3 3"/></svg></span>
+                        <h3>Limpeza de terreno</h3>
+                        <p>Remoção de vegetação, entulho e solo orgânico para deixar a área pronta para começar a obra.</p>
+                        <ul><li>Destoca e roçada</li><li>Remoção de entulho</li><li>Descarte correto</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-    <footer>
-        <p>&copy; 2026 TerraForce. Todos os direitos reservados.</p>
-        <p>Desenvolvido por <a href="https://gcreateofic.github.io" target="_blank">GCreate</a></p>
+        <section class="secao">
+            <div class="container">
+                <div class="secao-topo">
+                    <div>
+                        <span class="etiqueta">Como trabalhamos</span>
+                        <h2>Da visita à <span>entrega</span></h2>
+                    </div>
+                </div>
+
+                <ol class="etapas">
+                    <li class="etapa"><h3>Visita técnica</h3><p>Vamos até o terreno, avaliamos o solo e entendemos o que a obra precisa.</p></li>
+                    <li class="etapa"><h3>Orçamento</h3><p>Você recebe um orçamento detalhado, com prazo e cada etapa explicada.</p></li>
+                    <li class="etapa"><h3>Execução</h3><p>Equipe e máquinas próprias no canteiro, com acompanhamento diário.</p></li>
+                    <li class="etapa"><h3>Entrega</h3><p>Terreno conferido em topografia e pronto para a próxima fase da obra.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="chamada">
+            <div class="container chamada-conteudo">
+                <div>
+                    <h2>Precisa de um orçamento?</h2>
+                    <p>Conte sobre o seu terreno e nossa equipe responde em até 24 horas.</p>
+                </div>
+                <a href="contato.html" class="btn btn-escuro">Solicitar orçamento <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div class="rodape-marca">
+                <img src="imagens/logo.png" alt="TerraForce Terraplanagem" width="232" height="200" loading="lazy">
+                <p>Terraplanagem, corte e aterro, drenagem e abertura de vias para obras de todos os portes.</p>
+            </div>
+
+            <div>
+                <h3>Navegação</h3>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="projetos.html">Projetos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Serviços</h3>
+                <ul>
+                    <li><a href="servicos.html">Terraplanagem</a></li>
+                    <li><a href="servicos.html">Corte e aterro</a></li>
+                    <li><a href="servicos.html">Drenagem</a></li>
+                    <li><a href="servicos.html">Abertura de vias</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contato</h3>
+                <ul>
+                    <li>(11) 99999-9999</li>
+                    <li>contato@terraforce.com.br</li>
+                    <li>Rua das Máquinas, 500<br>São Paulo, SP</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container rodape-base">
+            <p>&copy; 2026 TerraForce. Site demonstrativo.</p>
+            <p>Desenvolvido por <a href="https://gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></p>
+        </div>
     </footer>
-    
+
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20terraplanagem." class="whats-flutuante" target="_blank" rel="noopener noreferrer" aria-label="Falar com a TerraForce pelo WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+    </a>
+
 </body>
 </html>

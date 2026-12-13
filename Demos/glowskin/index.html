@@ -3,132 +3,367 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GlowSkin | Sua pele, sua essência</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <title>GlowSkin | Sérum facial natural e vegano</title>
+    <meta name="description" content="GlowSkin: sérum facial com vitamina C, ácido hialurônico e niacinamida. Fórmula vegana, sem parabenos, para uma pele luminosa todos os dias.">
     <link rel="icon" type="image/png" href="imagens/favicon.png">
-    <meta name="description" content="GlowSkin: sérum facial com ingredientes 100% naturais e veganos para cuidar da sua pele todos os dias.">
-    <link rel="stylesheet" href="menu-mobile.css">
-    <script src="menu-mobile.js" defer></script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <header>
-        <div class="logo">
-            <img src="imagens/logo.jpg" class="logo-img" alt="GlowSkin">
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="#inicio" class="marca" aria-label="GlowSkin, voltar ao início">
+                <img src="imagens/logo-simbolo.png" alt="" width="35" height="40">
+                <span><em>Glow</em>Skin</span>
+            </a>
+
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <a href="#beneficios">Benefícios</a>
+                <a href="#ingredientes">Ingredientes</a>
+                <a href="#como-usar">Como usar</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#duvidas">Dúvidas</a>
+                <a href="#comprar" class="btn btn-escuro menu-cta">Comprar</a>
+            </nav>
+
+            <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
-        <nav>
-            <a href="#beneficios">Benefícios</a>
-            <a href="#como-usar">Como usar</a>
-            <a href="#depoimentos">Depoimentos</a>
-            <a href="#comprar" class="btn-nav">Comprar</a>
-        </nav>
     </header>
 
-    <section id="hero">
-        <div class="hero-conteudo">
-            <span class="tag">🌿 Natural & Vegano</span>
-            <h1>Sua pele merece o melhor cuidado</h1>
-            <p>GlowSkin é o sérium facial que transforma sua rotina de beleza com ingredientes 100% naturais.</p>
-            <a href="#comprar" class="btn-hero">Quero meu GlowSkin</a>
+    <main>
 
-            <div class="hero-stats">
-                <div>
-                    <strong>10k+</strong>
-                    <span>Clientes satisfeitas</span>
+        <!-- ===================== HERO ===================== -->
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+                <div class="hero-texto">
+                    <span class="etiqueta">Sérum facial · Vegano · Cruelty-free</span>
+
+                    <h1>Pele luminosa, <em>do jeito natural.</em></h1>
+
+                    <p class="hero-sub">
+                        Vitamina C, ácido hialurônico e niacinamida em uma fórmula leve,
+                        que hidrata, uniformiza o tom e devolve o viço da sua pele em poucas semanas.
+                    </p>
+
+                    <div class="hero-acoes">
+                        <a href="#comprar" class="btn btn-escuro">Quero minha GlowSkin</a>
+                        <a href="#beneficios" class="btn btn-linha">Ver benefícios</a>
+                    </div>
+
+                    <div class="avaliacao">
+                        <span class="estrelas" aria-hidden="true">★★★★★</span>
+                        <p><strong>4,9 de 5</strong> em mais de 2.300 avaliações</p>
+                    </div>
                 </div>
-                <div>
-                    <strong>4.9★</strong>
-                    <span>Avaliação média</span>
+
+                <div class="hero-visual">
+                    <div class="hero-arco">
+                        <img src="imagens/produto.webp" alt="Frasco do sérum GlowSkin sobre uma pedra clara, com flores brancas ao lado" width="960" height="1200" fetchpriority="high">
+                    </div>
+
+                    <div class="selo selo-1">
+                        <strong>30 ml</strong>
+                        <span>rende até 60 dias</span>
+                    </div>
+
+                    <div class="selo selo-2">
+                        <span class="selo-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-11a7 7 0 0 1 14 0c0 6.6-7 11-7 11Z"/><path d="M12 7v6m-3-3h6"/></svg>
+                        </span>
+                        <span>Dermatologicamente testado</span>
+                    </div>
                 </div>
-                <div>
-                    <strong>30</strong>
-                    <span>Dias de garantia</span>
+            </div>
+        </section>
+
+        <!-- ===================== FAIXA DE SELOS ===================== -->
+        <div class="faixa" aria-label="Características da fórmula">
+            <div class="faixa-trilho">
+                <span>100% vegano</span><span>Sem parabenos</span><span>Cruelty-free</span><span>Sem fragrância</span><span>Para todos os tipos de pele</span><span>Feito no Brasil</span>
+                <span aria-hidden="true">100% vegano</span><span aria-hidden="true">Sem parabenos</span><span aria-hidden="true">Cruelty-free</span><span aria-hidden="true">Sem fragrância</span><span aria-hidden="true">Para todos os tipos de pele</span><span aria-hidden="true">Feito no Brasil</span>
+            </div>
+        </div>
+
+        <!-- ===================== BENEFÍCIOS ===================== -->
+        <section class="secao" id="beneficios">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="etiqueta">Benefícios</span>
+                    <h2>Um passo, <em>quatro cuidados.</em></h2>
+                    <p>Tudo o que a sua pele precisa em um único sérum, sem pesar e sem deixar brilho oleoso.</p>
+                </div>
+
+                <div class="beneficios-grid">
+                    <article class="beneficio">
+                        <span class="beneficio-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg>
+                        </span>
+                        <h3>Hidratação por 24 h</h3>
+                        <p>O ácido hialurônico segura a água na pele e deixa o rosto macio do começo ao fim do dia.</p>
+                    </article>
+
+                    <article class="beneficio">
+                        <span class="beneficio-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                        </span>
+                        <h3>Mais luminosidade</h3>
+                        <p>A vitamina C estabilizada devolve o viço e ajuda a pele a refletir a luz de forma natural.</p>
+                    </article>
+
+                    <article class="beneficio">
+                        <span class="beneficio-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="9"/></svg>
+                        </span>
+                        <h3>Tom uniforme</h3>
+                        <p>A niacinamida suaviza manchas e marcas de espinha com o uso contínuo.</p>
+                    </article>
+
+                    <article class="beneficio">
+                        <span class="beneficio-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M5 21c0-9 5-15 15-16-1 10-7 15-16 15"/><path d="M5 21 14 12"/></svg>
+                        </span>
+                        <h3>Fórmula limpa</h3>
+                        <p>Vegana, sem parabenos e sem fragrância. Boa até para peles sensíveis.</p>
+                    </article>
                 </div>
             </div>
+        </section>
+
+        <!-- ===================== INGREDIENTES ===================== -->
+        <section class="secao secao-rosa" id="ingredientes">
+            <div class="container ingredientes-grid">
+                <div class="ingredientes-foto">
+                    <img src="imagens/modelo.webp" alt="Mulher sorrindo enquanto aplica gotas do sérum no rosto" width="960" height="1200" loading="lazy">
+                    <div class="foto-nota">
+                        <strong>2 a 3 gotas</strong>
+                        <span>são suficientes para o rosto todo</span>
+                    </div>
+                </div>
+
+                <div class="ingredientes-texto">
+                    <span class="etiqueta">Ingredientes</span>
+                    <h2>Ativos que sua pele <em>reconhece.</em></h2>
+                    <p>Escolhemos poucos ingredientes, em concentrações que fazem diferença de verdade.</p>
+
+                    <ul class="ingredientes-lista">
+                        <li>
+                            <span class="ing-num">10%</span>
+                            <div>
+                                <h3>Vitamina C</h3>
+                                <p>Antioxidante que ilumina e protege a pele dos danos do dia a dia.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="ing-num">2%</span>
+                            <div>
+                                <h3>Ácido hialurônico</h3>
+                                <p>Atrai e mantém a água na pele, para um efeito de preenchimento imediato.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="ing-num">5%</span>
+                            <div>
+                                <h3>Niacinamida</h3>
+                                <p>Uniformiza o tom, controla a oleosidade e fortalece a barreira da pele.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="ing-num">Óleo</span>
+                            <div>
+                                <h3>Rosa mosqueta</h3>
+                                <p>Nutre e ajuda na renovação da pele, sem deixar sensação oleosa.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== RESULTADOS ===================== -->
+        <section class="resultados" aria-label="Resultados">
+            <div class="container resultados-grid">
+                <div><strong>92%</strong><span>sentiram a pele mais hidratada em 7 dias</span></div>
+                <div><strong>87%</strong><span>notaram mais luminosidade em 14 dias</span></div>
+                <div><strong>81%</strong><span>viram o tom mais uniforme em 4 semanas</span></div>
+            </div>
+            <p class="container resultados-nota">Dados ilustrativos de um site demonstrativo.</p>
+        </section>
+
+        <!-- ===================== COMO USAR ===================== -->
+        <section class="secao" id="como-usar">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="etiqueta">Como usar</span>
+                    <h2>Sua rotina em <em>menos de um minuto.</em></h2>
+                </div>
+
+                <ol class="passos">
+                    <li>
+                        <span class="passo-num">01</span>
+                        <h3>Limpe</h3>
+                        <p>Lave o rosto com água morna e um sabonete suave. Seque com leves batidinhas.</p>
+                    </li>
+                    <li>
+                        <span class="passo-num">02</span>
+                        <h3>Aplique</h3>
+                        <p>Espalhe 2 a 3 gotas com a ponta dos dedos, em movimentos suaves de dentro para fora.</p>
+                    </li>
+                    <li>
+                        <span class="passo-num">03</span>
+                        <h3>Proteja</h3>
+                        <p>Finalize com hidratante e, de dia, sempre com protetor solar.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===================== DEPOIMENTOS ===================== -->
+        <section class="secao secao-creme" id="depoimentos">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="etiqueta">Depoimentos</span>
+                    <h2>Quem usa, <em>não troca.</em></h2>
+                </div>
+
+                <div class="depoimentos-grid">
+                    <figure class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>“Minha pele nunca esteve tão hidratada. Uso há dois meses e as pessoas perguntam o que eu mudei.”</blockquote>
+                        <figcaption><span class="avatar" aria-hidden="true">AL</span><div><strong>Ana Lima</strong><span>34 anos · pele mista</span></div></figcaption>
+                    </figure>
+
+                    <figure class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>“As manchinhas de espinha clarearam bastante em três semanas. É leve e não deixa o rosto oleoso.”</blockquote>
+                        <figcaption><span class="avatar" aria-hidden="true">CM</span><div><strong>Carla Mendes</strong><span>28 anos · pele oleosa</span></div></figcaption>
+                    </figure>
+
+                    <figure class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>“Finalmente um sérum que não irrita minha pele sensível. Virou item fixo da minha rotina.”</blockquote>
+                        <figcaption><span class="avatar" aria-hidden="true">JC</span><div><strong>Juliana Costa</strong><span>41 anos · pele sensível</span></div></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== OFERTA ===================== -->
+        <section class="secao" id="comprar">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="etiqueta">Comprar</span>
+                    <h2>Escolha o seu <em>kit.</em></h2>
+                    <p>Frete grátis para todo o Brasil e 30 dias de garantia em qualquer opção.</p>
+                </div>
+
+                <div class="kits">
+                    <article class="kit">
+                        <h3>1 frasco</h3>
+                        <p class="kit-desc">Para experimentar · até 60 dias de uso</p>
+                        <p class="kit-preco"><span class="de">R$ 129,90</span> R$ 97,90</p>
+                        <p class="kit-parcela">ou 3x de R$ 32,63 sem juros</p>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20o%20kit%20com%201%20frasco%20de%20GlowSkin." class="btn btn-linha" target="_blank" rel="noopener noreferrer">Comprar 1 frasco</a>
+                    </article>
+
+                    <article class="kit kit-destaque">
+                        <span class="kit-tag">Mais vendido</span>
+                        <h3>2 frascos</h3>
+                        <p class="kit-desc">Tratamento completo · até 4 meses</p>
+                        <p class="kit-preco"><span class="de">R$ 259,80</span> R$ 169,90</p>
+                        <p class="kit-parcela">ou 3x de R$ 56,63 sem juros</p>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20o%20kit%20com%202%20frascos%20de%20GlowSkin." class="btn btn-escuro" target="_blank" rel="noopener noreferrer">Comprar 2 frascos</a>
+                    </article>
+
+                    <article class="kit">
+                        <h3>3 frascos</h3>
+                        <p class="kit-desc">Melhor preço por frasco · até 6 meses</p>
+                        <p class="kit-preco"><span class="de">R$ 389,70</span> R$ 229,90</p>
+                        <p class="kit-parcela">ou 3x de R$ 76,63 sem juros</p>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20o%20kit%20com%203%20frascos%20de%20GlowSkin." class="btn btn-linha" target="_blank" rel="noopener noreferrer">Comprar 3 frascos</a>
+                    </article>
+                </div>
+
+                <ul class="garantias">
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+                        Frete grátis para todo o Brasil
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                        30 dias de garantia ou seu dinheiro de volta
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                        Pagamento seguro por Pix ou cartão
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===================== DÚVIDAS ===================== -->
+        <section class="secao secao-creme" id="duvidas">
+            <div class="container container-estreito">
+                <div class="secao-topo">
+                    <span class="etiqueta">Dúvidas</span>
+                    <h2>Perguntas <em>frequentes.</em></h2>
+                </div>
+
+                <div class="faq">
+                    <details>
+                        <summary>Serve para qualquer tipo de pele?</summary>
+                        <p>Sim. A textura é leve e não oleosa, então funciona em pele seca, mista, oleosa e sensível. Se você tem alguma condição específica, converse com seu dermatologista.</p>
+                    </details>
+                    <details>
+                        <summary>Posso usar de dia?</summary>
+                        <p>Pode, e é até recomendado, porque a vitamina C ajuda a proteger a pele. Só não esqueça o protetor solar por cima.</p>
+                    </details>
+                    <details>
+                        <summary>Em quanto tempo vejo resultado?</summary>
+                        <p>A hidratação é sentida logo nos primeiros dias. Luminosidade e tom mais uniforme aparecem, em geral, entre duas e quatro semanas de uso diário.</p>
+                    </details>
+                    <details>
+                        <summary>Como funciona a garantia?</summary>
+                        <p>Se não gostar, é só falar com a gente em até 30 dias após o recebimento e devolvemos o valor, mesmo com o frasco aberto.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div>
+                <a href="#inicio" class="marca">
+                    <img src="imagens/logo-simbolo.png" alt="" width="35" height="40">
+                    <span><em>Glow</em>Skin</span>
+                </a>
+                <p>Revela a tua luz natural.</p>
+            </div>
+
+            <nav aria-label="Links do rodapé">
+                <a href="#beneficios">Benefícios</a>
+                <a href="#ingredientes">Ingredientes</a>
+                <a href="#comprar">Comprar</a>
+                <a href="#duvidas">Dúvidas</a>
+            </nav>
         </div>
 
-        <div class="hero-imagem">
-            <div class="produto-placeholder">🧴</div>
+        <div class="container rodape-base">
+            <p>&copy; 2026 GlowSkin. Site demonstrativo.</p>
+            <p>Desenvolvido por <a href="https://gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></p>
         </div>
-    </section>
-
-    <section id="beneficios">
-        <h2>Por que escolher o GlowSkin?</h2>
-        <div class="beneficios-grid">
-            <div class="beneficio-card">
-                <span>💧</span>
-                <h3>Hidratação Profunda</h3>
-                <p>Hidrata as camadas mais profundas da pele, deixando-a macia e radiante por até 24 horas.</p>
-            </div>
-            <div class="beneficio-card">
-                <span>✨</span>
-                <h3>Anti-idade</h3>
-                <p>Reduz linhas de expressão e manchas, devolvendo a jovialidade à sua pele.</p>
-            </div>
-            <div class="beneficio-card">
-                <span>🌿</span>
-                <h3>100% Natural</h3>
-                <p>Formulado com ingredientes naturais, sem parabenos e cruelty-free.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="como-usar">
-        <h2>Como usar</h2>
-        <div class="passos">
-            <div class="passo">
-                <span class="numero">1</span>
-                <h3>Limpe o rosto</h3>
-                <p>Lave o rosto com água morna e seque suavemente.</p>
-            </div>
-            <div class="passo">
-                <span class="numero">2</span>
-                <h3>Aplique o sérum</h3>
-                <p>Aplique 2 a 3 gotas e massageie em movimentos circulares.</p>
-            </div>
-            <div class="passo">
-                <span class="numero">3</span>
-                <h3>Finalize</h3>
-                <p>Aplique seu hidratante favorito por cima e pronto!</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="depoimentos">
-        <h2>O que nossas clientes dizem</h2>
-        <div class="depoimentos-grid">
-            <div class="depoimento-card">
-                <p>"Minha pele nunca esteve tão hidratada! Uso há 2 meses e já vi resultados incríveis."</p>
-                <strong>- Ana Lima, 34 anos</strong>
-            </div>
-            <div class="depoimento-card">
-                <p>"As manchas que eu tinha sumiram em 3 semanas. Produto incrível, super recomendo!"</p>
-                <strong>- Carla Mendes, 28 anos</strong>
-            </div>
-            <div class="depoimento-card">
-                <p>"Finalmente achei um sérum que não irrita minha pele sensível. Amei demais!"</p>
-                <strong>- Juliana Costa, 41 anos</strong>
-            </div>
-        </div>
-    </section>
-
-    <section id="comprar">
-        <h2>Comece sua transformação hoje</h2>
-        <p>Garanta seu GlowSkin com <strong>30 dias de garantia</strong> e frete grátis!</p>
-        <div class="preco">
-            <span class="preco-antigo">De R$ 189,90</span>
-            <span class="preco-atual">Por R$ 97,90</span>
-        </div>
-        <a href="#" class="btn-comprar">Comprar agora 🛒</a>
-        <p class="garantia">🔒 Compra segura • 30 dias de garantia • Frete grátis</p>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 GlowSkin. Todos os direitos reservados.</p>
-        <p>Desenvolvido por <a href="https://gcreateofc.github.io/" target="_blank">GCreate</a></p>
     </footer>
-    
+
 </body>
 </html>

@@ -3,102 +3,175 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TerraForce | Projetos</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>Projetos | TerraForce</title>
+    <meta name="description" content="Conheça obras de terraplanagem entregues pela TerraForce para condomínios, galpões, fazendas e loteamentos.">
     <link rel="icon" type="image/png" href="imagens/favicon.png">
-    <meta name="description" content="Veja projetos de terraplanagem e movimentação de terra realizados pela TerraForce.">
-    <link rel="stylesheet" href="menu-mobile.css">
-    <script src="menu-mobile.js" defer></script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    
-    <header>
-        <div class="logo">
-            <img src="imagens/logo.webp" class="logo-img" alt="TerraForce">
+
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="index.html" class="marca" aria-label="TerraForce, página inicial">
+                <img src="imagens/logo.png" alt="TerraForce Terraplanagem" width="232" height="200">
+            </a>
+
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="projetos.html" class="ativo" aria-current="page">Projetos</a>
+                <a href="contato.html">Contato</a>
+                <a href="contato.html" class="btn btn-ambar">Solicitar orçamento</a>
+            </nav>
+
+            <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="servicos.html">Serviços</a>
-            <a href="projetos.html">Projetos</a>
-            <a href="contato.html" class="btn-nav">Contato</a>
-        </nav>
     </header>
 
-    <section id="pagina-hero">
-        <h1>Nossos Projetos</h1>
-        <p>Conheça algumas das obras que já realizamos</p>
-    </section>
+    <main>
 
-    <section id="projetos">
-        <div class="projetos-grid">
+        <section class="pagina-hero">
+            <div class="container">
+                <nav class="trilha" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span>Projetos</span></nav>
+                <span class="etiqueta">Portfólio</span>
+                <h1>Obras que <span>entregamos</span></h1>
+                <p>Alguns dos terrenos que preparamos para condomínios, galpões, fazendas e loteamentos.</p>
+            </div>
+        </section>
 
-            <div class="projeto-card">
-                <div class="projeto-imagem">🏗️</div>
-                <div class="projeto-info">
-                    <span class="projeto-tag">Terraplanagem</span>
-                    <h3>Condomínio Residencial Vista Verde</h3>
-                    <p>Terraplanagem e nivelamento e 50.000 m² para construção de condomínio residencial em São Paulo.</p>
-                    <div class="projeto-detalhes">
-                        <span>📍 São Paulo, SP</span>
-                        <span>📅 2024</span>
-                    </div>
+        <section class="secao secao-areia">
+            <div class="container">
+                <div class="projetos-grid">
+                    <article class="projeto">
+                        <div class="projeto-foto">
+                            <img src="imagens/projeto-1.webp" alt="Condomínio Vista Verde: terraplanagem" width="800" height="600" loading="lazy">
+                            <span class="projeto-tag">Terraplanagem</span>
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Condomínio Vista Verde</h3>
+                            <p>Terraplanagem e nivelamento de toda a área para um condomínio residencial com 180 lotes.</p>
+                            <dl class="projeto-dados">
+                                <div><dt>Área</dt><dd>50.000 m²</dd></div>
+                                <div><dt>Local</dt><dd>São Paulo, SP</dd></div>
+                                <div><dt>Ano</dt><dd>2024</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+                    <article class="projeto">
+                        <div class="projeto-foto">
+                            <img src="imagens/projeto-2.webp" alt="Galpão LogPark: corte e aterro" width="800" height="600" loading="lazy">
+                            <span class="projeto-tag">Corte e aterro</span>
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Galpão LogPark</h3>
+                            <p>Corte, aterro compactado e plataforma pronta para a construção de um galpão logístico.</p>
+                            <dl class="projeto-dados">
+                                <div><dt>Área</dt><dd>120.000 m²</dd></div>
+                                <div><dt>Local</dt><dd>Guarulhos, SP</dd></div>
+                                <div><dt>Ano</dt><dd>2023</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+                    <article class="projeto">
+                        <div class="projeto-foto">
+                            <img src="imagens/projeto-3.webp" alt="Acesso Fazenda São João: abertura de vias" width="800" height="600" loading="lazy">
+                            <span class="projeto-tag">Abertura de vias</span>
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Acesso Fazenda São João</h3>
+                            <p>Abertura de estrada rural com base cascalhada, drenagem lateral e compactação.</p>
+                            <dl class="projeto-dados">
+                                <div><dt>Extensão</dt><dd>8 km</dd></div>
+                                <div><dt>Local</dt><dd>Campinas, SP</dd></div>
+                                <div><dt>Ano</dt><dd>2024</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+                    <article class="projeto">
+                        <div class="projeto-foto">
+                            <img src="imagens/projeto-4.webp" alt="Loteamento Bairro Novo: drenagem" width="800" height="600" loading="lazy">
+                            <span class="projeto-tag">Drenagem</span>
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Loteamento Bairro Novo</h3>
+                            <p>Movimentação de terra e sistema de drenagem completo para um loteamento de 200 lotes.</p>
+                            <dl class="projeto-dados">
+                                <div><dt>Lotes</dt><dd>200</dd></div>
+                                <div><dt>Local</dt><dd>Sorocaba, SP</dd></div>
+                                <div><dt>Ano</dt><dd>2023</dd></div>
+                            </dl>
+                        </div>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <div class="projeto-card">
-                <div class="projeto-imagem">🛣️</div>
-                <div class="projeto-info">
-                    <span class="projeto-tag">Abertura de Vias</span>
-                    <h3>Acesso Fazenda São João</h3>
-                    <p>Abertura de 8 km de estrada rural com drenagem e compactação para fazenda no interior de SP.</p>
-                    <div class="projeto-detalhes">
-                        <span>📍 Campinas, SP</span>
-                        <span>📅 2024</span>
-                    </div>
+        <section class="chamada">
+            <div class="container chamada-conteudo">
+                <div>
+                    <h2>Tem um projeto em mente?</h2>
+                    <p>Visita técnica e orçamento sem compromisso. Resposta em até 24 horas.</p>
                 </div>
+                <a href="contato.html" class="btn btn-escuro">Solicitar orçamento <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div class="rodape-marca">
+                <img src="imagens/logo.png" alt="TerraForce Terraplanagem" width="232" height="200" loading="lazy">
+                <p>Terraplanagem, corte e aterro, drenagem e abertura de vias para obras de todos os portes.</p>
             </div>
 
-            <div class="projeto-card">
-                <div class="projeto-imagem">🏭</div>
-                <div class="projeto-info">
-                    <span class="projeto-tag">Corte e Aterro</span>
-                    <h3>Galpão Industrial LogPark</h3>
-                    <p>Corte e aterro de 120.000 m² para construção de galpão logístico na região de Guarulhos.</p>
-                    <div class="projeto-detalhes">
-                        <span>📍 Guarulhos, SP</span>
-                        <span>📅 2023</span>
-                    </div>
-                </div>
+            <div>
+                <h3>Navegação</h3>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="projetos.html">Projetos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
             </div>
 
-            <div class="projeto-card">
-                <div class="projeto-imagem">💧</div>
-                <div class="projeto-info">
-                    <span class="projeto-tag">Drenagem</span>
-                    <h3>Sistema de Drengem Bairro Novo</h3>
-                    <p>Implantação de sistema de drenagem em loteamento residencial de 200 lotes.</p>
-                    <div class="projeto-detalhes">
-                        <span>📍 Sorocaba, SP</span>
-                        <span>📅 2023</span>
-                    </div>
-                </div>
+            <div>
+                <h3>Serviços</h3>
+                <ul>
+                    <li><a href="servicos.html">Terraplanagem</a></li>
+                    <li><a href="servicos.html">Corte e aterro</a></li>
+                    <li><a href="servicos.html">Drenagem</a></li>
+                    <li><a href="servicos.html">Abertura de vias</a></li>
+                </ul>
             </div>
 
+            <div>
+                <h3>Contato</h3>
+                <ul>
+                    <li>(11) 99999-9999</li>
+                    <li>contato@terraforce.com.br</li>
+                    <li>Rua das Máquinas, 500<br>São Paulo, SP</li>
+                </ul>
+            </div>
         </div>
-    </section>
 
-    <section id="cta">
-        <h2>Tem um projeto em mente?</h2>
-        <p>Entre em contato e nossa equipe responderá em até 24 horas.</p>
-        <a href="contato.html" class="btn-hero">Solicitar Orçamento</a>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 TerraForce. Todos os direitos reservados.</p>
-        <p>Desenvolvido por <a href="https:gcreateofic.github.io" target="_blank">GCreate</a></p>
+        <div class="container rodape-base">
+            <p>&copy; 2026 TerraForce. Site demonstrativo.</p>
+            <p>Desenvolvido por <a href="https://gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></p>
+        </div>
     </footer>
+
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20terraplanagem." class="whats-flutuante" target="_blank" rel="noopener noreferrer" aria-label="Falar com a TerraForce pelo WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+    </a>
 
 </body>
 </html>

@@ -4,347 +4,191 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Diferenciais | SAC Service</title>
-    <meta name="description" content="Conheça os diferenciais da SAC Service e descubra por que contar com profissionais preparados faz a diferença na segurança do seu patrimônio.">
+    <meta name="description" content="Vigilantes formados, central 24 horas, resposta rápida e plano de segurança sob medida.">
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="diferenciais.css">
-    <link rel="icon" type="image/png" href="imagens/favicon.png">
-    <link rel="stylesheet" href="menu-mobile.css">
-    <script src="menu-mobile.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <header class="header">
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="index.html" class="marca" aria-label="SAC Service, página inicial">
+                <img src="imagens/escudo.png" alt="" width="121" height="120">
+                <span>SAC SERVICE<small>SEGURANÇA</small></span>
+            </a>
 
-        <a href="index.html" class="logo">
-            <img src="imagens/logo.webp" alt="SAC Service">
-        </a>
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="diferenciais.html" class="ativo" aria-current="page">Diferenciais</a>
+                <a href="contato.html">Contato</a>
+                <a href="contato.html" class="btn btn-vermelho">Solicitar orçamento</a>
+            </nav>
 
-        <nav class="menu">
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="servicos.html">Serviços</a></li>
-                <li><a href="diferenciais.html" class="ativo">Diferenciais</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
-
-        <a href="contato.html" class="btn-header">
-            <i class="fa-solid fa-file-shield"></i>
-            Solicitar Orçamento
-        </a>
+            <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
     </header>
 
     <main>
 
-        <section class="diferenciais-hero">
-
-            <div class="diferenciais-hero-overlay"></div>
-
-            <div class="diferenciais-hero-conteudo">
-
-                <span class="hero-tag">
-                    <i class="fa-solid fa-star"></i>
-                    Nossos Diferenciais
-                </span>
-
-                <h1>
-                    Segurança com
-                    <span>profissionalismo.</span>
-                </h1>
-
-                <p>
-                    Mais do que proteger patrimõnios, a SAC Service
-                    trabalha para proporcionar tranquilidade,
-                    confiança e segurança aos nossos clientes.
-                </p>
+        <section class="pagina-hero">
+            <div class="container">
+                <nav class="trilha" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span>Diferenciais</span></nav>
+                <span class="etiqueta">Diferenciais</span>
+                <h1>Por que escolher <span>a SAC Service.</span></h1>
+                <p>Mais do que proteger patrimônios, trabalhamos para que você tenha tranquilidade.</p>
             </div>
         </section>
 
-        <section class="diferenciais-intro">
-
-            <div class="section-tag">
-
-                <i class="fa-solid fa-shield-halved"></i>
-
-                Por que escolher a SAC Service?
-            </div>
-
-            <h2>
-                Um serviço pensado para
-                <span>cada necessidade.</span>
-            </h2>
-
-            <p>
-                Entendemos que cada ambiente possui necessidades
-                diferentes. Por isso, buscamos oferecer soluções
-                personalizadas, aliando profissionais preparados,
-                responsabilidade e atendimento próximo.
-            </p>
-        </section>
-
-        <section class="diferenciais-lista">
-
-            <div class="diferenciais-grid-page">
-
-                <article class="diferencial-page-card">
-
-                    <div class="diferencial-numero">
-                        01
-                    </div>
-
-                    <div class="diferencial-page-icone">
-
-                        <i class="fa-solid fa-user-shield"></i>
-
-                    </div>
-
-                    <h3>
-                        Profissionais Preparados
-                    </h3>
-
-                    <p>
-                        Equipe preparada para atuar com
-                        responsibilidade, atenção e postura
-                        profissional em diferentes situações.
-                    </p>
-                </article>
-
-                <article class="diferencial-page-card">
-
-                    <div class="diferencial-numero">
-                        02
-                    </div>
-
-                    <div class="diferencial-page-icone">
-
-                        <i class="fa-solid fa-handshake"></i>
-
-                    </div>
-
-                    <h3>
-                        Confiança
-                    </h3>
-
-                    <p>
-                       Construímos relações baseadas em
-                       responsabilidade, transparência,
-                       respeito e compromisso.
-                    </p>
-                </article>
-
-                <article class="diferencial-page-card">
-
-                    <div class="diferencial-numero">
-                        03
-                    </div>
-
-                    <div class="diferencial-page-icone">
-
-                        <i class="fa-solid fa-gears"></i>
-
-                    </div>
-
-                    <h3>
-                        Soluções personalizadas
-                    </h3>
-
-                    <p>
-                        Cada cliente possui uma realidade.
-                        Por isso, buscamos desenvolver soluções
-                        adequadas às suas necessidades.
-                    </p>
-                </article>
-
-                <article class="diferencial-page-card">
-
-                    <div class="diferencial-numero">
-                        04
-                    </div>
-
-                    <div class="diferencial-page-icone">
-
-                        <i class="fa-solid fa-headset"></i>
-
-                    </div>
-
-                    <h3>
-                        Atendimento Especializado
-                    </h3>
-
-                    <p>
-                        Estamos disponíveis para entender
-                        suas necessidades e auxiliar na escolha
-                        da melhor solução.
-                    </p>
-                </article>
-
-                <article class="diferencial-page-card">
-
-                    <div class="diferencial-numero">
-                        05
-                    </div>
-
-                    <div class="diferencial-page-icone">
-
-                        <i class="fa-solid fa-bolt"></i>
-
-                    </div>
-
-                    <h3>
-                        Agilidade e Eficiência
-                    </h3>
-
-                    <p>
-                        Buscamos respostas rápidas e eficientes
-                        para garantir um atendimento adequado
-                        às necessidades de cada cliente.
-                    </p>
-                </article>
-
-                <article class="diferencial-page-card">
-
-                    <div class="diferencial-numero">
-                        06
-                    </div>
-
-                    <div class="diferencial-page-icone">
-
-                        <i class="fa-solid fa-shield-heart"></i>
-
-                    </div>
-
-                    <h3>
-                        Compromisso
-                    </h3>
-
-                    <p>
-                        Nosso compromisso é contribuir para que
-                        pessoas, empresas e patrimônios estejam
-                        mais protegidos e tranquilos.
-                    </p>
-                </article>
-            </div>
-        </section>
-
-        <section class="diferencial-destaque">
-
-            <div class="destaque-icone">
-
-                <i class="fa-solid fa-shield-halved"></i>
-            </div>
-
-            <div class="destaque-conteudo">
-
-                <span class="section-tag">
-                    Segurança é compromisso
-                </span>
-
-                <h2>
-                    Proteção começa com
-                    <span>confiança.</span>
-                </h2>
-
-                <p>
-                    Escolher uma empresa de segurança é confiar
-                    a proteção do que é importante. Por isso,
-                    trabalhamos com responsabilidade e atenção
-                    em cada detalhe.
-                </p>
-            </div>
-        </section>
-
-        <section class="cta">
-
-            <div class="cta-conteudo">
-
-                <div class="cta-icone">
-
-                    <i class="fa-solid fa-shield-heart"></i>
-
-                </div>
-
-                <span class="section-tag">
-                    Conte com a SAC Service
-                </span>
-
-                <h2>
-                    Sua segurança merece
-                    <span>atenção profissional</span>
-                </h2>
-
-                <p>
-                    Entre em contato conosco e descubra
-                    uma solução adequada para sua necessidade.
-                </p>
-
-                <div class="cta-botoes">
-
-                    <a href="contato.html" class="btn-principal">
-
-                        <i class="fa-solid fa-file-shield"></i>
-
-                        Solicitar Orçamento
-                    </a>
-
-                    <a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
-                        <i class="fa-brands fa-whatsapp"></i>
-
-                        Falar no WhatsApp
-
-                    </a>
+        <section class="secao">
+            <div class="container">
+                <div class="cards-3">
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">01</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="2.5"/><path d="M8.5 16a3.5 3.5 0 0 1 7 0"/></svg></span>
+                        <h3>Vigilantes formados</h3>
+                        <p>Toda a equipe tem curso de formação de vigilante e passa por reciclagem periódica.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">02</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                        <h3>Central 24 horas</h3>
+                        <p>Atendimento e supervisão todos os dias, inclusive fins de semana e feriados.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">03</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+                        <h3>Resposta rápida</h3>
+                        <p>Supervisores em rota para chegar rápido quando algo foge do normal.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">04</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+                        <h3>Plano sob medida</h3>
+                        <p>Visita técnica e plano de segurança pensado para o seu espaço e a sua rotina.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">05</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+                        <h3>Supervisão constante</h3>
+                        <p>Visitas de supervisão aos postos e relatórios para você acompanhar tudo.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-num" aria-hidden="true">06</span>
+                        <span class="card-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 0 0 1.4 0l4.6-4.6a1 1 0 0 0 0-1.4L14 8"/><path d="m3 12 5-5 4 4-2 2a1 1 0 0 1-1.4 0L8 12"/><path d="m14 8-3-3-2 2"/></svg></span>
+                        <h3>Contrato transparente</h3>
+                        <p>Proposta detalhada, sem taxas escondidas e com fiscalização garantida.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <footer>
+        <section class="numeros" aria-label="Números da SAC Service">
+            <div class="container numeros-grid">
+                <div class="numero"><strong>98<span>%</span></strong><span>de renovação de contratos</span></div>
+                <div class="numero"><strong>15<span>min</span></strong><span>tempo médio de resposta</span></div>
+                <div class="numero"><strong>350<span>+</span></strong><span>vigilantes na equipe</span></div>
+                <div class="numero"><strong>24<span>h</span></strong><span>central de monitoramento</span></div>
+            </div>
+        </section>
 
-            <div class="footer-conteudo">
-
-                <div class="footer-logo">
-
-                    <img src="imagens/logo.webp" alt="SAC Service">
-
-                    <p>
-                        Soluções profissionais para proteger
-                        o que mais importa.
-                    </p>
+        <section class="secao">
+            <div class="container">
+                <div class="secao-topo">
+                    <div>
+                        <span class="etiqueta">Dúvidas</span>
+                        <h2>Perguntas <span>frequentes.</span></h2>
+                    </div>
                 </div>
+                <div class="faq">
+                    <details>
+                        <summary>Vocês fazem visita técnica antes do orçamento?</summary>
+                        <p>Sim. A visita é gratuita e serve para entender os pontos de risco, a rotina do local e montar uma proposta que faça sentido para você.</p>
+                    </details>
+                    <details>
+                        <summary>Atendem contratos de curto prazo, como eventos?</summary>
+                        <p>Atendemos. Para eventos, montamos a equipe pelo número de convidados e pelo tipo de evento, inclusive em finais de semana e feriados.</p>
+                    </details>
+                    <details>
+                        <summary>E se o vigilante faltar?</summary>
+                        <p>Temos equipe de reserva e um supervisor responsável pelo seu contrato. O posto é coberto sem que você precise se preocupar.</p>
+                    </details>
+                    <details>
+                        <summary>Como acompanho o serviço?</summary>
+                        <p>Você recebe relatórios periódicos e tem contato direto com o gestor do contrato. No monitoramento, também acompanha as câmeras pelo celular.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
 
-                <div class="footer-social">
+        <section class="chamada">
+            <div class="container">
+                <div class="chamada-caixa">
+                    <div>
+                        <h2>Sua segurança merece atenção profissional.</h2>
+                        <p>Fale com a nossa equipe e receba uma proposta em até 24 horas.</p>
+                    </div>
+                    <a href="contato.html" class="btn">Solicitar orçamento <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+                </div>
+            </div>
+        </section>
 
-            <h3>Siga-nos</h3>
+    </main>
 
-            <div class="social-links">
+    <footer class="rodape">
+        <div class="container rodape-grid">
+            <div class="rodape-marca">
+                <img src="imagens/logo.png" alt="SAC Service: segurança, vigilância e proteção" width="203" height="200" loading="lazy">
+                <p>Segurança patrimonial, controle de acesso, eventos e monitoramento em São Paulo.</p>
+            </div>
 
-                <a href="#" aria-label="Instagram">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
+            <div>
+                <h3>Empresa</h3>
+                <ul>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="diferenciais.html">Diferenciais</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
 
-                <a href="#" aria-label="Facebook">
-                    <i class="fa-brands fa-facebook-f"></i>
-                </a>
+            <div>
+                <h3>Serviços</h3>
+                <ul>
+                    <li><a href="servicos.html">Segurança patrimonial</a></li>
+                    <li><a href="servicos.html">Controle de acesso</a></li>
+                    <li><a href="servicos.html">Eventos</a></li>
+                    <li><a href="servicos.html">Monitoramento</a></li>
+                </ul>
+            </div>
 
-                <a href="#" aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin-in"></i>
-                </a>
+            <div>
+                <h3>Atendimento</h3>
+                <ul>
+                    <li>(11) 99999-9999</li>
+                    <li>contato@sacservice.com.br</li>
+                    <li>Central 24 horas, todos os dias</li>
+                </ul>
             </div>
         </div>
 
-        <div class="footer-bottom">
+        <div class="container rodape-base">
+            <p>&copy; 2026 SAC Service. Site demonstrativo.</p>
+            <p>Desenvolvido por <a href="https://gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></p>
+        </div>
+    </footer>
 
-                <p>
-                    <i class="fa-regular fa-copyright"></i>
-                    2026 SAC Service. Todos os diretos reservados.
-                </p>
-            </div>
-        </footer>
-    </main>
-    
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20seguran%C3%A7a." class="whats-flutuante" target="_blank" rel="noopener noreferrer" aria-label="Falar com a SAC Service pelo WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+    </a>
+
 </body>
 </html>

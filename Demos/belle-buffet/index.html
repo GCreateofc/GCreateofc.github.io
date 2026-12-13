@@ -3,260 +3,342 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Belle Buffet | Gastronomia & Eventos</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="imagens/logo.png" type="image/png">
+    <title>Belle Buffet | Buffet para casamentos e eventos em São Paulo</title>
+    <meta name="description" content="Belle Buffet: gastronomia sofisticada para casamentos, aniversários, formaturas e eventos corporativos em São Paulo. Peça seu orçamento.">
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    
-    <header>
-        <div class="container header-inner">
-            <a href="#inicio" class="logo">
-                <img src="imagens/logo.png" alt="Belle Buffet" class="logo-img">
+
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="#inicio" class="marca" aria-label="Belle Buffet, voltar ao início">
+                <img src="imagens/logo-dourado.png" alt="Belle Buffet" width="216" height="220">
             </a>
 
-            <button class="menu-toggle" aria-label="Abrir menu">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-
-            <nav class="nav-menu">
-                <a href="#inicio">Início</a>
+            <nav class="menu" id="menu" aria-label="Menu principal">
                 <a href="#sobre">Sobre</a>
-                <a href="#cardapio">Cardápio</a>
                 <a href="#eventos">Eventos</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#pacotes">Pacotes</a>
                 <a href="#depoimentos">Depoimentos</a>
-                <a href="#contato" class="btn-nav">Solicitar Orçamento</a>
+                <a href="#contato" class="btn btn-ouro">Pedir orçamento</a>
             </nav>
+
+            <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
-    <section id="inicio" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-conteudo">
-            <span class="hero-tag">✦ Gastronomia & Eventos</span>
-            <h1>Transformamos seu evento em uma <em>experiência inesquecível</em></h1>
-            <p>Cardápios exclusivos, apresentação impecável e atendimento personalizado para casamentos, festas e eventos corporativos.</p>
-            <div class="hero-btns">
-                <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn-principal">
-                    <i class="fa-brands fa-whatsapp"></i>
-                    Solicitar Orçamento
-                </a>
-                <a href="#cardapio" class="btn-secundario">Ver Cardápio</a>
-            </div>
-        </div>
-    </section>
+    <main>
 
-    <section class="numeros">
-        <div class="container numeros-grid">
-            <div class="numero-item">
-                <strong>500+</strong>
-                <span>Eventos realizados</span>
-            </div>
-
-            <div class="numero-item">
-                <strong>15</strong>
-                <span>Anos de experiência</span>
-            </div>
-
-            <div class="numero-item">
-                <strong>98%</strong>
-                <span>Clientes satisfeitos</span>
-            </div>
-
-            <div class="numero-item">
-                <strong>50+</strong>
-                <span>Pratos no cardápio</span>
-            </div>
-        </div>
-    </section>
-
-    <section id="sobre" class="sobre">
-        <div class="container sobre-grid">
-            <div class="sobre-imagem">
-                <div class="imagem-placeholder">
-                    <img src="imagens/historia-imagem.webp" alt="Prato com peixe grelhado, purê de ervilhas e flores comestíveis sobre prato cerâmico escuro.">
+        <!-- ===================== HERO ===================== -->
+        <section class="hero" id="inicio">
+            <div class="container hero-conteudo">
+                <span class="etiqueta">Buffet para eventos · São Paulo</span>
+                <h1>Seu evento, <em>servido com elegância.</em></h1>
+                <p>Cardápios assinados, mesa posta impecável e uma equipe que cuida de cada detalhe, para você aproveitar a festa ao lado de quem ama.</p>
+                <div class="hero-acoes">
+                    <a href="#contato" class="btn btn-ouro">Pedir orçamento</a>
+                    <a href="#cardapio" class="btn btn-contorno">Ver cardápio</a>
                 </div>
             </div>
-            <div class="sobre-texto">
-                
-                <span class="secao-tag">Nossa História</span>
-                
-                <h2>Paixão pela gastronomia desde 2009</h2>
-                
-                <p>
-                    A Belle Buffet nasceu do sonho de oferecer uma gastronomia sofisticada e acessível para eventos de todos os portes.
-                    Com mais de 15 anos de experiência, já realizamos centenas de casamentos, festas e
-                    eventos corporativos.
-                </p>
 
-                <p>
-                    Cada evento é tratado de forma única, com cardápios personalizados,
-                    apresentação impecável e um atendimento que vai além
-                    das expectativas.
-                </p>
-
-                <ul class="sobre-lista">
-                    <li><i class="fa-solid fa-circle-check"></i>Cardápios personalizados</li>
-                    <li><i class="fa-solid fa-circle-check"></i>Equipe treinada e uniformizada</li>
-                    <li><i class="fa-solid fa-circle-check"></i>Ingredientes frescos e selecionados</li>
-                    <li><i class="fa-solid fa-circle-check"></i>Atendimento do início ao fim</li>
+            <div class="container">
+                <ul class="hero-numeros" aria-label="Números da Belle Buffet">
+                    <li><strong>15</strong><span>anos de história</span></li>
+                    <li><strong>500+</strong><span>eventos realizados</span></li>
+                    <li><strong>50+</strong><span>pratos no cardápio</span></li>
+                    <li><strong>4,9</strong><span>de nota no Google</span></li>
                 </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="cardapio" class="cardapio">
-        <div class="container">
-            
-            <div class="secao-titulo">
-                <span class="secao-tag">Nosso Cardápio</span>
-                <h2>Uma experiência gastronômica completa</h2>
-                <p>Pratos elaborados com ingredientes selecionados para tornar seu evento ainda mais especial.</p>
-            </div>
-
-            <div class="cardapio-grid">
-                
-                <div class="cardapio-card">
-                    <div class="cardapio-icone"><i class="fa-solid fa-utensils"></i></div>
-                    <h3>Entradas</h3>
-                    <ul>
-                        <li>Bruschetta ao tomate e manjericão</li>
-                        <li>Carpaccio de filé mignon</li>
-                        <li>Canapés variados</li>
-                        <li>Salada Caesar gourmet</li>
-                    </ul>
+        <!-- ===================== SOBRE ===================== -->
+        <section class="secao secao-marfim" id="sobre">
+            <div class="container sobre-grid">
+                <div class="sobre-foto">
+                    <img src="imagens/prato.webp" alt="Peixe grelhado sobre purê de ervilha, decorado com flores comestíveis" width="900" height="900" loading="lazy">
+                    <div class="sobre-assinatura">
+                        <span>Chef</span>
+                        <strong>Helena Duarte</strong>
+                    </div>
                 </div>
 
-                <div class="cardapio-card destaque">
-                    <div class="cardapio-icone"><i class="fa-solid fa-plate-wheat"></i></div>
-                    <h3>Pratos Principais</h3>
-                    <ul>
-                        <li>Filé ao molho madeira</li>
-                        <li>Salmão grelhado com ervas</li>
-                        <li>Frango ao champignon</li>
-                        <li>Risoto de camarão</li>
-                    </ul>
-                </div>
+                <div class="sobre-texto">
+                    <span class="etiqueta">Nossa história</span>
+                    <h2>Paixão pela boa mesa <em>desde 2009.</em></h2>
+                    <p>A Belle Buffet nasceu do sonho de levar a experiência de um restaurante sofisticado para dentro de cada celebração. Em 15 anos, servimos casamentos, aniversários, formaturas e eventos de empresas de todos os tamanhos.</p>
+                    <p>Cada cardápio é montado junto com você, a partir do estilo da festa, da estação e do gosto dos convidados.</p>
 
-                <div class="cardapio-card">
-                    <div class="cardapio-icone"><i class="fa-solid fa-cake-candles"></i></div>
-                    <h3>Sobremesas</h3>
-                    <ul>
-                        <li>Petit gateau com sorvete</li>
-                        <li>Cheesecake de frutas vermelhas</li>
-                        <li>Brigadeiro gourmet</li>
-                        <li>Mesa de doces finos</li>
+                    <ul class="sobre-lista">
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Degustação antes de fechar o contrato</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Equipe uniformizada de garçons e maîtres</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Ingredientes frescos, comprados na semana do evento</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Opções vegetarianas, veganas e sem glúten</li>
                     </ul>
                 </div>
             </div>
+        </section>
+
+        <!-- ===================== EVENTOS ===================== -->
+        <section class="secao secao-escura" id="eventos">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="etiqueta">Eventos</span>
+                    <h2>Para cada ocasião, <em>um cuidado especial.</em></h2>
+                </div>
+
+                <div class="eventos-grid">
+                    <article class="evento">
+                        <i class="fa-solid fa-ring" aria-hidden="true"></i>
+                        <h3>Casamentos</h3>
+                        <p>Do coquetel de boas-vindas ao bolo, um menu à altura do grande dia.</p>
+                    </article>
+                    <article class="evento">
+                        <i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i>
+                        <h3>Aniversários e 15 anos</h3>
+                        <p>Festas com a cara do aniversariante, de jantares íntimos a grandes salões.</p>
+                    </article>
+                    <article class="evento">
+                        <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                        <h3>Corporativos</h3>
+                        <p>Coffee breaks, almoços, coquetéis e jantares de confraternização.</p>
+                    </article>
+                    <article class="evento">
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        <h3>Formaturas</h3>
+                        <p>Jantar e festa para centenas de convidados, com serviço até o fim.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== DESTAQUE: CASAMENTOS ===================== -->
+        <section class="destaque">
+            <div class="destaque-foto">
+                <img src="imagens/recepcao.webp" alt="Mesa de casamento ao ar livre com toalhas claras, rosas brancas, velas e luzes ao pôr do sol" width="1400" height="933" loading="lazy">
+            </div>
+            <div class="destaque-texto">
+                <span class="etiqueta">Casamentos ao ar livre</span>
+                <h2>A mesa posta <em>também é nossa.</em></h2>
+                <p>Além da comida, cuidamos da mesa: louças, taças, sousplats, guardanapos e arranjos combinando com a decoração do seu casamento.</p>
+                <ul class="destaque-lista">
+                    <li><strong>Mesa posta completa</strong><span>louças, cristais e talheres</span></li>
+                    <li><strong>Equipe no local</strong><span>maître, garçons e copeiras</span></li>
+                    <li><strong>Montagem e limpeza</strong><span>você não se preocupa com nada</span></li>
+                </ul>
+                <a href="#contato" class="btn btn-ouro">Quero no meu casamento</a>
+            </div>
+        </section>
+
+        <!-- ===================== CARDÁPIO ===================== -->
+        <section class="secao secao-marfim" id="cardapio">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="etiqueta">Cardápio</span>
+                    <h2>Uma experiência <em>do começo ao fim.</em></h2>
+                    <p>Alguns pratos do nosso cardápio. Todos podem ser trocados ou adaptados na degustação.</p>
+                </div>
+
+                <div class="cardapio-grid">
+                    <div class="cardapio-coluna">
+                        <h3>Entradas</h3>
+                        <ul>
+                            <li><span>Bruschetta de tomate confit</span><small>manjericão e azeite de oliva</small></li>
+                            <li><span>Carpaccio de filé mignon</span><small>alcaparras e lascas de parmesão</small></li>
+                            <li><span>Canapés da casa</span><small>seleção de seis sabores</small></li>
+                            <li><span>Salada de folhas nobres</span><small>figo, queijo de cabra e nozes</small></li>
+                        </ul>
+                    </div>
+                    <div class="cardapio-coluna">
+                        <h3>Pratos principais</h3>
+                        <ul>
+                            <li><span>Filé ao molho de vinho tinto</span><small>purê de mandioquinha</small></li>
+                            <li><span>Peixe grelhado com ervas</span><small>purê de ervilha e flores</small></li>
+                            <li><span>Risoto de camarão</span><small>limão-siciliano e salsa</small></li>
+                            <li><span>Nhoque de abóbora</span><small>manteiga de sálvia (vegetariano)</small></li>
+                        </ul>
+                    </div>
+                    <div class="cardapio-coluna">
+                        <h3>Sobremesas</h3>
+                        <ul>
+                            <li><span>Petit gâteau</span><small>sorvete de baunilha</small></li>
+                            <li><span>Cheesecake</span><small>calda de frutas vermelhas</small></li>
+                            <li><span>Pavlova de maracujá</span><small>merengue e frutas frescas</small></li>
+                            <li><span>Mesa de doces finos</span><small>brigadeiros e bem-casados</small></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PACOTES ===================== -->
+        <section class="secao" id="pacotes">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="etiqueta">Pacotes</span>
+                    <h2>Escolha o formato <em>do seu evento.</em></h2>
+                    <p>Valores por convidado, para eventos a partir de 50 pessoas. O orçamento final é montado com você.</p>
+                </div>
+
+                <div class="pacotes">
+                    <article class="pacote">
+                        <h3>Coquetel</h3>
+                        <p class="pacote-preco"><small>a partir de</small>R$ 89<span>/convidado</span></p>
+                        <ul>
+                            <li>8 tipos de canapés e salgados</li>
+                            <li>2 pratos quentes servidos em mini porções</li>
+                            <li>Bebidas não alcoólicas</li>
+                            <li>4 horas de serviço</li>
+                        </ul>
+                        <a href="#contato" class="btn btn-contorno-escuro" data-pacote="Coquetel">Escolher pacote</a>
+                    </article>
+
+                    <article class="pacote pacote-destaque">
+                        <span class="pacote-tag">Mais escolhido</span>
+                        <h3>Jantar Clássico</h3>
+                        <p class="pacote-preco"><small>a partir de</small>R$ 139<span>/convidado</span></p>
+                        <ul>
+                            <li>Entrada, 2 pratos principais e sobremesa</li>
+                            <li>Coquetel de recepção</li>
+                            <li>Mesa posta completa</li>
+                            <li>5 horas de serviço</li>
+                        </ul>
+                        <a href="#contato" class="btn btn-ouro" data-pacote="Jantar Clássico">Escolher pacote</a>
+                    </article>
+
+                    <article class="pacote">
+                        <h3>Experiência Belle</h3>
+                        <p class="pacote-preco"><small>a partir de</small>R$ 199<span>/convidado</span></p>
+                        <ul>
+                            <li>Menu degustação em 5 tempos</li>
+                            <li>Estações ao vivo (massas e grelhados)</li>
+                            <li>Mesa de doces finos</li>
+                            <li>6 horas de serviço</li>
+                        </ul>
+                        <a href="#contato" class="btn btn-contorno-escuro" data-pacote="Experiência Belle">Escolher pacote</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== DEPOIMENTOS ===================== -->
+        <section class="secao secao-escura" id="depoimentos">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="etiqueta">Depoimentos</span>
+                    <h2>Quem celebrou <em>com a gente.</em></h2>
+                </div>
+
+                <div class="depoimentos-grid">
+                    <figure class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>“A comida estava deliciosa e o atendimento foi impecável. Até hoje os convidados comentam do jantar.”</blockquote>
+                        <figcaption><strong>Ana e Rafael</strong><span>Casamento · 180 convidados</span></figcaption>
+                    </figure>
+                    <figure class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>“Contratei para os 15 anos da minha filha e superou tudo o que eu esperava. Voltarei com certeza.”</blockquote>
+                        <figcaption><strong>Márcia Oliveira</strong><span>Festa de 15 anos · 120 convidados</span></figcaption>
+                    </figure>
+                    <figure class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>“Profissionalismo do início ao fim. Nossa confraternização foi um sucesso graças à equipe da Belle.”</blockquote>
+                        <figcaption><strong>Carlos Mendes</strong><span>Evento corporativo · 300 convidados</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTATO ===================== -->
+        <section class="secao secao-marfim" id="contato">
+            <div class="container contato-grid">
+                <div class="contato-texto">
+                    <span class="etiqueta">Orçamento</span>
+                    <h2>Vamos planejar <em>o seu evento?</em></h2>
+                    <p>Conte um pouco sobre a sua festa e enviamos uma proposta em até 24 horas, sem compromisso.</p>
+
+                    <ul class="contato-lista">
+                        <li><i class="fa-solid fa-phone" aria-hidden="true"></i>(11) 99999-9999</li>
+                        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>contato@bellebuffet.com.br</li>
+                        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Atendemos São Paulo e Grande SP</li>
+                        <li><i class="fa-brands fa-instagram" aria-hidden="true"></i>@bellebuffet</li>
+                    </ul>
+                </div>
+
+                <form class="formulario" id="form-orcamento">
+                    <div class="campos">
+                        <div class="campo campo-cheio">
+                            <label for="nome">Seu nome</label>
+                            <input id="nome" name="nome" type="text" placeholder="Como podemos te chamar?" required autocomplete="name">
+                        </div>
+                        <div class="campo">
+                            <label for="tipo">Tipo de evento</label>
+                            <select id="tipo" name="tipo">
+                                <option>Casamento</option>
+                                <option>Aniversário ou 15 anos</option>
+                                <option>Corporativo</option>
+                                <option>Formatura</option>
+                                <option>Outro</option>
+                            </select>
+                        </div>
+                        <div class="campo">
+                            <label for="pacote">Pacote</label>
+                            <select id="pacote" name="pacote">
+                                <option>Ainda não sei</option>
+                                <option>Coquetel</option>
+                                <option>Jantar Clássico</option>
+                                <option>Experiência Belle</option>
+                            </select>
+                        </div>
+                        <div class="campo">
+                            <label for="data">Data prevista</label>
+                            <input id="data" name="data" type="date">
+                        </div>
+                        <div class="campo">
+                            <label for="convidados">Convidados</label>
+                            <input id="convidados" name="convidados" type="number" min="10" step="10" placeholder="Ex.: 120">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-ouro">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        Enviar pelo WhatsApp
+                    </button>
+                    <p class="formulario-nota">Você continua a conversa direto com a nossa equipe.</p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <img src="imagens/logo-dourado.png" alt="Belle Buffet" width="216" height="220" loading="lazy">
+            <nav aria-label="Links do rodapé">
+                <a href="#sobre">Sobre</a>
+                <a href="#eventos">Eventos</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#pacotes">Pacotes</a>
+                <a href="#contato">Orçamento</a>
+            </nav>
         </div>
-    </section>
-
-    <section id="eventos" class="eventos">
-        <div class="container">
-            <div class="secao-titulo">
-                <span class="secao-tag">Tipos de Evento</span>
-                <h2>Para cada ocasião, uma solução perfeita</h2>
-            </div>
-
-            <div class="eventos-grid">
-
-                <div class="evento-card">
-                    <div class="evento-icone"><i class="fa-solid fa-ring"></i></div>
-                    <h3>Casamentos</h3>
-                    <p>Gastronomia sofisticada para o dia mais especial da sua vida.</p>
-                </div>
-
-                <div class="evento-card">
-                    <div class="evento-icone"><i class="fa-solid fa-champagne-glasses"></i></div>
-                    <h3>Festas & Aniversários</h3>
-                    <p>Celebrações inesquecíveis com cardápios personalizados.</p>
-                </div>
-
-                <div class="evento-card">
-                    <div class="evento-icone"><i class="fa-solid fa-building"></i></div>
-                    <h3>Eventos Corporativos</h3>
-                    <p>Coffee breaks, almoços e jantares para sua empresa.</p>
-                </div>
-
-                <div class="evento-card">
-                    <div class="evento-icone"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <h3>Formaturas</h3>
-                    <p>Comemore essa conquista com muito estilo e sabor.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="depoimentos" class="depoimentos">
-        <div class="container">
-            <div class="secao-titulo">
-                <span class="secao-tag">Depoimentos</span>
-                <h2>O que nossos clientes dizem</h2>
-            </div>
-
-            <div class="depoimentos-grid">
-
-                <div class="depoimento-card">
-                    <div class="estrelas">★★★★★</div>
-                    <p>"O buffet foi simplesmente perfeito! A comida estava deliciosa e o atendimento impecável. Todos os convidados elogiaram muito"</p>
-                    <strong>Ana & Rafael, Casamento 2024</strong>
-                </div>
-
-                <div class="depoimento-card">
-                    <div class="estrelas">★★★★★</div>
-                    <p>"Contratei para o aniversário de 15 anos da minha filha e superou todas as expectativas. Voltarei com certeza!"</p>
-                    <strong>Márcia Oliveira</strong>
-                </div>
-
-                <div class="depoimento-card">
-                    <div class="estrelas">★★★★★</div>
-                    <p>"Profissionalismo do início ao fim. O evento corporativo foi um sucesso graças à Belle Buffet. Super recomendo!"</p>
-                    <strong>Carlos Mendes, Diretor RH</strong>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contato" class="contato">
-        <div class="container contato-inner">
-            <div class="secao-titulo">
-                <span class="secao-tag">Fale Conosco</span>
-                <h2>Vamos planejar seu evento juntos?</h2>
-                <p>Entre em contato e receba um orçamento personalizado sem compromisso</p>
-            </div>
-
-            <div class="contato-btns">
-                <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="btn-principal">
-                    <i class="fa-brands fa-whatsapp"></i>
-                    Falar no WhatsApp
-                </a>
-                <a href="https://instagram.com/bellebuffet" target="_blank" rel="noopener noreferrer" class="btn-secundario">
-                    <i class="fa-brands fa-instagram"></i>
-                    Visite nosso Instagram
-                </a>
-            </div>
-
-            <div class="contato-info">
-                <span><i class="fa-solid fa-phone"></i>(11) 99999-9999</span>
-                <span><i class="fa-solid fa-envelope"></i>contato@bellebuffet.com.br</span>
-                <span><i class="fa-solid fa-location-dot"></i>São Paulo, SP</span>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container footer-inner">
-            <img src="imagens/logo.png" alt="Belle Buffet" class="logo-footer">
-            <p>&copy; 2026 Belle Buffet. Todos os direitos reservados.</p>
-            <p>Desenvolvido por <a href="https://www.gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></p>
+        <div class="container rodape-base">
+            <p>&copy; 2026 Belle Buffet. Site demonstrativo.</p>
+            <p>Desenvolvido por <a href="https://gccreate.com.br" target="_blank" rel="noopener noreferrer">GC Create</a></p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
 </body>
 </html>
