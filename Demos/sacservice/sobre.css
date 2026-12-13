@@ -272,7 +272,7 @@ img {
             rgba(8,8,8,.55) 75%,
             rgba(8,8,8,.35) 100%
         ),
-        url("imagens/segurança2.png");
+        url("imagens/segurança2.webp");
 
     background-size: cover;
     background-position: center;
@@ -1222,7 +1222,7 @@ footer {
                 rgba(8,8,8,.96),
                 rgba(8,8,8,.70)
             ),
-            url("imagens/segurança2.png");
+            url("imagens/segurança2.webp");
 
         background-position: center;
     }

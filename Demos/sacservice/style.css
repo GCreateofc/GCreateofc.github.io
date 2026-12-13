@@ -389,7 +389,7 @@ select {
             rgba(8, 8, 8, 0.45) 73%,
             rgba(8, 8, 8, 0.12) 100%
         ),
-        url("imagens/segurança.png");
+        url("imagens/segurança.webp");
 
     background-size: cover;
     background-position: right center;
@@ -1340,7 +1340,7 @@ footer {
                 rgba(8, 8, 8, 0.98),
                 rgba(8, 8, 8, 0.82)
             ),
-            url("imagens/segurança.png");
+            url("imagens/segurança.webp");
 
         background-position: 70% center;
     }
@@ -1453,7 +1453,7 @@ footer {
                 rgba(8, 8, 8, 0.98),
                 rgba(8, 8, 8, 0.78)
             ),
-            url("imagens/segurança.png");
+            url("imagens/segurança.webp");
 
         background-position: 68% center;
     }

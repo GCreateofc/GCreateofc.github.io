@@ -162,7 +162,7 @@ img {
         rgba(0, 0, 0, 0.72),
         rgba(0, 0, 0, 0.25)
     ),
-    url("imagens/hero.png");
+    url("imagens/hero.webp");
     background-size: cover;
     background-position: center;
 }
@@ -521,7 +521,7 @@ img {
         rgba(0, 0, 0, 0.45),
         rgba(0, 0, 0, 0.15)
     ),
-    url("imagens/agendamento.png");
+    url("imagens/agendamento.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

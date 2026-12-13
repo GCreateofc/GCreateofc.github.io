@@ -824,7 +824,7 @@ ul {
         rgba(11, 11, 11, 0.97),
         rgba(11 , 11, 11, 0.97)
     ),
-    url("imagens/hero.png") center / cover;
+    url("imagens/hero.webp") center / cover;
 }
 
 .benefits-grid {
@@ -996,7 +996,7 @@ ul {
         rgba(0, 0, 0, 0.82),
         rgba(0, 0, 0, 0.9)
     ),
-    url("imagens/hero.png") center / cover fixed;
+    url("imagens/hero.webp") center / cover fixed;
     overflow: hidden;
 }
 
@@ -1703,7 +1703,7 @@ ul {
                 rgba(5, 5, 5, 0.93),
                 rgba(5, 5, 5, 0.82)
             ),
-            url("imagens/hero.png") center / cover no-repeat;
+            url("imagens/hero.webp") center / cover no-repeat;
     }
 
     .hero-container {
