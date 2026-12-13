@@ -1033,6 +1033,104 @@ footer {
 }
 
 
+/* Preço "a partir de" dos serviços: empurrado para o rodapé do card */
+
+.servico-preco {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    width: 100%;
+    margin-top: auto;
+    padding-top: var(--espaco-3);
+
+    border-top: 1px solid var(--borda);
+}
+
+.servico-preco span {
+    color: var(--cinza);
+    font-size: var(--fs-etiqueta);
+}
+
+.servico-preco strong {
+    color: var(--branco);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+
+.servico-preco + .servico-link {
+    margin-top: var(--espaco-3);
+}
+
+.servicos-nota {
+    max-width: 640px;
+    margin: var(--espaco-6) auto 0;
+
+    color: var(--cinza);
+    font-size: 15px;
+    text-align: center;
+}
+
+
+/* Condições de contratação (página Serviços) */
+
+.condicoes {
+    padding: var(--espaco-secao) 6%;
+    text-align: center;
+}
+
+.condicoes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--espaco-3);
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.condicao {
+    padding: var(--espaco-4) var(--espaco-3);
+
+    background: linear-gradient(145deg, #172234, #101722);
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+
+    text-align: left;
+}
+
+.condicao-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    margin-bottom: var(--espaco-2);
+
+    border-radius: 12px;
+
+    background: rgba(38, 139, 255, 0.12);
+    color: var(--azul);
+
+    font-size: 20px;
+}
+
+.condicao h3 {
+    margin-bottom: var(--espaco-1);
+
+    color: var(--branco);
+    font-size: 17px;
+}
+
+.condicao p {
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
 /* =========================================================
    4. DIFERENCIAIS
    ========================================================= */
