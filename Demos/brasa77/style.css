@@ -1703,7 +1703,7 @@ ul {
                 rgba(5, 5, 5, 0.93),
                 rgba(5, 5, 5, 0.82)
             ),
-            url("imagens/hero.jpg") center / cover no-repeat;
+            url("imagens/hero.png") center / cover no-repeat;
     }
 
     .hero-container {

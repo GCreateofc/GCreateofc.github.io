@@ -89,7 +89,7 @@ botoesServico.forEach((botao) => {
             `Olá! Tenho interesse em um ${servico}. Gostaria de solicitar um orçamento.`
         );
 
-        const urlWhatsapp = `https://wa.me/?text=${mensagem}`;
+        const urlWhatsapp = `https://wa.me/5511947705159?text=${mensagem}`;
 
         window.open(urlWhatsapp, '_blank');
 
@@ -229,7 +229,7 @@ if (formOrcamento) {
             texto += `\nDescrição do Projeto: ${descricao}`;
         }
 
-        const urlWhatsapp = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+        const urlWhatsapp = `https://wa.me/5511947705159?text=${encodeURIComponent(texto)}`;
 
         window.open(urlWhatsapp, '_blank');
 
