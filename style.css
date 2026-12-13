@@ -18,12 +18,33 @@
     --superficie: #151d2b;
     --borda: rgba(255, 255, 255, 0.09);
     --sombra-azul: 0 12px 35px rgba(38, 139, 255, 0.16);
+
+    /* Tipografia */
+    --fonte: 'Manrope', 'Segoe UI', Arial, sans-serif;
+    --fs-etiqueta: 13px;
+
+    /* Escala de espaçamento (múltiplos de 8px) */
+    --espaco-1: 8px;
+    --espaco-2: 16px;
+    --espaco-3: 24px;
+    --espaco-4: 32px;
+    --espaco-6: 48px;
+    --espaco-8: 64px;
+    --espaco-secao: clamp(72px, 9vw, 112px);
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+/* Campos e botões não herdam a fonte por padrão */
+button,
+input,
+select,
+textarea {
+    font: inherit;
 }
 
 html {
@@ -41,7 +62,7 @@ body {
         ),
         var(--preto);
     color: var(--branco);
-    font-family: 'Segoe UI', Arial, sans-serif;
+    font-family: var(--fonte);
     line-height: 1.6;
 }
 
@@ -86,7 +107,7 @@ textarea {
    ========================================================= */
 
 section {
-    padding: 80px 6%;
+    padding: var(--espaco-secao) 6%;
 }
 
 section h2 {
@@ -99,6 +120,13 @@ section h2 {
 
 p {
     line-height: 1.7;
+}
+
+/* Títulos com entrelinha mais fechada (antes herdavam 1.6 do body) */
+h1,
+h2,
+h3 {
+    line-height: 1.2;
 }
 
 .visivel {
@@ -127,6 +155,11 @@ header {
     background: rgba(8, 11, 18, 0.92);
     border-bottom: 1px solid var(--borda);
     backdrop-filter: blur(16px);
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
 }
 
 .logo img {
@@ -555,6 +588,16 @@ footer {
     right: 105px;
     bottom: 15px;
     z-index: 500;
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+}
+
+/* Some quando o rodapé aparece, para não cobrir os textos dele */
+.avatar-box.sobre-rodape {
+    opacity: 0;
+    visibility: hidden;
 }
 
 .avatar {
@@ -718,7 +761,7 @@ footer {
     border: 1px solid rgba(38, 139, 255, 0.08);
 
     color: #55a5ff;
-    font-size: 12px;
+    font-size: var(--fs-etiqueta);
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -783,7 +826,7 @@ footer {
 
 #servicos.servicos {
     width: 100%;
-    padding: 110px 6%;
+    padding: var(--espaco-secao) 6%;
 
     box-sizing: border-box;
     overflow: hidden;
@@ -804,7 +847,7 @@ footer {
     margin-bottom: 15px;
 
     color: var(--azul);
-    font-size: 12px;
+    font-size: var(--fs-etiqueta);
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -996,7 +1039,7 @@ footer {
 
 .diferenciais {
     width: 100%;
-    padding: 110px 6%;
+    padding: var(--espaco-secao) 6%;
 
     box-sizing: border-box;
 
@@ -1155,7 +1198,7 @@ footer {
    ========================================================= */
 
 .como-funciona {
-    padding: 80px 6%;
+    padding: var(--espaco-secao) 6%;
     text-align: center;
 }
 
@@ -1435,7 +1478,7 @@ footer {
     background: rgba(38, 139, 255, 0.08);
 
     color: var(--azul);
-    font-size: 0.78rem;
+    font-size: var(--fs-etiqueta);
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -1468,7 +1511,7 @@ footer {
 /* Título da seção de projetos */
 
 .portfolio-projetos {
-    padding: 100px 7%;
+    padding: var(--espaco-secao) 7%;
     background: var(--preto);
 }
 
@@ -1484,7 +1527,7 @@ footer {
     margin-bottom: 15px;
 
     color: var(--azul);
-    font-size: 12px;
+    font-size: var(--fs-etiqueta);
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -1614,7 +1657,7 @@ footer {
     margin-bottom: 10px;
 
     color: var(--azul);
-    font-size: 11px;
+    font-size: var(--fs-etiqueta);
     font-weight: 700;
     letter-spacing: 1.5px;
 }
@@ -1716,7 +1759,7 @@ footer {
     margin-bottom: 22px;
 
     color: var(--azul);
-    font-size: 0.78rem;
+    font-size: var(--fs-etiqueta);
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -1954,7 +1997,7 @@ footer {
     position: relative;
 
     width: 100%;
-    padding: 110px 6%;
+    padding: var(--espaco-secao) 6%;
 
     box-sizing: border-box;
     overflow: hidden;
@@ -2250,7 +2293,7 @@ footer {
     margin: 0;
 
     color: #7f8a9c;
-    font-size: 12px;
+    font-size: var(--fs-etiqueta);
     line-height: 1.6;
 }
 
@@ -2440,7 +2483,7 @@ footer {
 
     .portfolio-hero .secao-etiqueta,
     .portfolio-cta .secao-etiqueta {
-        font-size: 0.68rem;
+        font-size: var(--fs-etiqueta);
         letter-spacing: 1.5px;
     }
 
@@ -2473,7 +2516,7 @@ footer {
    ========================================================= */
 
 .tecnologias {
-    padding: 80px 6%;
+    padding: var(--espaco-secao) 6%;
     text-align: center;
 }
 
@@ -2534,7 +2577,7 @@ footer {
    ========================================================= */
 
 .questionario-section {
-    padding: 100px 6%;
+    padding: var(--espaco-secao) 6%;
 
     background:
         radial-gradient(
@@ -2690,13 +2733,56 @@ footer {
     box-shadow: 0 0 18px rgba(38, 139, 255, 0.08);
 }
 
+/* Rádio personalizado no tema escuro */
 .opcao-questionario input {
-    width: 17px;
-    height: 17px;
+    appearance: none;
+    -webkit-appearance: none;
 
+    display: grid;
+    place-items: center;
     flex-shrink: 0;
 
-    accent-color: var(--azul);
+    width: 20px;
+    height: 20px;
+
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.28);
+    border-radius: 50%;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.opcao-questionario input::before {
+    content: "";
+
+    width: 8px;
+    height: 8px;
+
+    background: var(--branco);
+    border-radius: 50%;
+
+    transform: scale(0);
+    transition: transform 0.2s ease;
+}
+
+.opcao-questionario:hover input {
+    border-color: var(--azul);
+}
+
+.opcao-questionario input:checked {
+    background: var(--azul);
+    border-color: var(--azul);
+}
+
+.opcao-questionario input:checked::before {
+    transform: scale(1);
+}
+
+.opcao-questionario input:focus-visible {
+    outline: 2px solid var(--azul);
+    outline-offset: 3px;
 }
 
 .opcao-icone {
@@ -2729,7 +2815,7 @@ footer {
 
 .opcao-questionario small {
     color: var(--cinza);
-    font-size: 12px;
+    font-size: var(--fs-etiqueta);
     line-height: 1.5;
 }
 
@@ -2927,7 +3013,7 @@ footer {
     background: rgba(38, 139, 255, 0.12);
     color: var(--azul);
 
-    font-size: 12px;
+    font-size: var(--fs-etiqueta);
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -3191,7 +3277,7 @@ footer {
     }
 
     .opcao-questionario small {
-        font-size: 11px;
+        font-size: var(--fs-etiqueta);
     }
 
     .questionario-acoes {
@@ -3200,7 +3286,7 @@ footer {
 
     .btn-questionario {
         padding: 12px 13px;
-        font-size: 12px;
+        font-size: var(--fs-etiqueta);
     }
 
     .resultado-questionario h3 {
@@ -3292,7 +3378,7 @@ footer {
    ========================================================= */
 
 .valores {
-    padding: 80px 6%;
+    padding: var(--espaco-secao) 6%;
 
     background: #0c111a;
     text-align: center;
@@ -3314,7 +3400,7 @@ footer {
 }
 
 .card-valor {
-    width: 220px;
+    width: 250px;
     padding: 32px 24px;
 
     background: var(--preto);
@@ -3335,17 +3421,27 @@ footer {
     box-shadow: var(--sombra-azul);
 }
 
+/* Mesmo estilo de ícone dos diferenciais da home */
 .valor-icone {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-    margin-bottom: 16px;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto var(--espaco-2);
 
-    font-size: 2.5rem;
+    border-radius: 13px;
+
+    background: rgba(38, 139, 255, 0.12);
+    color: var(--azul);
+
+    font-size: 22px;
 }
 
 .card-valor h3 {
     margin-bottom: 10px;
-    color: var(--azul);
+    color: var(--branco);
 }
 
 .card-valor p {

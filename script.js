@@ -245,6 +245,16 @@ function escreverTexto() {
 
 escreverTexto();
 
+// Esconde o avatar quando o rodapé entra na tela
+const avatarBox = document.querySelector('.avatar-box');
+const rodape = document.querySelector('footer');
+
+if (avatarBox && rodape && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([entrada]) => {
+        avatarBox.classList.toggle('sobre-rodape', entrada.isIntersecting);
+    }).observe(rodape);
+}
+
 
 /* ========================================
    FORMULÁRIO DE ORÇAMENTO
