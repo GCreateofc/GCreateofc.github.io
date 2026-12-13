@@ -1724,25 +1724,54 @@ footer {
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
 }
 
+/* Print do site dentro de uma moldura de janela de navegador */
 .projeto-imagem {
+    position: relative;
+
     width: 100%;
-    height: 210px;
+    padding: 34px 14px 0;
 
     overflow: hidden;
-    background: #181818;
+    background: linear-gradient(180deg, #1b2638, #111a28);
+}
+
+/* Barra da janela com os três pontos */
+.projeto-imagem::before {
+    content: "";
+
+    position: absolute;
+    top: 13px;
+    left: 26px;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+    background: #ff5f57;
+    box-shadow:
+        14px 0 0 #febc2e,
+        28px 0 0 #28c840;
 }
 
 .projeto-imagem img {
+    display: block;
+
     width: 100%;
-    height: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
 
     object-fit: cover;
+    object-position: top;
+
+    border-radius: 8px 8px 0 0;
+    box-shadow: 0 -2px 18px rgba(0, 0, 0, 0.35);
 
     transition: transform 0.5s ease;
+    transform-origin: top center;
 }
 
 .projeto-card:hover .projeto-imagem img {
-    transform: scale(1.06);
+    transform: scale(1.03);
 }
 
 .projeto-info {
@@ -2499,10 +2528,6 @@ footer {
 
     .projetos-grid {
         grid-template-columns: 1fr;
-    }
-
-    .projeto-imagem {
-        height: 230px;
     }
 
     .filtro-btn {
