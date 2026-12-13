@@ -121,6 +121,43 @@ links.forEach((link) => {
 
 
 /* ========================================
+   MENU MOBILE (HAMBÚRGUER)
+======================================== */
+
+const cabecalho = document.querySelector('header');
+const botaoMenu = document.querySelector('.menu-toggle');
+
+if (cabecalho && botaoMenu) {
+    const definirMenu = (aberto) => {
+        cabecalho.classList.toggle('menu-aberto', aberto);
+        botaoMenu.setAttribute('aria-expanded', String(aberto));
+        botaoMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+    };
+
+    botaoMenu.addEventListener('click', () => {
+        definirMenu(!cabecalho.classList.contains('menu-aberto'));
+    });
+
+    links.forEach((link) => {
+        link.addEventListener('click', () => definirMenu(false));
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && cabecalho.classList.contains('menu-aberto')) {
+            definirMenu(false);
+            botaoMenu.focus();
+        }
+    });
+
+    window.addEventListener('resize', () => {
+        if (window.innerWidth > 768) {
+            definirMenu(false);
+        }
+    });
+}
+
+
+/* ========================================
    FAQ
 ======================================== */
 

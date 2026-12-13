@@ -30,7 +30,13 @@
             <img src="Logo.jpg" alt="GC Create">
         </div>
 
-        <nav>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="menu-principal">
             <ul>
                 <li><a href="index.html">Início</a></li>
                 <li><a href="servicos.html">Serviços</a></li>
@@ -446,15 +452,102 @@
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 GC Create. Todos os direitos reservados.</p>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-col footer-identidade">
+                <a href="index.html" class="footer-logo">
+                    <img src="Logo.jpg" alt="GC Create">
+                </a>
+
+                <p>
+                    Transformamos ideias em experiências digitais.
+                    Desenvolvemos sites modernos e personalizados
+                    para fortalecer sua presença na internet.
+                </p>
+
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/GCCreateOficial"
+                        target="_blank"
+                        aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://wa.me/5511947705159"
+                        target="_blank"
+                        aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Navegação</h3>
+
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="portfolio.html">Portfólio</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Nossos serviços</h3>
+
+                <ul>
+                    <li><a href="servicos.html">Landing Page</a></li>
+                    <li><a href="servicos.html">Site Institucional</a></li>
+                    <li><a href="servicos.html">Site para Portfólio</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Vamos conversar?</h3>
+
+                <p>
+                    Tem uma ideia ou projeto em mente?
+                    Entre em contato conosco.
+                </p>
+
+                <a href="contato.html" class="footer-contato">
+                    Fale conosco
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span id="ano-atual"></span> GC Create. 
+                Todos os direitos reservados.
+            </p>
+
+            <span>Desenvolvido com dedicação pela GC Create.</span>
+        </div>
     </footer>
 
     <div class="avatar-box">
         <div class="speech" id="speech"></div>
 
-            <img src="avatar.webp" alt="GC Create Avatar" class="avatar">
+            <img src="avatar.webp" alt="Avatar da GC Create" class="avatar">
     </div>
+
+    <a href="https://wa.me/5511947705159?text=Olá!%20Vi%20o%20site%20da%20GC%20Create%20e%20gostaria%20de%20um%20orçamento."
+        class="whatsapp-float"
+        target="_blank"
+        aria-label="Falar no WhatsApp">
+    
+        <i class="fa-brands fa-whatsapp"></i>
+
+        <span class="whatsapp-tooltip">
+            👋 Fale conosco!
+        </span>
+
+    </a>
+
 
     <script src="script.js"></script>
     
