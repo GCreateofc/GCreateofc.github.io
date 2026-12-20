@@ -339,31 +339,54 @@ if (formOrcamento) {
 
 const botoesFiltro = document.querySelectorAll('.filtro-btn');
 const projetos = document.querySelectorAll('.projeto-card');
+const botaoVerMais = document.querySelector('.ver-mais');
 
-botoesFiltro.forEach((botao) => {
-    botao.addEventListener('click', () => {
-        const categoriaSelecionada = botao.dataset.filtro;
+// No filtro "Todos", mostra só os primeiros projetos até a pessoa pedir mais
+const LIMITE_PROJETOS = 9;
+let filtroAtual = 'todos';
+let mostrarTodos = false;
 
-        botoesFiltro.forEach((btn) => {
-            btn.classList.remove('ativo');
-        });
+function aplicarFiltro() {
+    let visiveis = 0;
 
-        botao.classList.add('ativo');
+    projetos.forEach((projeto) => {
+        const daCategoria = filtroAtual === 'todos' || projeto.dataset.categoria === filtroAtual;
+        const dentroDoLimite = filtroAtual !== 'todos' || mostrarTodos || visiveis < LIMITE_PROJETOS;
+        const mostrar = daCategoria && dentroDoLimite;
 
-        projetos.forEach((projeto) => {
-            const categoriaProjeto = projeto.dataset.categoria;
+        projeto.style.display = mostrar ? 'block' : 'none';
+        if (mostrar) visiveis++;
+    });
 
-            if (
-                categoriaSelecionada === 'todos' ||
-                categoriaProjeto === categoriaSelecionada
-            ) {
-                projeto.style.display = 'block';
-            } else {
-                projeto.style.display = 'none';
-            }
+    if (botaoVerMais) {
+        botaoVerMais.hidden = filtroAtual !== 'todos' || mostrarTodos || projetos.length <= LIMITE_PROJETOS;
+    }
+}
+
+if (botoesFiltro.length) {
+    botoesFiltro.forEach((botao) => {
+        botao.addEventListener('click', () => {
+            botoesFiltro.forEach((btn) => btn.classList.remove('ativo'));
+            botao.classList.add('ativo');
+
+            filtroAtual = botao.dataset.filtro;
+            aplicarFiltro();
         });
     });
-});
+
+    if (botaoVerMais) {
+        botaoVerMais.addEventListener('click', () => {
+            mostrarTodos = true;
+            aplicarFiltro();
+
+            // Leva o foco ao primeiro projeto que acabou de aparecer
+            const primeiroNovo = projetos[LIMITE_PROJETOS];
+            if (primeiroNovo) primeiroNovo.querySelector('a').focus({ preventScroll: true });
+        });
+    }
+
+    aplicarFiltro();
+}
 
 
 /* ========================================

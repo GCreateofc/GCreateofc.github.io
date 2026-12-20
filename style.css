@@ -1866,6 +1866,20 @@ footer {
 
 /* Chamada final do portfólio */
 
+/* Botão "Ver mais projetos" (aparece só com o filtro "Todos") */
+.portfolio-mais {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--espaco-6);
+}
+
+.portfolio-mais .btn-secundario {
+    background: none;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
 .portfolio-cta {
     position: relative;
 
