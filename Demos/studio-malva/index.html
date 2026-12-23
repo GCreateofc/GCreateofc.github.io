@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Malva | Salão de Beleza em Moema, São Paulo</title>
+    <meta name="description" content="Cabelo, unhas, maquiagem e Dia da Noiva no Studio Malva. Atendimento com hora marcada em Moema, São Paulo. Agende pelo WhatsApp.">
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="imagens/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Studio Malva | Salão de Beleza em Moema, São Paulo">
+    <meta property="og:description" content="Cabelo, unhas, maquiagem e Dia da Noiva no Studio Malva. Atendimento com hora marcada em Moema, São Paulo. Agende pelo WhatsApp.">
+    <meta property="og:image" content="https://gccreate.com.br/Demos/studio-malva/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    
+    <!-- ==================== TOPO ==================== -->
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a href="#inicio" class="marca">
+                <img src="imagens/logo-horizontal.png" alt="Studio Malva" width="266" height="44">
+            </a>
+
+            <nav class="menu" id="menu">
+                <a href="#servicos">Serviços</a>
+                <a href="#resultados">Antes e depois</a>
+                <a href="#equipe">Equipe</a>
+                <a href="#noivas">Dia da Noiva</a>
+                <a href="#agendar" class="btn btn-principal">Agendar horário</a>
+            </nav>
+
+            <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container hero-conteudo">
+                <div class="hero-texto">
+                    <span class="sobretitulo">Salão de beleza em Moema · SP</span>
+
+                    <h1>Sua melhor versão, <em>cuidada em cada detalhe</em></h1>
+
+                    <p>Cabelo, unhas, maquiagem e Dia da Noiva com hora marcada, produtos profissionais e uma equipe que escuta o que você quer antes de começar.</p>
+
+                    <div class="hero-botoes">
+                        <a href="#agendar" class="btn btn-principal">Agendar horário</a>
+                        <a href="#servicos" class="btn btn-contorno">Ver serviços e preços</a>
+                    </div>
+
+                    <ul class="hero-numeros">
+                        <li><strong>9 anos</strong><span> cuidando de você</span></li>
+                        <li><strong>4.800+</strong><span> clientes atendidas</span></li>
+                        <li><strong>4,9 ★</strong><span> nota no Google</span></li>
+                    </ul>
+                </div>
+
+                <div class="hero-foto">
+                    <img src="imagens/hero.webp" alt="Cabeleireira do Studio Malva finalizando ondas no cabelo de uma cliente sorridente" width="1536" height="1024" fetchpriority="high">
+
+                    <div class="hero-selo">
+                        <span class="selo-ponto"></span>
+                        <div>
+                            <strong>Agenda aberta</strong>
+                            <span>Horários ainda esta semana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao servicos" id="servicos">
+            <div class="container">
+                <div class="secao-topo">
+                    <div class="sobretitulo">Serviços e preços</div>
+                    <h2>Tudo o que você precisa, <em>em um só lugar</em></h2>
+                    <p>Valores de referência. Em químicas e mechas, o preço final depende do comprimento e do volume do cabelo e é confirmado na avaliação, que é gratuita.</p>
+                </div>
+
+                <div class="abas" role="tablist" aria-label="Categorias de serviços">
+                    <button type="button" class="aba ativa" role="tab" id="aba-cabelo" aria-selected="true" aria-controls="painel-cabelo">Cabelo</button>
+                    <button type="button" class="aba" role="tab" id="aba-unhas" aria-selected="false" aria-controls="painel-unhas" tabindex="-1">Unhas</button>
+                    <button type="button" class="aba" role="tab" id="aba-make" aria-selected="false" aria-controls="painel-make" tabindex="-1">Maquiagem e olhar</button>
+                </div>
+
+                <div class="painel" role="tabpanel" id="painel-cabelo" aria-labelledby="aba-cabelo">
+                    <img src="imagens/depois.webp" alt="Cabelo longo com mechas loiras iluminadas e escovado" width="900" height="1125" loading="lazy">
+                    <ul class="precos">
+                        <li><span class="preco-nome">Corte feminino + escova <small>50 min</small></span><span class="preco-valor">R$ 140</span></li>
+                        <li><span class="preco-nome">Escova modelada <small>40 min</small></span><span class="preco-valor">R$ 75</span></li>
+                        <li><span class="preco-nome">Hidratação profunda <small>40 min</small></span><span class="preco-valor">R$ 110</span></li>
+                        <li><span class="preco-nome">Coloração de raiz <small>1h30</small></span><span class="preco-valor"><small>a partir de</small> R$ 180</span></li>
+                        <li><span class="preco-nome">Progressiva sem formol <small>3h</small></span><span class="preco-valor"><small>a partir de</small> R$ 350</span></li>
+                        <li><span class="preco-nome">Mechas e morena iluminada <small>4h</small></span><span class="preco-valor"><small>a partir de</small> R$ 480</span></li>
+                    </ul>
+                </div>
+                
+                <div class="painel" role="tabpanel" id="painel-unhas" aria-labelledby="aba-unhas" hidden>
+                    <img src="imagens/unhas.webp" alt="Mãos com unhas em gel nude rosado" width="800" height="1000" loading="lazy">
+                    <ul class="precos">
+                        <li><span class="preco-nome">Manicure <small>40 min</small></span><span class="preco-valor">R$ 40</span></li>
+                        <li><span class="preco-nome">Pedicure <small>50 min</small></span><span class="preco-valor">R$ 50</span></li>
+                        <li><span class="preco-nome">Pé e mão <small>1h20</small></span><span class="preco-valor">R$ 85</span></li>
+                        <li><span class="preco-nome">Esmaltação em gel <small>1h</small></span><span class="preco-valor">R$ 90</span></li>
+                        <li><span class="preco-nome">Manutenção do alongamento <small>1h30</small></span><span class="preco-valor">R$ 140</span></li>
+                        <li><span class="preco-nome">Alongamento em gel <small>2h30</small></span><span class="preco-valor">R$ 220</span></li>
+                    </ul>
+                </div>
+
+                <div class="painel" role="tabpanel" id="painel-make" aria-labelledby="aba-make" hidden>
+                    <img src="imagens/maquiagem.webp" alt="Maquiadora aplicando blush em uma cliente de olhos fechados" width="800" height="1000" loading="lazy">
+                    <ul class="precos">
+                        <li><span class="preco-nome">Design de sobrancelha <small>30 min</small></span><span class="preco-valor">R$ 55</span></li>
+                        <li><span class="preco-nome">Design com henna <small>45 min</small></span><span class="preco-valor">R$ 75</span></li>
+                        <li><span class="preco-nome">Lash lifting <small>1h</small></span><span class="preco-valor">R$ 160</span></li>
+                        <li><span class="preco-nome">Maquiagem social <small>1h</small></span><span class="preco-valor">R$ 220</span></li>
+                        <li><span class="preco-nome">Extensão de cílios fio a fio <small>2h</small></span><span class="preco-valor">R$ 230</span></li>
+                        <li><span class="preco-nome">Maquiagem + penteado <small>2h</small></span><span class="preco-valor">R$ 380</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao resultados" id="resultados">
+            <div class="container resultados-conteudo">
+                <div class="resultados-texto">
+                    <span class="sobretitulo">Antes e depois</span>
+                    <h2>Mechas que <em>iluminam sem agredir</em></h2>
+                    <p>Arraste a linha sobre a foto para ver a transformação. Esta cliente chegou com o cabelo opaco e sem forma e saiu com uma morena iluminada feita em uma única sessão.</p>
+
+                    <ul class="resultados-lista">
+                        <li>Avaliação do fio antes de qualquer química</li>
+                        <li>Proteção da fibra durante todo o processo</li>
+                        <li>Retoque da raiz com 10% de desconto em até 90 dias</li>
+                    </ul>
+
+                    <a href="#agendar" class="btn btn-principal">Quero transformar meu cabelo</a>
+                </div>
+
+                <div class="comparador" style="--posicao: 50%">
+                    <img src="imagens/depois.webp" alt="Depois: cabelo com mechas loiras iluminadas, brilhante e escovado" class="comparador-depois" width="900" height="1125" loading="lazy">
+                    <img src="imagens/antes.webp" alt="Antes: cabelo castanho opaco e sem forma" class="comparador-antes" width="900" height="1125" loading="lazy">
+
+                    <span class="comparador-rotulo rotulo-antes">Antes</span>
+                    <span class="comparador-rotulo rotulo-depois">Depois</span>
+
+                    <div class="comparador-linha" aria-hidden="true">
+                        <span class="comparador-alca">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+                        </span>
+                    </div>
+                    
+                    <input type="range" min="0" max="100" value="50" class="comparador-controle" aria-label="Arraste para comparar o antes e o depois">
+                </div>
+            </div>
+        </section>
+
+        <section class="secao equipe" id="equipe">
+            <div class="container">
+                <div class="secao-topo">
+                    <span class="sobretitulo">Nossa equipe</span>
+                    <h2>Mãos que <em>entendem de você</em></h2>
+                    <p>Profissionais especializadas, que estudam o que fazem e conversam com você antes de pegar a tesoura, o pincel ou a lixa.</p>
+                </div>
+
+                <div class="equipe-grade">
+                    <article class="profissional">
+                        <div class="profissional-foto">
+                            <img src="imagens/equipe-1.webp" alt="Camila Rocha, cabeleireira do Studio Malva, sorrindo de braços cruzados" width="720" height="900" loading="lazy">
+                        </div>
+
+                        <span class="profissional-area">Cabelo</span>
+                        <h3>Camila Rocha</h3>
+                        <p class="profissional-cargo">Cabeleireira e colorista</p>
+                        <p>Especialista em morena iluminada e loiros, com 11 anos de profissão e formação em colorimetria avançada.</p>
+                    </article>
+
+                    <article class="profissional">
+                        <div class="profissional-foto">
+                            <img src="imagens/equipe-2.webp" alt="Juliana Prado, manicure do Studio Malva, em sua mesa de atendimento" width="720" height="900" loading="lazy">
+                        </div>
+
+                        <span class="profissional-area">Unhas</span>
+                        <h3>Juliana Prado</h3>
+                        <p class="profissional-cargo">Manicure e nail designer</p>
+                        <p>Alongamento em gel e esmaltação que dura até 3 semanas, sempre com material esterilizado em autoclave.</p>
+                    </article>
+
+                    <article class="profissional">
+                        <div class="profissional-foto">
+                            <img src="imagens/equipe-3.webp" alt="Bianca Lopes, maquiadora do Studio Malva, segurando pincéis de maquiagem" width="720" height="900" loading="lazy">
+                        </div>
+                        <span class="profissional-area">Maquiagem</span>
+                        <h3>Bianca Lopes</h3>
+                        <p class="profissional-cargo">Maquiadora e designer de sobrancelhas</p>
+                        <p>Maquiagem social e de noivas, design de sobrancelhas e cílios. Já são mais de 300 noivas atendidas.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao noivas" id="noivas">
+            <div class="container noivas-conteudo">
+                <div class="noivas-foto">
+                    <img src="imagens/noiva.webp" alt="Noiva com penteado preso, tiara de cristais e véu, sorrindo de olhos fechados" width="900" height="985" loading="lazy">
+                    <div class="noivas-selo">
+                        <strong>+300</strong>
+                        <span>noivas atendidas</span>
+                    </div>
+                </div>
+
+                <div class="noivas-texto">
+                    <span class="sobretitulo">Dia da Noiva</span>
+                    <h2>O seu grande dia, <em>sem correria</em></h2>
+                    <p>Você chega e a gente cuida do resto. Uma manhã inteira reservada para você, com sala privativa, equipe dedicada e tempo de sobra para curtir cada momento antes do "sim".</p>
+
+                    <ul class="noivas-lista">
+                        <li>Teste de maquiagem e penteado 30 dias antes</li>
+                        <li>Maquiagem e penteado no dia, com retoque antes da cerimônia</li>
+                        <li>Spa dos pés e das mãos com esmaltação em gel</li>
+                        <li>Sala privativa para você, sua mãe e as madrinhas, com café da manhã e espumante</li>
+                    </ul>
+
+                    <div class="noivas-preco">
+                        <div>
+                            <small>Pacote Noiva a partir de</small>
+                            <strong>R$ 1.890</strong>
+                            <span>em até 6x sem juros · madrinhas com 15% de desconto</span>
+                        </div>
+                        <a href="#agendar" class="btn btn-claro">Consultar minha data</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao depoimentos" id="depoimentos">
+            <div class="container">
+                <div class="depoimentos-topo">
+                    <div>
+                        <span class="sobretitulo">Depoimentos</span>
+                        <h2>Quem vem, <em>volta</em></h2>
+                        <p class="depoimentos-nota"><span class="estrelas" aria-hidden="true">★★★★★</span> <strong>4,9</strong> de 5 · 312 avaliações no Google</p>
+                    </div>
+
+                    <div class="carrossel-botoes">
+                        <button type="button" class="carrossel-botao" data-direcao="-1" aria-label="Depoimento anterior">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                        </button>
+
+                        <button type="button" class="carrossel-botao" data-direcao="1" aria-label="Próximo depoimento">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <ul class="carrossel" tabindex="0" aria-label="Depoimentos de clientes">
+                    <li class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>Fui com medo de estragar meu cabelo e saí com o loiro que eu queria há anos. A Camila explicou cada etapa e o fio continua macio, mesmo depois de dois meses.</blockquote>
+                        <p class="depoimento-autora"><strong>Larissa M.</strong> Morena iluminada</p>
+                    </li>
+                    <li class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>Faço as unhas com a Juliana há um ano e nunca quebrou nenhuma antes da manutenção. O ambiente é limpinho e o material sai lacrado da autoclave na minha frente.</blockquote>
+                        <p class="depoimento-autora"><strong>Patrícia S.</strong> Alongamento em gel</p>
+                    </li>
+                    <li class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>Minha manhã de noiva foi a parte mais tranquila do casamento. Teve espumante, risada com as madrinhas e a maquiagem durou até o fim da festa.</blockquote>
+                        <p class="depoimento-autora"><strong>Renata A.</strong> Dia da Noiva</p>
+                    </li>
+                    <li class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>A Bianca respeitou o formato natural da minha sobrancelha. Foi a primeira vez que saí de um design sem parecer outra pessoa.</blockquote>
+                        <p class="depoimento-autora"><strong>Fernanda C.</strong> Design de sobrancelha</p>
+                    </li>
+                    <li class="depoimento">
+                        <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+                        <blockquote>Atendimento no horário marcado, sem ficar esperando. Para quem trabalha e tem pouco tempo, isso faz toda a diferença.</blockquote>
+                        <p class="depoimento-autora"><strong>Aline R.</strong> Corte + escova</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="secao agendar" id="agendar">
+            <div class="container agendar-conteudo">
+                <div class="agendar-info">
+                    <span class="sobretitulo">Agendamento</span>
+                    <h2>Reserve o seu <em>horário</em></h2>
+                    <p>Preencha o formulário e a mensagem chega pronta no nosso WhatsApp. A gente confirma em até 1 hora, dentro do horário de funcionamento.</p>
+
+                    <dl class="agendar-dados">
+                        <div>
+                            <dt>Endereço</dt>
+                            <dd>Al. dos Arapanés, 1120 · Moema, São Paulo</dd>
+                        </div>
+                        <div>
+                            <dt>Horários</dt>
+                            <dd>Terça a sexta, das 9h às 20h<br>Sábado, das 8h às 18h</dd>
+                        </div>
+                        <div>
+                            <dt>WhatsApp</dt>
+                            <dd>(11) 99999-9999</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <form class="agendar-form" id="form-agendar">
+                    <div class="campo">
+                        <label for="nome">Seu nome</label>
+                        <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="servico">Serviço</label>
+                        <select id="servico" name="servico" required>
+                            <option value="" disabled selected>Escolha um serviço</option>
+                            <optgroup label="Cabelo">
+                                <option>Corte feminino + escova</option>
+                                <option>Escova modelada</option>
+                                <option>Hidratação profunda</option>
+                                <option>Coloração de raiz</option>
+                                <option>Progressiva sem formol</option>
+                                <option>Mechas e morena iluminada</option>
+                            </optgroup>
+                            <optgroup label="Unhas">
+                                <option>Manicure</option>
+                                <option>Pedicure</option>
+                                <option>Pé e mão</option>
+                                <option>Esmaltação em gel</option>
+                                <option>Manutenção do alongamento</option>
+                                <option>Alongamento em gel</option>
+                            </optgroup>
+                            <optgroup label="Maquiagem e olhar">
+                                <option>Design de sobrancelha</option>
+                                <option>Design com henna</option>
+                                <option>Lash lifting</option>
+                                <option>Maquiagem social</option>
+                                <option>Extensão de cílios fio a fio</option>
+                                <option>Maquiagem + penteado</option>
+                            </optgroup>
+                            <optgroup label="Noivas">
+                                <option>Dia da Noiva (avaliação)</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="profissional">Profissional</label>
+                        <select id="profissional" name="profissional">
+                            <option>Sem preferência</option>
+                            <option>Camila (cabelo)</option>
+                            <option>Juliana (unhas)</option>
+                            <option>Bianca (maquiagem)</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-duplo">
+                        <div class="campo">
+                            <label for="data">Data</label>
+                            <input type="date" id="data" name="data" required>
+                        </div>
+                        <div class="campo">
+                            <label for="horario">Horário</label>
+                            <input type="time" id="horario" name="horario" min="08:00" max="19:30" step="1800" required>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="obs">Observações <span>(opcional)</span></label>
+                        <textarea id="obs" name="obs" rows="3" placeholder="Ex.: quero levar uma foto de referência"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-principal">Enviar pelo WhatsApp</button>
+                    <p class="agendar-aviso">Você revisa a mensagem antes de enviar. Nada é cobrado agora.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+        <!-- ==================== RODAPÉ ==================== -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-grade">
+                <div class="rodape-marca">
+                    <img src="imagens/logo-claro.png" alt="Studio Malva, beleza, estética e bem-estar" width="480" height="286" loading="lazy">
+                    <p>Cabelo, unhas, maquiagem e Dia da Noiva em Moema, com hora marcada e atendimento sem pressa.</p>
+                </div>
+
+                <div>
+                    <h3>Navegue</h3>
+                    <ul>
+                        <li><a href="#servicos">Serviços e preços</a></li>
+                        <li><a href="#resultados">Antes e depois</a></li>
+                        <li><a href="#equipe">Equipe</a></li>
+                        <li><a href="#noivas">Dia da Noiva</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Contato</h3>
+                    <ul>
+                        <li>Al. dos Arapanés, 1120<br>Moema, São Paulo</li>
+                        <li><a href="https://wa.me/5511999999999" target="_blank" rel="noopener">(11) 99999-9999</a></li>
+                        <li><a href="#agendar">Agendar pelo site</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Horários</h3>
+                    <ul class="rodape-horarios">
+                        <li><span>Ter a sex</span> 9h às 20h</li>
+                        <li><span>Sábado</span> 8h às 18h</li>
+                        <li><span>Dom e seg</span> Fechado</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rodape-base">
+                <p>© 2026 Studio Malva. Site demonstrativo.</p>
+                <p>Desenvolvido por <a href="https://gccreate.com.br" target="_blank" rel="noopener">GC Create</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20Studio%20Malva!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="whatsapp" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+            <path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.310l-.34-.2-3.57.93.95-3.48-.22-.36a9.39 9.39 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.44-9.43a9.37 9.37 0 0 1 9.43 9.44c0 5.2-4.23 9.42-9.44 9.42zm8.03-17.46A11.27 11.27 0 0 0 12.04.72C5.78.72.68 5.8.68 12.07c0 2 .52 3.96 1.52 5.68L.6 23.6l6-1.570a11.33 11.33 0 0 0 5.43 1.38h.01c6.26 0 11.36-5.1 11.36-11.36 0-3.04-1.18-5.89-3.33-8.03z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
