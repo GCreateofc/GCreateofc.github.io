@@ -3900,20 +3900,56 @@ footer {
    ========================================================= */
 
 .contato-main {
-    min-height: 80vh;
-    padding: 100px 8% 80px;
+    overflow: hidden;
+    padding: 72px 8% 96px;
 
     background: var(--preto);
     color: var(--branco);
 }
 
-/* Introdução */
+/* As seções desta página controlam o próprio espaçamento */
+.contato-main > section {
+    padding: 0;
+}
 
-.contato-intro {
-    max-width: 800px;
-    margin: 0 auto 55px;
+/* No contato o formulário é o foco: o avatar não aparece por cima dele */
+.contato-main ~ .avatar-box {
+    display: none;
+}
 
-    text-align: center;
+/* Topo: texto e formulário lado a lado */
+
+.contato-hero {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    align-items: center;
+    gap: 64px;
+
+    max-width: 1160px;
+    margin: 0 auto 112px;
+}
+
+/* Brilho azul atrás do formulário */
+.contato-hero::before {
+    content: "";
+
+    position: absolute;
+    top: -140px;
+    right: -120px;
+
+    width: 600px;
+    height: 600px;
+
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(38, 139, 255, 0.16), transparent 65%);
+
+    pointer-events: none;
+}
+
+.contato-hero > * {
+    position: relative;
 }
 
 .contato-tag {
@@ -3934,61 +3970,31 @@ footer {
     font-weight: 600;
 }
 
-.contato-intro h1 {
+.contato-hero-texto h1 {
     margin-bottom: 20px;
 
     color: var(--branco);
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-size: clamp(2.2rem, 3.8vw, 3.1rem);
     font-weight: 800;
-    line-height: 1.15;
+    line-height: 1.1;
+    letter-spacing: -1px;
 }
 
-.contato-intro h1 span {
+.contato-hero-texto h1 span {
     color: var(--azul);
 }
 
-.contato-intro p {
-    max-width: 650px;
-    margin: 0 auto;
+.contato-hero-texto > p {
+    max-width: 520px;
 
     color: var(--cinza);
-    font-size: 1.05rem;
-    line-height: 1.7;
-}
-
-
-/* Formulário de orçamento */
-
-.contato-formulario {
-    display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
-    align-items: center;
-    gap: 56px;
-
-    max-width: 1100px;
-    margin: 0 auto 80px;
-}
-
-.contato-formulario-texto h2 {
-    margin-bottom: 16px;
-
-    font-size: clamp(1.7rem, 4vw, 2.4rem);
-    line-height: 1.2;
-}
-
-.contato-formulario-texto h2 span {
-    color: var(--azul);
-}
-
-.contato-formulario-texto p {
-    color: var(--cinza);
-    font-size: 1rem;
+    font-size: 1.08rem;
     line-height: 1.7;
 }
 
 .contato-vantagens {
     display: grid;
-    gap: 14px;
+    gap: 12px;
 
     margin-top: 28px;
 
@@ -4009,7 +4015,64 @@ footer {
     font-size: 18px;
 }
 
+/* Horário e tempo de resposta */
+.contato-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+
+    max-width: 520px;
+    margin-top: 36px;
+}
+
+.contato-info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px 16px;
+
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+}
+
+.contato-info-item i {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 12px;
+
+    background: rgba(38, 139, 255, 0.12);
+    color: var(--azul);
+    font-size: 18px;
+}
+
+.contato-info-item span {
+    display: block;
+
+    color: var(--cinza);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.contato-info-item strong {
+    display: block;
+
+    color: var(--branco);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* Cartão do formulário */
 .contato-form-card {
+    overflow: hidden;
     padding: 36px;
 
     background: linear-gradient(
@@ -4019,113 +4082,114 @@ footer {
     );
 
     border: 1px solid var(--borda);
-    border-radius: 20px;
+    border-radius: 22px;
 
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
 }
 
-@media (max-width: 900px) {
-    .contato-formulario {
-        grid-template-columns: 1fr;
-        gap: 36px;
-    }
-}
-
-@media (max-width: 480px) {
-    .contato-form-card {
-        padding: 24px 18px;
-    }
-}
-
-
-/* Cards de contato */
-
-.contato-cards {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-
-    margin-bottom: 75px;
-}
-
-.card-contato {
-    position: relative;
-
-    width: 260px;
-    min-height: 165px;
-    padding: 35px 25px;
-
-    overflow: hidden;
-
-    background: linear-gradient(
-        145deg,
-        #182234,
-        #101722
-    );
-
-    border: 1px solid var(--borda);
-    border-radius: 18px;
-
-    text-align: center;
-
-    transition:
-        transform 0.35s ease,
-        border-color 0.35s ease,
-        box-shadow 0.35s ease;
-}
-
-.card-contato::before {
+/* Linha azul no topo do cartão */
+.contato-form-card::before {
     content: "";
 
     position: absolute;
     top: 0;
     left: 0;
+    right: 0;
 
-    width: 100%;
     height: 3px;
 
-    background: var(--azul);
+    background: linear-gradient(90deg, var(--azul), var(--azul-escuro));
 }
 
-.card-contato:hover {
-    transform: translateY(-8px);
-
-    border-color: var(--azul);
-
-    box-shadow: 0 0 25px rgba(38, 139, 255, 0.18);
+.contato-form-topo {
+    margin-bottom: 24px;
 }
 
-.contato-icone {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 65px;
-    height: 65px;
-    margin: 0 auto 20px;
-
-    border-radius: 50%;
-
-    background: rgba(38, 139, 255, 0.1);
-    color: var(--azul);
-
-    font-size: 28px;
+.contato-form-topo h2 {
+    margin-bottom: 4px;
+    font-size: 1.5rem;
 }
 
-.card-contato h3 {
-    margin-bottom: 12px;
-
-    color: var(--branco);
-    font-size: 17px;
-}
-
-.card-contato p {
+.contato-form-topo p {
     color: var(--cinza);
-    font-size: 14px;
-    line-height: 1.7;
+    font-size: 0.92rem;
 }
 
+/* Títulos das seções de baixo */
+
+.contato-secao-topo {
+    max-width: 640px;
+    margin: 0 auto 40px;
+
+    text-align: center;
+}
+
+.contato-secao-topo h2 {
+    margin-bottom: 12px;
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+}
+
+.contato-secao-topo p {
+    color: var(--cinza);
+    font-size: 1rem;
+}
+
+/* O que acontece depois do contato */
+
+.contato-passos {
+    max-width: 1160px;
+    margin: 0 auto 112px;
+}
+
+.passos-lista {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+    list-style: none;
+}
+
+.passo {
+    padding: 28px 24px;
+
+    background: var(--cinza-escuro);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.passo:hover {
+    transform: translateY(-4px);
+    border-color: rgba(38, 139, 255, 0.5);
+}
+
+.passo-num {
+    display: inline-block;
+    margin-bottom: 18px;
+
+    background: linear-gradient(135deg, var(--azul), var(--azul-escuro));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.passo h3 {
+    margin-bottom: 8px;
+    font-size: 1.08rem;
+}
+
+.passo p {
+    color: var(--cinza);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
 
 /* Canais de atendimento */
 
@@ -4135,21 +4199,88 @@ footer {
     margin: 0 auto;
 }
 
-.contato-canais-intro {
-    margin-bottom: 32px;
+.contato-extra {
+    margin-top: 32px;
+
+    color: var(--cinza);
+    font-size: 0.95rem;
     text-align: center;
 }
 
-.contato-canais-intro h2 {
-    margin-bottom: 14px;
-    font-size: clamp(1.7rem, 4vw, 2.2rem);
+.contato-extra a {
+    color: var(--azul-texto);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
-.contato-canais-intro p {
-    color: var(--cinza);
-    font-size: 1rem;
+.contato-extra a:hover {
+    color: var(--branco);
 }
 
+@media (max-width: 1000px) {
+    .contato-hero {
+        grid-template-columns: 1fr;
+        gap: 48px;
+        margin-bottom: 88px;
+    }
+
+    .contato-hero-texto {
+        text-align: center;
+    }
+
+    .contato-hero-texto > p,
+    .contato-info {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .contato-vantagens {
+        justify-content: center;
+    }
+
+    .contato-form-card {
+        width: 100%;
+        max-width: 620px;
+        margin: 0 auto;
+    }
+
+    .passos-lista {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contato-passos {
+        margin-bottom: 88px;
+    }
+}
+
+@media (max-width: 600px) {
+    .contato-hero-texto {
+        text-align: left;
+    }
+
+    /* No celular o formulário sobe: as vantagens ficam para o computador */
+    .contato-vantagens {
+        display: none;
+    }
+
+    .contato-info {
+        grid-template-columns: 1fr;
+        margin-top: 28px;
+    }
+
+    .contato-form-card {
+        padding: 26px 20px;
+    }
+
+    .passos-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-passos {
+        margin-bottom: 72px;
+    }
+}
 
 /* Grade dos canais */
 
@@ -4174,9 +4305,9 @@ footer {
     gap: 18px;
 
     width: 100%;
-    min-height: 155px;
+    min-height: 0;
     margin: 0;
-    padding: 25px;
+    padding: 22px 24px;
 
     box-sizing: border-box;
 
@@ -4485,21 +4616,6 @@ i.canal-icone::before {
         padding: 80px 6% 60px;
     }
 
-    .contato-intro {
-        margin-bottom: 40px;
-    }
-
-    .contato-cards {
-        gap: 18px;
-        margin-bottom: 60px;
-    }
-
-    .card-contato {
-        min-height: 165px;
-        padding: 22px;
-        gap: 15px;
-    }
-
     .contato-canais {
         gap: 16px;
     }
@@ -4508,10 +4624,6 @@ i.canal-icone::before {
         min-height: 140px;
         padding: 20px;
         gap: 13px;
-    }
-
-    .contato-canais-intro h2 {
-        font-size: 1.7rem;
     }
 
     .avatar-box {
@@ -4538,24 +4650,6 @@ i.canal-icone::before {
         padding: 75px 22px 55px;
     }
 
-    .contato-cards {
-        flex-direction: column;
-        align-items: center;
-
-        width: 100%;
-        max-width: 450px;
-
-        margin-right: auto;
-        margin-left: auto;
-    }
-
-    .card-contato {
-        width: 100%;
-        max-width: 350px;
-        min-height: 145px;
-        padding: 20px;
-    }
-
     .canais-contato {
         grid-template-columns: 1fr;
         max-width: 450px;
@@ -4564,10 +4658,6 @@ i.canal-icone::before {
     .canal {
         min-height: 125px;
         padding: 20px;
-    }
-
-    .contato-canais-intro {
-        margin-bottom: 10px;
     }
 
     .valores {
@@ -4593,29 +4683,6 @@ i.canal-icone::before {
         padding: 65px 5% 50px;
     }
 
-    .contato-intro h1 {
-        font-size: 2.1rem;
-    }
-
-    .contato-intro p {
-        font-size: 0.95rem;
-    }
-
-    .contato-icone {
-        width: 52px;
-        height: 52px;
-
-        font-size: 1.2rem;
-    }
-
-    .card-contato h3 {
-        font-size: 1.05rem;
-    }
-
-    .card-contato p {
-        font-size: 0.9rem;
-    }
-
     .canal-icone {
         width: 52px;
         height: 52px;
@@ -4634,10 +4701,6 @@ i.canal-icone::before {
 }
 
 @media (max-width: 380px) {
-    .card-contato {
-        gap: 13px;
-        padding: 17px;
-    }
 
     .canal {
         gap: 12px;

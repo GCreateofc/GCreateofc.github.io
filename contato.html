@@ -9,9 +9,9 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/jpeg" href="Logo.jpg">
-    <meta name="description" content="Entre em contato com a GC Create pelo Instagram e solicite seu orçamento sem compromisso.">
-    <meta property="og:title" content="GCreate - Contato">
-    <meta property="og:description" content="Fale com a GC Create pelo Instagram e solicite seu orçamento.">
+    <meta name="description" content="Peça seu orçamento de site sem compromisso. Fale com a GC Create pelo formulário, WhatsApp ou Instagram e receba resposta em até 24 horas.">
+    <meta property="og:title" content="GC Create - Contato">
+    <meta property="og:description" content="Peça seu orçamento de site sem compromisso pelo formulário, WhatsApp ou Instagram.">
     <meta property="og:image" content="https://gccreate.com.br/Logo.jpg">
     <meta property="og:url" content="https://gccreate.com.br/contato.html">
     <meta property="og:type" content="website">
@@ -53,12 +53,12 @@
 
     <main class="contato-main">
 
-        <section id="contato">
+        <section id="contato" class="contato-hero">
 
-            <div class="contato-intro">
+            <div class="contato-hero-texto">
 
                 <span class="contato-tag">
-                    <i class="fa-regular fa-paper-plane"></i>
+                    <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
                     Entre em contato
                 </span>
 
@@ -68,165 +68,184 @@
                 </h1>
 
                 <p>
-                    Tem um projeto em mente ou precisa de um site para sua empresa?
-                    Entre em contato com a GC Create e vamos conversar sobre
-                    a melhor solução para você.
+                    Conte um pouco sobre o seu negócio e receba um orçamento
+                    sem compromisso. A mensagem chega pronta no nosso WhatsApp.
                 </p>
-            </div>
 
-            <div class="contato-formulario">
+                <ul class="contato-vantagens">
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Orçamento gratuito e sem compromisso</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Atendimento direto com quem faz o site</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Sites feitos sob medida para o seu negócio</li>
+                </ul>
 
-                <div class="contato-formulario-texto">
-                    <h2>Peça seu orçamento <span>sem compromisso</span></h2>
+                <div class="contato-info">
 
-                    <p>
-                        Preencha os campos e a mensagem chega pronta no nosso
-                        WhatsApp. Se já tiver a logomarca, escolha o arquivo
-                        para a gente começar com a identidade da sua marca.
-                    </p>
-
-                    <ul class="contato-vantagens">
-                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Resposta em até 24 horas</li>
-                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Orçamento gratuito e sem compromisso</li>
-                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Atendimento direto com quem faz o site</li>
-                    </ul>
-                </div>
-
-                <div class="contato-form-card">
-                    <form id="form-contato" class="form-gc">
-                        <div class="campo-duplo">
-                            <div class="campo">
-                                <label for="ct-nome">Seu nome</label>
-                                <input type="text" id="ct-nome" name="nome" autocomplete="name" required>
-                            </div>
-
-                            <div class="campo">
-                                <label for="ct-whatsapp">WhatsApp</label>
-                                <input type="tel" id="ct-whatsapp" name="whatsapp" autocomplete="tel" inputmode="numeric" placeholder="(11) 90000-0000" pattern="\(\d{2}\) \d{5}-\d{4}" title="Digite o DDD e os 9 dígitos do celular" required>
-                            </div>
-                        </div>
-
-                        <div class="campo-duplo">
-                            <div class="campo">
-                                <label for="ct-tipo">Tipo de site</label>
-                                <select id="ct-tipo" name="tipo" required>
-                                    <option value="">Selecione</option>
-                                    <option>Landing Page</option>
-                                    <option>Site Institucional</option>
-                                    <option>Site para Portfólio</option>
-                                    <option>Ainda não sei</option>
-                                </select>
-                            </div>
-
-                            <div class="campo">
-                                <label for="ct-ramo">Ramo do negócio</label>
-                                <input type="text" id="ct-ramo" name="ramo" placeholder="Ex.: clínica, loja, advocacia" required>
-                            </div>
-                        </div>
-
-                        <div class="campo">
-                            <label for="ct-mensagem">Mensagem <span>(opcional)</span></label>
-                            <textarea id="ct-mensagem" name="mensagem" rows="3" placeholder="Conte sobre o projeto, o prazo ou sites que você gosta"></textarea>
-                        </div>
-
-                        <div class="campo">
-                            <span class="campo-rotulo" id="ct-logo-rotulo">Logomarca <span>(opcional)</span></span>
-                            <label class="campo-logo" for="ct-logo">
-                                <input type="file" id="ct-logo" name="logo" accept="image/*,.pdf" aria-labelledby="ct-logo-rotulo">
-                                <span class="campo-logo-icone" aria-hidden="true"><i class="fa-solid fa-cloud-arrow-up"></i></span>
-                                <span class="campo-logo-texto">
-                                    <strong>Escolher arquivo</strong>
-                                    <small>PNG, JPG, SVG ou PDF</small>
-                                </span>
-                                <img class="campo-logo-previa" alt="" hidden>
-                            </label>
-                        </div>
-
-                        <button type="submit" class="btn">
-                            Enviar pelo WhatsApp
-                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-                        </button>
-
-                        <p class="form-gc-aviso" aria-live="polite">Abrimos o WhatsApp com sua mensagem pronta. Se escolher a logomarca, é só anexá-la na conversa.</p>
-                    </form>
-                </div>
-            </div>
-
-            <h2 class="visualmente-oculto">Horário e tempo de resposta</h2>
-
-            <div class="contato-cards">
-
-                <div class="card-contato">
-
-                    <div class="contato-icone">
+                    <div class="contato-info-item">
                         <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                        <div>
+                            <span>Atendimento</span>
+                            <strong>Seg. a sáb., 9h às 20h</strong>
+                        </div>
                     </div>
 
-                    <div class="card-contato-info">
-                        <h3>Horário de Atendimento</h3>
-                        <p>Segunda a sábado</p>
-                        <strong>9h às 20h</strong>
-                    </div>
-                </div>
-
-                <div class="card-contato">
-
-                    <div class="contato-icone">
-                        <div class="fa-solid fa-bolt" aria-hidden="true"></div>
-                    </div>
-
-                    <div class="card-contato-info">
-                        <h3>Tempo de Resposta</h3>
-                        <p>Retornamos sua mensagem</p>
-                        <strong>Em até 24 horas</strong>
+                    <div class="contato-info-item">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                        <div>
+                            <span>Resposta</span>
+                            <strong>Em até 24 horas</strong>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <div class="contato-canais">
+            <div class="contato-form-card">
 
-                <div class="contato-canais-intro">
-
-                    <h2>Nossos canais de atendimento</h2>
-
-                    <p>Escolha a melhor maneira de falar com a gente.</p>
+                <div class="contato-form-topo">
+                    <h2>Peça seu orçamento</h2>
+                    <p>Leva menos de um minuto.</p>
                 </div>
 
-                <div class="canais-contato">
-
-                    <a 
-                        href="https://www.instagram.com/GCCreateOficial"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="canal instagram">
-                    
-                        <i class="fa-brands fa-instagram canal-icone" aria-hidden="true"></i>
-
-                        <div class="canal-info">
-                            <strong>Instagram</strong>
-                            <span>@GCCreateOficial</span>
+                <form id="form-contato" class="form-gc">
+                    <div class="campo-duplo">
+                        <div class="campo">
+                            <label for="ct-nome">Seu nome</label>
+                            <input type="text" id="ct-nome" name="nome" autocomplete="name" required>
                         </div>
 
-                        <i class="fa-solid fa-arrow-up-right-from-square seta" aria-hidden="true"></i>
-                    </a>
+                        <div class="campo">
+                            <label for="ct-whatsapp">WhatsApp</label>
+                            <input type="tel" id="ct-whatsapp" name="whatsapp" autocomplete="tel" inputmode="numeric" placeholder="(11) 90000-0000" pattern="\(\d{2}\) \d{5}-\d{4}" title="Digite o DDD e os 9 dígitos do celular" required>
+                        </div>
+                    </div>
 
-                    <a 
-                        href="https://wa.me/5511947705159"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="canal whatsapp">
-                    
-                        <i class="fa-brands fa-whatsapp canal-icone" aria-hidden="true"></i>
-
-                        <div class="canal-info">
-                            <strong>WhatsApp</strong>
-                            <span>Fale diretamente conosco</span>
+                    <div class="campo-duplo">
+                        <div class="campo">
+                            <label for="ct-tipo">Tipo de site</label>
+                            <select id="ct-tipo" name="tipo" required>
+                                <option value="">Selecione</option>
+                                <option>Landing Page</option>
+                                <option>Site Institucional</option>
+                                <option>Site para Portfólio</option>
+                                <option>Ainda não sei</option>
+                            </select>
                         </div>
 
-                        <i class="fa-solid fa-arrow-up-right-from-square seta" aria-hidden="true"></i>
-                    </a>
-                </div>
+                        <div class="campo">
+                            <label for="ct-ramo">Ramo do negócio</label>
+                            <input type="text" id="ct-ramo" name="ramo" placeholder="Ex.: clínica, loja" required>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="ct-mensagem">Mensagem <span>(opcional)</span></label>
+                        <textarea id="ct-mensagem" name="mensagem" rows="3" placeholder="Conte sobre o projeto, o prazo ou sites que você gosta"></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <span class="campo-rotulo" id="ct-logo-rotulo">Logomarca <span>(opcional)</span></span>
+                        <label class="campo-logo" for="ct-logo">
+                            <input type="file" id="ct-logo" name="logo" accept="image/*,.pdf" aria-labelledby="ct-logo-rotulo">
+                            <span class="campo-logo-icone" aria-hidden="true"><i class="fa-solid fa-cloud-arrow-up"></i></span>
+                            <span class="campo-logo-texto">
+                                <strong>Escolher arquivo</strong>
+                                <small>PNG, JPG, SVG ou PDF</small>
+                            </span>
+                            <img class="campo-logo-previa" alt="" hidden>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Enviar pelo WhatsApp
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    </button>
+
+                    <p class="form-gc-aviso" aria-live="polite">Abrimos o WhatsApp com sua mensagem pronta. Se escolher a logomarca, é só anexá-la na conversa.</p>
+                </form>
             </div>
+        </section>
+
+        <section class="contato-passos" aria-labelledby="passos-titulo">
+
+            <div class="contato-secao-topo">
+                <h2 id="passos-titulo">O que acontece depois do contato</h2>
+                <p>Do primeiro “oi” ao site no ar, você acompanha cada etapa.</p>
+            </div>
+
+            <ol class="passos-lista">
+                <li class="passo">
+                    <span class="passo-num">01</span>
+                    <h3>Você envia a mensagem</h3>
+                    <p>Pelo formulário, pelo WhatsApp ou pelo Instagram, com o que já tiver em mente.</p>
+                </li>
+
+                <li class="passo">
+                    <span class="passo-num">02</span>
+                    <h3>Conversamos sobre o projeto</h3>
+                    <p>Entendemos o seu negócio, o seu público e o que o site precisa ter.</p>
+                </li>
+
+                <li class="passo">
+                    <span class="passo-num">03</span>
+                    <h3>Você recebe o orçamento</h3>
+                    <p>Em até 24 horas, com valor, prazo e tudo o que está incluso.</p>
+                </li>
+
+                <li class="passo">
+                    <span class="passo-num">04</span>
+                    <h3>Começamos a criar</h3>
+                    <p>Com o orçamento aprovado, o layout começa e você acompanha cada etapa.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="contato-canais" aria-labelledby="canais-titulo">
+
+            <div class="contato-secao-topo">
+                <h2 id="canais-titulo">Prefere falar direto?</h2>
+                <p>Escolha o canal que for mais prático para você.</p>
+            </div>
+
+            <div class="canais-contato">
+
+                <a
+                    href="https://www.instagram.com/GCCreateOficial"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="canal instagram">
+
+                    <i class="fa-brands fa-instagram canal-icone" aria-hidden="true"></i>
+
+                    <div class="canal-info">
+                        <strong>Instagram</strong>
+                        <span>@GCCreateOficial</span>
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square seta" aria-hidden="true"></i>
+                </a>
+
+                <a
+                    href="https://wa.me/5511947705159"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="canal whatsapp">
+
+                    <i class="fa-brands fa-whatsapp canal-icone" aria-hidden="true"></i>
+
+                    <div class="canal-info">
+                        <strong>WhatsApp</strong>
+                        <span>Fale diretamente conosco</span>
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square seta" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <p class="contato-extra">
+                Quer ver nosso trabalho antes?
+                <a href="portfolio.html">Veja o portfólio</a>
+                ou confira as
+                <a href="faq.html">dúvidas frequentes</a>.
+            </p>
         </section>
     </main>
 
