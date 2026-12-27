@@ -490,37 +490,210 @@ footer {
 
 
 /* =========================================================
-   9. FORMULÁRIO DE ORÇAMENTO
+   9. FORMULÁRIO DE ORÇAMENTO (pop-up da home e página Contato)
    ========================================================= */
 
-#form-orcamento {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 16px;
+.form-gc {
+    display: grid;
+    gap: 18px;
 }
 
-#form-orcamento input,
-#form-orcamento select,
-#form-orcamento textarea {
-    padding: 12px;
+.form-gc .campo-duplo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
 
-    background: var(--preto);
-    border: 2px solid var(--azul);
-    border-radius: 8px;
+.form-gc .campo {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+}
 
+.form-gc .campo > label,
+.form-gc .campo-rotulo {
     color: var(--branco);
-    font-size: 15px;
-    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
 }
 
-#form-orcamento textarea {
+.form-gc .campo > label span,
+.form-gc .campo-rotulo span {
+    color: var(--cinza);
+    font-weight: 400;
+}
+
+.form-gc .campo :is(input:not([type="file"]), select, textarea) {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 13px 15px;
+
+    border: 1px solid #303d50;
+    border-radius: 8px;
+    outline: none;
+
+    background-color: #0b111b;
+    color: var(--branco);
+    font: inherit;
+    font-size: 15px;
+
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-gc .campo :is(input, textarea)::placeholder {
+    color: #6b7789;
+}
+
+/* Seta do select desenhada em SVG */
+.form-gc .campo select {
+    -webkit-appearance: none;
+    appearance: none;
+    padding-right: 42px;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%23aab4c4' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    cursor: pointer;
+}
+
+.form-gc .campo select option {
+    background: #0b111b;
+    color: var(--branco);
+}
+
+.form-gc .campo textarea {
+    min-height: 100px;
     resize: vertical;
 }
 
-#form-orcamento input::placeholder,
-#form-orcamento textarea::placeholder {
-    color: #888;
+.form-gc .campo :is(input, select, textarea):focus {
+    border-color: var(--azul);
+    box-shadow: 0 0 0 3px rgba(38, 139, 255, 0.18);
+}
+
+/* Vermelho só depois que a pessoa mexeu no campo e errou */
+.form-gc .campo :is(input, select, textarea):user-invalid {
+    border-color: #f87171;
+    box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.15);
+}
+
+/* Campo da logomarca */
+.form-gc .campo-logo {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 14px 16px;
+
+    border: 1.5px dashed #303d50;
+    border-radius: 10px;
+
+    background: #0b111b;
+    cursor: pointer;
+
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.form-gc .campo-logo:hover,
+.form-gc .campo-logo.com-arquivo {
+    border-color: var(--azul);
+    background: rgba(38, 139, 255, 0.06);
+}
+
+.form-gc .campo-logo:focus-within {
+    outline: 2px solid var(--azul);
+    outline-offset: 2px;
+}
+
+.form-gc .campo-logo input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.form-gc .campo-logo-icone {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: rgba(38, 139, 255, 0.12);
+    color: var(--azul);
+    font-size: 18px;
+}
+
+.form-gc .campo-logo-texto {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+}
+
+.form-gc .campo-logo-texto strong {
+    overflow: hidden;
+
+    color: var(--branco);
+    font-size: 0.92rem;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.form-gc .campo-logo-texto small {
+    color: var(--cinza);
+    font-size: 0.8rem;
+}
+
+.form-gc .campo-logo-previa {
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+    margin-left: auto;
+    padding: 4px;
+
+    border-radius: 6px;
+
+    background: var(--branco);
+    object-fit: contain;
+}
+
+.form-gc .campo-logo-previa[hidden] {
+    display: none;
+}
+
+.form-gc .btn {
+    width: 100%;
+    margin-top: 4px;
+    cursor: pointer;
+}
+
+.form-gc-aviso {
+    color: var(--cinza);
+    font-size: 0.82rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.form-gc-aviso.enviado {
+    color: #4ade80;
+}
+
+@media (max-width: 600px) {
+    .form-gc .campo-duplo {
+        grid-template-columns: 1fr;
+    }
 }
 
 
@@ -3781,6 +3954,87 @@ footer {
     color: var(--cinza);
     font-size: 1.05rem;
     line-height: 1.7;
+}
+
+
+/* Formulário de orçamento */
+
+.contato-formulario {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 56px;
+
+    max-width: 1100px;
+    margin: 0 auto 80px;
+}
+
+.contato-formulario-texto h2 {
+    margin-bottom: 16px;
+
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    line-height: 1.2;
+}
+
+.contato-formulario-texto h2 span {
+    color: var(--azul);
+}
+
+.contato-formulario-texto p {
+    color: var(--cinza);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.contato-vantagens {
+    display: grid;
+    gap: 14px;
+
+    margin-top: 28px;
+
+    list-style: none;
+}
+
+.contato-vantagens li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--branco);
+    font-weight: 500;
+}
+
+.contato-vantagens i {
+    color: var(--azul);
+    font-size: 18px;
+}
+
+.contato-form-card {
+    padding: 36px;
+
+    background: linear-gradient(
+        145deg,
+        #182234,
+        #101722
+    );
+
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 900px) {
+    .contato-formulario {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contato-form-card {
+        padding: 24px 18px;
+    }
 }
 
 

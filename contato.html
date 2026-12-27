@@ -74,6 +74,84 @@
                 </p>
             </div>
 
+            <div class="contato-formulario">
+
+                <div class="contato-formulario-texto">
+                    <h2>Peça seu orçamento <span>sem compromisso</span></h2>
+
+                    <p>
+                        Preencha os campos e a mensagem chega pronta no nosso
+                        WhatsApp. Se já tiver a logomarca, escolha o arquivo
+                        para a gente começar com a identidade da sua marca.
+                    </p>
+
+                    <ul class="contato-vantagens">
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Resposta em até 24 horas</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Orçamento gratuito e sem compromisso</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Atendimento direto com quem faz o site</li>
+                    </ul>
+                </div>
+
+                <div class="contato-form-card">
+                    <form id="form-contato" class="form-gc">
+                        <div class="campo-duplo">
+                            <div class="campo">
+                                <label for="ct-nome">Seu nome</label>
+                                <input type="text" id="ct-nome" name="nome" autocomplete="name" required>
+                            </div>
+
+                            <div class="campo">
+                                <label for="ct-whatsapp">WhatsApp</label>
+                                <input type="tel" id="ct-whatsapp" name="whatsapp" autocomplete="tel" inputmode="numeric" placeholder="(11) 90000-0000" pattern="\(\d{2}\) \d{5}-\d{4}" title="Digite o DDD e os 9 dígitos do celular" required>
+                            </div>
+                        </div>
+
+                        <div class="campo-duplo">
+                            <div class="campo">
+                                <label for="ct-tipo">Tipo de site</label>
+                                <select id="ct-tipo" name="tipo" required>
+                                    <option value="">Selecione</option>
+                                    <option>Landing Page</option>
+                                    <option>Site Institucional</option>
+                                    <option>Site para Portfólio</option>
+                                    <option>Ainda não sei</option>
+                                </select>
+                            </div>
+
+                            <div class="campo">
+                                <label for="ct-ramo">Ramo do negócio</label>
+                                <input type="text" id="ct-ramo" name="ramo" placeholder="Ex.: clínica, loja, advocacia" required>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="ct-mensagem">Mensagem <span>(opcional)</span></label>
+                            <textarea id="ct-mensagem" name="mensagem" rows="3" placeholder="Conte sobre o projeto, o prazo ou sites que você gosta"></textarea>
+                        </div>
+
+                        <div class="campo">
+                            <span class="campo-rotulo" id="ct-logo-rotulo">Logomarca <span>(opcional)</span></span>
+                            <label class="campo-logo" for="ct-logo">
+                                <input type="file" id="ct-logo" name="logo" accept="image/*,.pdf" aria-labelledby="ct-logo-rotulo">
+                                <span class="campo-logo-icone" aria-hidden="true"><i class="fa-solid fa-cloud-arrow-up"></i></span>
+                                <span class="campo-logo-texto">
+                                    <strong>Escolher arquivo</strong>
+                                    <small>PNG, JPG, SVG ou PDF</small>
+                                </span>
+                                <img class="campo-logo-previa" alt="" hidden>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn">
+                            Enviar pelo WhatsApp
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        </button>
+
+                        <p class="form-gc-aviso" aria-live="polite">Abrimos o WhatsApp com sua mensagem pronta. Se escolher a logomarca, é só anexá-la na conversa.</p>
+                    </form>
+                </div>
+            </div>
+
             <h2 class="visualmente-oculto">Horário e tempo de resposta</h2>
 
             <div class="contato-cards">

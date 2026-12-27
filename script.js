@@ -304,33 +304,97 @@ if (avatarBox && rodape && 'IntersectionObserver' in window) {
 
 /* ========================================
    FORMULÁRIO DE ORÇAMENTO
+   (pop-up da home e página Contato)
 ======================================== */
 
-const formOrcamento = document.getElementById('form-orcamento');
+const formulariosGC = document.querySelectorAll('.form-gc');
 
-if (formOrcamento) {
-    formOrcamento.addEventListener('submit', (e) => {
+formulariosGC.forEach((form) => {
+    const campoTelefone = form.querySelector('input[type="tel"]');
+    const campoLogo = form.querySelector('input[type="file"]');
+    const aviso = form.querySelector('.form-gc-aviso');
+
+    // Máscara: (11) 91234-5678
+    if (campoTelefone) {
+        campoTelefone.addEventListener('input', () => {
+            const numeros = campoTelefone.value.replace(/\D/g, '').slice(0, 11);
+            let texto = numeros;
+
+            if (numeros.length > 2) {
+                texto = `(${numeros.slice(0, 2)}) ${numeros.slice(2)}`;
+            }
+            if (numeros.length > 7) {
+                texto = `(${numeros.slice(0, 2)}) ${numeros.slice(2, 7)}-${numeros.slice(7)}`;
+            }
+
+            campoTelefone.value = texto;
+        });
+    }
+
+    // Logomarca: mostra o nome e uma prévia do arquivo escolhido
+    if (campoLogo) {
+        const caixa = campoLogo.closest('.campo-logo');
+        const nomeArquivo = caixa.querySelector('.campo-logo-texto strong');
+        const previa = caixa.querySelector('.campo-logo-previa');
+
+        campoLogo.addEventListener('change', () => {
+            const arquivo = campoLogo.files[0];
+
+            if (previa.dataset.url) {
+                URL.revokeObjectURL(previa.dataset.url);
+                delete previa.dataset.url;
+            }
+
+            caixa.classList.toggle('com-arquivo', Boolean(arquivo));
+            nomeArquivo.textContent = arquivo ? arquivo.name : 'Escolher arquivo';
+
+            if (arquivo && arquivo.type.startsWith('image/')) {
+                previa.dataset.url = URL.createObjectURL(arquivo);
+                previa.src = previa.dataset.url;
+                previa.hidden = false;
+            } else {
+                previa.hidden = true;
+            }
+        });
+    }
+
+    // O navegador só deixa chegar aqui se os campos obrigatórios estiverem certos
+    form.addEventListener('submit', (e) => {
         e.preventDefault();
 
-        const nome = document.getElementById('nome')?.value.trim();
-        const servico = document.getElementById('tipo-servico')?.value;
-        const descricao = document.getElementById('descricao')?.value.trim();
+        const dados = new FormData(form);
+        const arquivo = campoLogo ? campoLogo.files[0] : null;
 
-        let texto = `Olá! Meu nome é ${nome}.\nGostaria de um orçamento para: ${servico}.`;
+        const linhas = [
+            'Olá, GC Create! Quero um orçamento.',
+            '',
+            `*Nome:* ${dados.get('nome').trim()}`,
+            `*WhatsApp:* ${dados.get('whatsapp')}`,
+            `*Tipo de site:* ${dados.get('tipo')}`,
+            `*Ramo do negócio:* ${dados.get('ramo').trim()}`
+        ];
 
-        if (descricao) {
-            texto += `\nDescrição do Projeto: ${descricao}`;
+        const mensagem = dados.get('mensagem').trim();
+        if (mensagem) {
+            linhas.push(`*Mensagem:* ${mensagem}`);
         }
 
-        const urlWhatsapp = `https://wa.me/5511947705159?text=${encodeURIComponent(texto)}`;
+        linhas.push(arquivo
+            ? `*Logomarca:* vou enviar o arquivo "${arquivo.name}" aqui na conversa`
+            : '*Logomarca:* não anexada');
 
-        window.open(urlWhatsapp, '_blank');
+        const urlWhatsapp = `https://wa.me/5511947705159?text=${encodeURIComponent(linhas.join('\n'))}`;
+        window.open(urlWhatsapp, '_blank', 'noopener');
 
-        if (modal) {
-            modal.classList.remove('ativo');
+        // O WhatsApp pelo link não recebe arquivos, então lembramos a pessoa de anexar
+        if (aviso) {
+            aviso.textContent = arquivo
+                ? `Pronto! Agora anexe a logomarca "${arquivo.name}" na conversa do WhatsApp que abriu.`
+                : 'Pronto! Sua mensagem foi aberta no WhatsApp.';
+            aviso.classList.add('enviado');
         }
     });
-}
+});
 
 
 /* ========================================
