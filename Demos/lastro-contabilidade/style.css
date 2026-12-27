@@ -1777,6 +1777,7 @@ a {
 
     .servicos-imagem {
         position: relative;
+        top: auto;
     }
 
     .servicos-imagem img {
@@ -1874,11 +1875,22 @@ a {
         grid-template-columns: 1fr;
     }
 
+    .servicos-imagem img {
+        aspect-ratio: 4 / 3;
+    }
+
+    /* No celular o cartão sai de cima da foto e fica logo abaixo dela */
     .servicos-cartao {
-        left: 12px;
-        right: 12px;
-        bottom: 12px;
+        position: relative;
+        left: auto;
+        bottom: auto;
         max-width: none;
+        margin: -32px 16px 0;
+        padding: 16px 18px;
+    }
+
+    .servicos-cartao strong {
+        font-size: 1.35rem;
     }
 
     .simulador {
